@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>MPSC Combine Group C (AMVI) — Mock Test Series</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- ==================== DASHBOARD VIEW ==================== -->
+    <section id="view-dashboard" class="view active">
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <div class="brand">
+            <span class="brand-badge">MPSC</span>
+            <div>
+              <h1>MPSC Combine Group C &amp; AMVI</h1>
+              <p class="subtitle">Prelims Mock Test Series • PYQ Aligned</p>
+            </div>
+          </div>
+          <div class="exam-pill">Prelims • -0.25 Negative</div>
+        </div>
+      </header>
+
+      <main class="container dashboard-main">
+        <div class="hero-banner">
+          <div>
+            <span class="hero-tag">Target: Group C Prelims / AMVI</span>
+            <h2>Topic-Wise &amp; Full-Length Mock Tests</h2>
+            <p>
+              Practice with real exam timer, Testbook-style question palette, 1/4th negative marking,
+              section-wise analytics, and detailed explanations on mobile or desktop.
+            </p>
+          </div>
+          <div class="hero-stats" id="dashboard-summary">
+            <div class="stat-box">
+              <span class="stat-num" id="stat-tests-count">1</span>
+              <span class="stat-label">Available Tests</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" id="stat-attempts-count">0</span>
+              <span class="stat-label">Completed</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="section-heading">Available Mock Tests</h3>
+        <div id="test-list" class="test-grid"></div>
+      </main>
+    </section>
+
+    <!-- ==================== INSTRUCTIONS VIEW ==================== -->
+    <section id="view-instructions" class="view">
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <button class="btn btn-ghost" id="btn-back-dashboard">← Back</button>
+          <div class="topbar-title" id="inst-title">Test Instructions</div>
+          <div></div>
+        </div>
+      </header>
+
+      <main class="container instructions-main">
+        <div class="card instructions-card">
+          <h2 id="inst-test-name">Social Reformers of Maharashtra</h2>
+          <p class="muted" id="inst-test-desc"></p>
+
+          <div class="meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Total Questions</span>
+              <strong id="inst-q-count">100</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Total Marks</span>
+              <strong id="inst-marks">100</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Duration</span>
+              <strong id="inst-duration">60 Mins</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Marking Scheme</span>
+              <strong id="inst-marking">+1 / -0.25</strong>
+            </div>
+          </div>
+
+          <h3>General Instructions</h3>
+          <ul class="inst-list">
+            <li>The clock will be set at the server. The countdown timer at the top displays remaining time.</li>
+            <li>When the timer reaches <strong>00:00</strong>, the test will automatically submit and generate your result.</li>
+            <li>Each correct answer carries <strong>+1 mark</strong>. Each incorrect answer deducts <strong>0.25 marks (1/4th)</strong>. Unattempted questions carry <strong>0 marks</strong>.</li>
+            <li>Your progress is saved automatically in your browser so you can resume if needed.</li>
+          </ul>
+
+          <h3>Question Palette Legend</h3>
+          <div class="legend-grid">
+            <div class="legend-item"><span class="q-dot not-visited">1</span> Not Visited</div>
+            <div class="legend-item"><span class="q-dot not-answered">2</span> Not Answered</div>
+            <div class="legend-item"><span class="q-dot answered">3</span> Answered</div>
+            <div class="legend-item"><span class="q-dot marked">4</span> Marked for Review</div>
+            <div class="legend-item"><span class="q-dot answered-marked">5</span> Answered &amp; Marked for Review</div>
+          </div>
+
+          <div class="inst-actions">
+            <button class="btn btn-primary btn-lg" id="btn-start-exam">I am ready to begin →</button>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== EXAM VIEW ==================== -->
+    <section id="view-exam" class="view">
+      <header class="exam-topbar">
+        <div class="exam-top-left">
+          <button class="btn btn-icon mobile-only" id="btn-toggle-palette" aria-label="Question Palette">
+            ☰ <span class="palette-btn-text">Palette</span>
+          </button>
+          <div class="exam-title-wrap">
+            <span class="exam-title" id="exam-header-title">Test</span>
+            <span class="exam-sub" id="exam-section-pill">Section</span>
+          </div>
+        </div>
+        <div class="exam-top-right">
+          <div class="timer-pill" id="exam-timer">60:00</div>
+          <button class="btn btn-danger-outline btn-sm" id="btn-submit-open">Submit</button>
+        </div>
+      </header>
+
+      <div class="exam-layout">
+        <!-- Question Area -->
+        <main class="exam-main">
+          <div class="question-header">
+            <div class="q-num-badge">Question <span id="q-current-num">1</span> of <span id="q-total-num">100</span></div>
+            <div class="q-marks-badge">
+              <span class="pos">+1.0</span> / <span class="neg">-0.25</span>
+            </div>
+          </div>
+
+          <div class="question-body" id="question-text"></div>
+
+          <div class="options-list" id="options-list"></div>
+
+          <div class="exam-footer">
+            <div class="footer-left">
+              <button class="btn btn-secondary" id="btn-prev-q">← Prev</button>
+              <button class="btn btn-ghost" id="btn-clear-q">Clear</button>
+              <button class="btn btn-purple-outline" id="btn-mark-next">Mark &amp; Next</button>
+            </div>
+            <button class="btn btn-primary" id="btn-save-next">Save &amp; Next →</button>
+          </div>
+        </main>
+
+        <!-- Question Palette Sidebar / Mobile Drawer -->
+        <aside class="palette-panel" id="palette-panel">
+          <div class="palette-header">
+            <strong>Question Palette</strong>
+            <button class="btn btn-icon mobile-only" id="btn-close-palette">✕</button>
+          </div>
+
+          <div class="palette-summary" id="palette-summary">
+            <div class="ps-item"><span class="q-dot answered" id="cnt-answered">0</span> Answered</div>
+            <div class="ps-item"><span class="q-dot not-answered" id="cnt-not-answered">0</span> Not Ans</div>
+            <div class="ps-item"><span class="q-dot marked" id="cnt-marked">0</span> Marked</div>
+            <div class="ps-item"><span class="q-dot not-visited" id="cnt-not-visited">0</span> Not Visited</div>
+          </div>
+
+          <div class="palette-section-filter">
+            <label for="section-jump">Section:</label>
+            <select id="section-jump"></select>
+          </div>
+
+          <div class="palette-grid" id="palette-grid"></div>
+
+          <div class="palette-footer">
+            <button class="btn btn-danger btn-block" id="btn-submit-sidebar">Submit Test</button>
+          </div>
+        </aside>
+      </div>
+      <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    </section>
+
+    <!-- ==================== SUBMIT CONFIRM MODAL ==================== -->
+    <div class="modal-overlay" id="submit-modal">
+      <div class="modal-card">
+        <h3>Submit Test?</h3>
+        <p class="muted">Review your attempt summary before final submission:</p>
+        <div class="modal-stats">
+          <div><span>Total Questions</span><strong id="m-total">100</strong></div>
+          <div><span>Answered</span><strong id="m-answered" class="text-green">0</strong></div>
+          <div><span>Marked for Review</span><strong id="m-marked" class="text-purple">0</strong></div>
+          <div><span>Unanswered</span><strong id="m-unanswered" class="text-red">0</strong></div>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" id="btn-cancel-submit">Resume Test</button>
+          <button class="btn btn-primary" id="btn-confirm-submit">Yes, Submit Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== RESULTS VIEW ==================== -->
+    <section id="view-results" class="view">
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <button class="btn btn-ghost" id="btn-res-home">← All Tests</button>
+          <div class="topbar-title">Test Result &amp; Analysis</div>
+          <button class="btn btn-primary btn-sm" id="btn-retake">Retake</button>
+        </div>
+      </header>
+
+      <main class="container results-main">
+        <div class="score-hero card">
+          <div class="score-main">
+            <span class="score-label">Final Score</span>
+            <div class="score-value"><span id="res-score">0.00</span> <small>/ <span id="res-max">100</span></small></div>
+            <div class="score-sub" id="res-time-taken">Time Taken: 0m 0s</div>
+          </div>
+          <div class="score-metrics">
+            <div class="metric green">
+              <strong id="res-correct">0</strong>
+              <span>Correct (+1)</span>
+            </div>
+            <div class="metric red">
+              <strong id="res-wrong">0</strong>
+              <span>Wrong (-0.25)</span>
+            </div>
+            <div class="metric grey">
+              <strong id="res-unattempted">0</strong>
+              <span>Skipped (0)</span>
+            </div>
+            <div class="metric blue">
+              <strong id="res-accuracy">0%</strong>
+              <span>Accuracy</span>
+            </div>
+            <div class="metric amber">
+              <strong id="res-neg-lost">-0.00</strong>
+              <span>Negative Marks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card section-breakdown-card">
+          <h3>Section-Wise Performance</h3>
+          <div class="table-wrap">
+            <table class="breakdown-table">
+              <thead>
+                <tr>
+                  <th>Section</th>
+                  <th>Qs</th>
+                  <th>Correct</th>
+                  <th>Wrong</th>
+                  <th>Skipped</th>
+                  <th>Net Score</th>
+                </tr>
+              </thead>
+              <tbody id="section-breakdown-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="solutions-header">
+          <h3>Detailed Solutions</h3>
+          <div class="filter-tabs" id="solution-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="wrong">Incorrect</button>
+            <button class="filter-btn" data-filter="correct">Correct</button>
+            <button class="filter-btn" data-filter="skipped">Unattempted</button>
+          </div>
+        </div>
+
+        <div id="solutions-list" class="solutions-list"></div>
+      </main>
+    </section>
+  </div>
+
+  <!-- Test Manifest & Data -->
+  <script src="tests/manifest.js"></script>
+  <script src="tests/social-reformers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
