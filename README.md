@@ -17,7 +17,7 @@ Responsive, Testbook-style mock test web app for **MPSC Combine Group C & AMVI P
 | # | Subject | Topic | Questions | Status | Test File |
 |---|---|---|---|---|---|
 | 1 | History (Maharashtra) | Social Reformers of Maharashtra (EN + मराठी) | 100 | Live | `tests/social-reformers.js` |
-| 2 | History (Modern India) | TBD | 100 | Planned | — |
+| 2 | History (Modern India & Maharashtra) | British Rule (Acts, Admin, Economy) & Fall of the Marathas (EN + मराठी) | 100 | Live | `tests/british-rule-marathas.js` |
 | 3 | Geography (Maharashtra & India) | TBD | 100 | Planned | — |
 | 4 | Polity | TBD | 100 | Planned | — |
 | 5 | Economics | TBD | 100 | Planned | — |
