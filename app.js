@@ -4,6 +4,47 @@
   let activeTest = null;
   let state = null;
   let timerInterval = null;
+  let langMode = localStorage.getItem(STORAGE_PREFIX + "lang") || "both";
+  let currentResultObj = null;
+  let currentSolFilter = "all";
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderBilingualBlock(enText, mrText, isOption) {
+    const en = escapeHtml(enText || "");
+    const mr = escapeHtml(mrText || "");
+    if (!mr || langMode === "en") return en;
+    if (langMode === "mr") return mr;
+    if (isOption) {
+      return `<div class="opt-text-stack"><span>${en}</span><span class="opt-mr">${mr}</span></div>`;
+    }
+    return `<div>${en}</div><div class="bilingual-divider"></div><div class="mr-text">${mr}</div>`;
+  }
+
+  function syncLangButtons() {
+    document.querySelectorAll("[data-lang-switch] .lang-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.lang === langMode);
+    });
+  }
+
+  function setLangMode(mode) {
+    langMode = mode;
+    localStorage.setItem(STORAGE_PREFIX + "lang", mode);
+    syncLangButtons();
+    if (views.exam.classList.contains("active") && activeTest && state) {
+      renderQuestion();
+    } else if (views.results.classList.contains("active") && currentResultObj) {
+      renderSolutions(currentResultObj.answers, currentSolFilter);
+    } else if (views.dashboard.classList.contains("active")) {
+      renderDashboard();
+    }
+  }
 
   const views = {
     dashboard: document.getElementById("view-dashboard"),
@@ -248,18 +289,20 @@
     state.visited[idx] = true;
 
     document.getElementById("q-current-num").textContent = idx + 1;
-    document.getElementById("exam-section-pill").textContent = q.section;
-    document.getElementById("question-text").textContent = q.question;
+    document.getElementById("exam-section-pill").textContent =
+      langMode === "mr" && q.sectionMr ? q.sectionMr : q.section;
+    document.getElementById("question-text").innerHTML = renderBilingualBlock(q.question, q.questionMr, false);
 
     const optsEl = document.getElementById("options-list");
     optsEl.innerHTML = "";
     q.options.forEach((optText, optIdx) => {
+      const mrOpt = q.optionsMr ? q.optionsMr[optIdx] : "";
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "option-card" + (state.answers[idx] === optIdx ? " selected" : "");
       btn.innerHTML = `
         <span class="opt-index">${optIdx + 1}</span>
-        <span>${optText}</span>
+        <div>${renderBilingualBlock(optText, mrOpt, true)}</div>
       `;
       btn.addEventListener("click", () => {
         state.answers[idx] = optIdx;
@@ -393,6 +436,8 @@
 
   /* ================= RESULTS ================= */
   function renderResults(res) {
+    currentResultObj = res;
+    currentSolFilter = "all";
     document.getElementById("res-score").textContent = res.score.toFixed(2);
     document.getElementById("res-max").textContent = activeTest.totalMarks;
     document.getElementById("res-correct").textContent = res.correct;
@@ -429,7 +474,8 @@
       btn.onclick = () => {
         filterBtns.forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
-        renderSolutions(res.answers, btn.dataset.filter);
+        currentSolFilter = btn.dataset.filter;
+        renderSolutions(res.answers, currentSolFilter);
       };
     });
   }
@@ -449,22 +495,24 @@
 
       const optsHtml = q.options
         .map((opt, oIdx) => {
+          const mrOpt = q.optionsMr ? q.optionsMr[oIdx] : "";
           let cls = "sol-opt";
           if (oIdx === q.answer) cls += " is-correct";
           else if (u === oIdx && oIdx !== q.answer) cls += " is-wrong";
           const tag = oIdx === q.answer ? " ✓" : u === oIdx ? " ✗ (Your Answer)" : "";
-          return `<div class="${cls}">(${oIdx + 1}) ${opt}${tag}</div>`;
+          return `<div class="${cls}">(${oIdx + 1}) ${renderBilingualBlock(opt, mrOpt, true)}${tag}</div>`;
         })
         .join("");
 
+      const expHtml = renderBilingualBlock(q.explanation, q.explanationMr, false);
       card.innerHTML = `
         <div class="sol-top">
-          <span><strong>Q${idx + 1}.</strong> • ${q.section}</span>
+          <span><strong>Q${idx + 1}.</strong> • ${langMode === "mr" && q.sectionMr ? q.sectionMr : q.section}</span>
           <span class="status-pill ${status}">${statusLabel}</span>
         </div>
-        <div class="sol-q">${q.question}</div>
+        <div class="sol-q">${renderBilingualBlock(q.question, q.questionMr, false)}</div>
         <div class="sol-options">${optsHtml}</div>
-        <div class="sol-exp"><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="sol-exp"><strong>Explanation / स्पष्टीकरण:</strong> ${expHtml}</div>
       `;
       listEl.appendChild(card);
     });
@@ -532,6 +580,11 @@
     if (activeTest) openInstructions(activeTest);
   });
 
+  document.querySelectorAll("[data-lang-switch] .lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => setLangMode(btn.dataset.lang));
+  });
+
   // Boot
+  syncLangButtons();
   renderDashboard();
 })();
