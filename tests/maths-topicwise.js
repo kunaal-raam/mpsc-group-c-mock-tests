@@ -3,12 +3,12 @@ window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
   id: "maths-topicwise-03",
   subject: "Mathematics • अंकगणित व भूमिती",
-  title: "MPSC Topic-Wise Mathematics (PYQ 2018–2026 + Practice) — 200 Qs",
-  shortTitle: "Topic-Wise Maths (200 Qs)",
-  badge: "EN + मराठी • 200 Qs • PYQ + Practice",
-  description: "200 bilingual (English & मराठी) topic-wise MPSC Combine Group B/C Prelims Mathematics MCQs including all 2018–2026 Maths PYQs and high-yield practice questions across 10 core topics.",
-  durationMinutes: 150,
-  totalMarks: 200,
+  title: "MPSC Topic-Wise Mathematics (All PYQ 2018–2026 + Practice) — 206 Qs",
+  shortTitle: "Topic-Wise Maths (206 Qs)",
+  badge: "EN + मराठी • 206 Qs • All PYQ + Practice",
+  description: "206 bilingual (English & मराठी) topic-wise MPSC Combine Group B/C Prelims Mathematics MCQs including all 2018–2026 Maths PYQs and high-yield practice questions across 10 core topics.",
+  durationMinutes: 155,
+  totalMarks: 206,
   marksPerQuestion: 1,
   negativeMarks: 0.25,
   questions: [
@@ -2250,6 +2250,75 @@ window.MPSC_TESTS.push({
       answer: 0,
       explanation: "Area = (√3/4) × a² = (√3/4) × 64 = 16√3 cm².",
       explanationMr: "क्षेत्रफळ = (√३/४) × ८² = १६√३ चौ.सेमी."
+    },
+    // =========================================================================
+    // 2020 PRELIM MATHS PYQs (Q70 - Q75, Topic-Tagged)
+    // =========================================================================
+    {
+      section: "10: Mensuration, Geometry, P&C & DI",
+      sectionMr: "१०: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
+      question: "[MPSC PYQ 2020] A survey of 6,200 villagers across 4 villages shows Village A = 20%, B = 23%, C = 32%, D = 25%. Another pie chart of favourite colours shows Red = 20%, Yellow = 15%, Green = 14%, Black = 12%, White = 11%, Blue = 28%. If 50% of people in Village B prefer Red, how many people in the remaining villages prefer Red?",
+      questionMr: "[MPSC PYQ 2020] ४ गावांतील ६,२०० ग्रामस्थांच्या सर्वेक्षणात गाव A = २०%, B = २३%, C = ३२%, D = २५% आहेत. आवडत्या रंगांच्या वर्तुळालेखात लाल = २०%, पिवळा = १५%, हिरवा = १४%, काळा = १२%, पांढरा = ११%, निळा = २८% आहेत. जर गाव B मधील ५०% लोकांना लाल रंग आवडत असेल, तर उर्वरित गावांमधील किती लोकांना लाल रंग आवडतो?",
+      options: ["1240", "527", "713", "1426"],
+      optionsMr: ["१२४०", "५२७", "७१३", "१४२६"],
+      answer: 1,
+      explanation: "Total people preferring Red = 20% of 6,200 = 1,240. Village B population = 23% of 6,200 = 1,426. People in Village B preferring Red = 50% of 1,426 = 713. Remaining villages preferring Red = 1,240 - 713 = 527.",
+      explanationMr: "लाल रंग आवडणारे एकूण लोक = ६,२०० चे २०% = १,२४०. गाव B ची लोकसंख्या = ६,२०० चे २३% = १,४२६. गाव B मधील ५०% = ७१३. उर्वरित गावांतील लाल रंग आवडणारे = १,२४० - ७१३ = ५२७."
+    },
+    {
+      section: "10: Mensuration, Geometry, P&C & DI",
+      sectionMr: "१०: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
+      question: "[MPSC PYQ 2020] A circular track has a diameter of 28 m and is surrounded by a 7 m wide road. Find the area of the road.",
+      questionMr: "[MPSC PYQ 2020] २८ मीटर व्यास असलेल्या वर्तुळाकार मार्गाभोवती ७ मीटर रुंदीचा रस्ता आहे. त्या रस्त्याचे क्षेत्रफळ काढा.",
+      options: ["616 sq. m", "770 sq. m", "1386 sq. m", "28 sq. m"],
+      optionsMr: ["६१६ चौ. मी.", "७७० चौ. मी.", "१३८६ चौ. मी.", "२८ चौ. मी."],
+      answer: 1,
+      explanation: "Inner radius r = 28/2 = 14 m. Outer radius R = 14 + 7 = 21 m. Area of road = π(R² - r²) = (22/7)(21² - 14²) = (22/7)(441 - 196) = (22/7) × 245 = 770 sq. m.",
+      explanationMr: "आतील त्रिज्या r = १४ मी, बाहेरील त्रिज्या R = १४ + ७ = २१ मी. रस्त्याचे क्षेत्रफळ = π(R² - r²) = (२२/७) × (४४१ - १९६) = (२२/७) × २४५ = ७७० चौ. मी."
+    },
+    {
+      section: "8: Time, Work & Pipes",
+      sectionMr: "८: काळ, काम व नळ-टाकी",
+      question: "[MPSC PYQ 2020] If 5 workers take 12 days to weed a field, how many days will 15 workers take for the same work?",
+      questionMr: "[MPSC PYQ 2020] ५ मजुरांना एका शेतातील तण काढण्यासाठी १२ दिवस लागतात, तर तेच काम करण्यासाठी १५ मजुरांना किती दिवस लागतील?",
+      options: ["15", "4", "12", "16"],
+      optionsMr: ["१५", "४", "१२", "१६"],
+      answer: 1,
+      explanation: "M₁ × D₁ = M₂ × D₂ => 5 × 12 = 15 × D₂ => D₂ = 60 / 15 = 4 days.",
+      explanationMr: "M₁ × D₁ = M₂ × D₂ => ५ × १२ = १५ × D₂ => D₂ = ६० / १५ = ४ दिवस."
+    },
+    {
+      section: "7: Averages & Ages",
+      sectionMr: "७: सरासरी व वयवारी",
+      question: "[MPSC PYQ 2020] The sum of the present ages of 3 persons is 72 years. Seven years ago, their ages were in the ratio 4 : 6 : 7. What are their present ages?",
+      questionMr: "[MPSC PYQ 2020] तीन व्यक्तींच्या आजच्या वयांची बेरीज ७२ वर्षे आहे. सात वर्षांपूर्वी त्यांच्या वयांचे गुणोत्तर ४ : ६ : ७ होते, तर त्यांची आजची वये किती?",
+      options: ["20, 30, 22 years", "22, 24, 26 years", "19, 25, 28 years", "17, 25, 30 years"],
+      optionsMr: ["२०, ३०, २२ वर्षे", "२२, २४, २६ वर्षे", "१९, २५, २८ वर्षे", "१७, २५, ३० वर्षे"],
+      answer: 2,
+      explanation: "Sum 7 years ago = 72 - 21 = 51. Total ratio = 4 + 6 + 7 = 17 => 1 unit = 3. Ages 7 years ago = 12, 18, 21. Present ages = 19, 25, 28 years.",
+      explanationMr: "७ वर्षांपूर्वी वयांची बेरीज = ७२ - २१ = ५१. गुणोत्तरांची बेरीज = १७ => १ भाग = ३. ७ वर्षांपूर्वीची वये = १२, १८, २१. आजची वये = १९, २५, २८ वर्षे."
+    },
+    {
+      section: "5: Simple & Compound Interest",
+      sectionMr: "५: सरळव्याज व चक्रवाढ व्याज",
+      question: "[MPSC PYQ 2020] The true discount on a bill due 10 months hence at 6% per annum is Rs. 26.25. What is the total bill amount (face value)?",
+      questionMr: "[MPSC PYQ 2020] द.सा.द.शे. ६% दराने १० महिन्यांनंतर देय असलेल्या बिलावरील खरी सूट (True Discount) ₹ २६.२५ आहे, तर एकूण बिलाची रक्कम किती?",
+      options: ["Rs. 1575", "Rs. 500", "Rs. 650.25", "Rs. 551.25"],
+      optionsMr: ["₹ १५७५", "₹ ५००", "₹ ६५०.२५", "₹ ५५१.२५"],
+      answer: 3,
+      explanation: "R × T = 6 × (10/12) = 5%. True Discount (TD) = (PW × R × T) / 100 => 26.25 = PW × 0.05 => Present Worth (PW) = 26.25 / 0.05 = Rs. 525. Total Bill Amount = PW + TD = 525 + 26.25 = Rs. 551.25.",
+      explanationMr: "व्याजदर × मुदत = ६ × (१०/१२) = ५%. खरी सूट = वर्तमान मूळ किंमत × ५% => वर्तमान मूळ किंमत = २६.२५ / ०.०५ = ₹ ५२५. एकूण बिल = ५२५ + २६.२५ = ₹ ५५१.२५."
+    },
+    {
+      section: "6: Ratio, Proportion & Partnership",
+      sectionMr: "६: गुणोत्तर, प्रमाण व भागीदारी",
+      question: "[MPSC PYQ 2020] A bag contains Rs. 1, 50 paise, and 25 paise coins in the ratio 5 : 6 : 8, amounting to Rs. 420 in total. Find the number of 50 paise coins.",
+      questionMr: "[MPSC PYQ 2020] एका पिशवीत १ रुपया, ५० पैसे आणि २५ पैशांची नाणी ५ : ६ : ८ या प्रमाणात असून एकूण रक्कम ₹ ४२० आहे. तर ५० पैशांची नाणी किती?",
+      options: ["210", "126", "252", "70"],
+      optionsMr: ["२१०", "१२६", "२५२", "७०"],
+      answer: 2,
+      explanation: "Value ratio = 5×1 : 6×0.50 : 8×0.25 = 5 : 3 : 2 (total 10 units = Rs. 420 => 1 unit = Rs. 42). Value of 50 paise coins = 3 × 42 = Rs. 126 => Number of 50 paise coins = 126 × 2 = 252.",
+      explanationMr: "किमतीचे गुणोत्तर = ५×१ : ६×०.५० : ८×०.२५ = ५ : ३ : २ (एकूण १० भाग = ₹ ४२० => १ भाग = ₹ ४२). ५० पैशांच्या नाण्यांची किंमत = ३ × ४२ = ₹ १२६ => नाण्यांची संख्या = १२६ × २ = २५२."
     }
   ]
 });
