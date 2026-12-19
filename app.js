@@ -95,61 +95,90 @@
   }
 
   /* ================= DASHBOARD ================= */
-  function renderDashboard() {
-    const tests = window.MPSC_TESTS || [];
-    const listEl = document.getElementById("test-list");
-    listEl.innerHTML = "";
+  function buildTestCard(test) {
+    const history = getHistory(test.id);
+    const draft = getDraft(test.id);
+    const card = document.createElement("div");
+    card.className = "test-card" + (test.category === "Current Affairs" ? " test-card-ca" : "");
 
-    let completedCount = 0;
-
-    tests.forEach((test) => {
-      const history = getHistory(test.id);
-      const draft = getDraft(test.id);
-      if (history) completedCount++;
-
-      const card = document.createElement("div");
-      card.className = "test-card";
-
-      let lastAttemptHtml = "";
-      if (history) {
-        lastAttemptHtml = `
-          <div class="last-attempt-bar">
-            <span>Last Score: <strong>${history.score.toFixed(2)} / ${test.totalMarks}</strong></span>
-            <span>Accuracy: <strong>${history.accuracy}%</strong></span>
-          </div>
-        `;
-      }
-
-      card.innerHTML = `
-        <div>
-          <div class="test-card-top">
-            <span class="subject-tag">${test.subject}</span>
-            <span class="pyq-tag">${test.badge || "PYQ Aligned"}</span>
-          </div>
-          <h4>${test.title}</h4>
-          <p>${test.description}</p>
-        </div>
-        <div class="test-meta-row">
-          <span>📝 ${test.questions.length} Qs</span>
-          <span>⏱ ${test.durationMinutes} Mins</span>
-          <span>🎯 +${test.marksPerQuestion} / -${test.negativeMarks}</span>
-        </div>
-        ${lastAttemptHtml}
-        <div class="test-card-actions">
-          ${draft ? `<button class="btn btn-primary btn-block" data-action="resume" data-id="${test.id}">Resume Test</button>` : ""}
-          <button class="btn ${draft ? "btn-secondary" : "btn-primary"} btn-block" data-action="start" data-id="${test.id}">
-            ${draft ? "Restart" : history ? "Retake Test" : "Start Test"}
-          </button>
-          ${history ? `<button class="btn btn-secondary" data-action="view-result" data-id="${test.id}">Analysis</button>` : ""}
+    let lastAttemptHtml = "";
+    if (history) {
+      lastAttemptHtml = `
+        <div class="last-attempt-bar">
+          <span>Last Score: <strong>${history.score.toFixed(2)} / ${test.totalMarks}</strong></span>
+          <span>Accuracy: <strong>${history.accuracy}%</strong></span>
         </div>
       `;
-      listEl.appendChild(card);
+    }
+
+    card.innerHTML = `
+      <div>
+        <div class="test-card-top">
+          <span class="subject-tag">${test.subject}</span>
+          <span class="pyq-tag">${test.badge || "PYQ Aligned"}</span>
+        </div>
+        <h4>${test.title}</h4>
+        <p>${test.description}</p>
+      </div>
+      <div class="test-meta-row">
+        <span>📝 ${test.questions.length} Qs</span>
+        <span>⏱ ${test.durationMinutes} Mins</span>
+        <span>🎯 +${test.marksPerQuestion} / -${test.negativeMarks}</span>
+      </div>
+      ${lastAttemptHtml}
+      <div class="test-card-actions">
+        ${draft ? `<button class="btn btn-primary btn-block" data-action="resume" data-id="${test.id}">Resume Test</button>` : ""}
+        <button class="btn ${draft ? "btn-secondary" : "btn-primary"} btn-block" data-action="start" data-id="${test.id}">
+          ${draft ? "Restart" : history ? "Retake Test" : "Start Test"}
+        </button>
+        ${history ? `<button class="btn btn-secondary" data-action="view-result" data-id="${test.id}">Analysis</button>` : ""}
+      </div>
+    `;
+    return { card, completed: Boolean(history) };
+  }
+
+  function renderDashboard() {
+    const tests = window.MPSC_TESTS || [];
+    const coreEl = document.getElementById("test-list");
+    const ca2026El = document.getElementById("ca-2026-list");
+    const ca2025El = document.getElementById("ca-2025-list");
+    coreEl.innerHTML = "";
+    if (ca2026El) ca2026El.innerHTML = "";
+    if (ca2025El) ca2025El.innerHTML = "";
+
+    let completedCount = 0;
+    const coreTests = tests.filter((t) => t.category !== "Current Affairs");
+    const ca2026Tests = tests
+      .filter((t) => t.category === "Current Affairs" && t.sortOrder >= 202601)
+      .sort((a, b) => (a.sortOrder || 0) - (b.sortOrder || 0));
+    const ca2025Tests = tests
+      .filter((t) => t.category === "Current Affairs" && t.sortOrder < 202601)
+      .sort((a, b) => (a.sortOrder || 0) - (b.sortOrder || 0));
+
+    coreTests.forEach((t) => {
+      const res = buildTestCard(t);
+      if (res.completed) completedCount++;
+      coreEl.appendChild(res.card);
     });
+    if (ca2026El) {
+      ca2026Tests.forEach((t) => {
+        const res = buildTestCard(t);
+        if (res.completed) completedCount++;
+        ca2026El.appendChild(res.card);
+      });
+    }
+    if (ca2025El) {
+      ca2025Tests.forEach((t) => {
+        const res = buildTestCard(t);
+        if (res.completed) completedCount++;
+        ca2025El.appendChild(res.card);
+      });
+    }
 
     document.getElementById("stat-tests-count").textContent = tests.length;
     document.getElementById("stat-attempts-count").textContent = completedCount;
 
-    listEl.querySelectorAll("button[data-action]").forEach((btn) => {
+    document.querySelectorAll("#view-dashboard button[data-action]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const id = btn.getAttribute("data-id");
         const action = btn.getAttribute("data-action");

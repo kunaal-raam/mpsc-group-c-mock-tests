@@ -910,3 +910,71 @@ body {
   .lang-btn { padding: 4px 6px; font-size: 0.7rem; }
   .timer-pill { padding: 5px 8px; font-size: 0.88rem; }
 }
+
+/* ================= CURRENT AFFAIRS SECTION ================= */
+.section-nav-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 18px 0;
+}
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: #e2e8f0;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.nav-pill:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08); }
+.nav-pill-ca {
+  background: linear-gradient(135deg, #0f766e, #1e3a8a);
+  color: #ffffff;
+  border-color: transparent;
+}
+.dash-section { margin-bottom: 32px; }
+.ca-section-wrap {
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 2px dashed #cbd5e1;
+}
+.ca-kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0f766e;
+  background: #ccfbf1;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.ca-sub-note {
+  margin: 0 0 14px 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+.ca-subhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 12px 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+.ca-pill-core, .ca-pill-buf {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.ca-pill-core { background: #dbeafe; color: #1e40af; }
+.ca-pill-buf { background: #fef3c7; color: #92400e; }
+.test-card-ca { border-top: 3px solid #0f766e; }
