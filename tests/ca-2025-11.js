@@ -8,55 +8,55 @@ window.MPSC_TESTS.push({
     "title":  "Current Affairs — November 2025 (50 MCQs)",
     "shortTitle":  "November 2025",
     "badge":  "CA • 2025 Buffer • 50 Qs",
-    "description":  "50 MPSC-DNA MCQs from November 2025 notes: Doha Social Dev Summit (PYQ), COP30 Belém, G20 Johannesburg, Booker Prize 2025, 4 Labour Codes, Women\u0027s ODI WC 2025.",
+    "description":  "50 MPSC-DNA MCQs from November 2025 notes: Doha Social Dev Summit, COP30 Belém, G20 Johannesburg, Booker Prize 2025, 4 Labour Codes, Women\u0027s ODI WC 2025.",
     "durationMinutes":  30,
     "totalMarks":  50,
     "marksPerQuestion":  1,
     "negativeMarks":  0.25,
     "questions":  [
                       {
-                          "section":  "November 2025 CA • PYQ",
+                          "section":  "November 2025 CA",
                           "question":  "Where was the Second World Summit for Social Development held from 4 to 6 November 2025?",
                           "options":  [
-                                          "Doha, Qatar",
-                                          "Copenhagen, Denmark",
+                                          "Baku, Azerbaijan",
                                           "Geneva, Switzerland",
-                                          "Baku, Azerbaijan"
+                                          "Doha, Qatar",
+                                          "Copenhagen, Denmark"
                                       ],
-                          "answer":  0,
-                          "explanation":  "(PYQ): 2nd World Summit for Social Development was held in Doha, Qatar (4–6 Nov 2025), 30 years after the 1995 Copenhagen Summit."
+                          "answer":  2,
+                          "explanation":  "The 2nd World Summit for Social Development was held in Doha, Qatar (4-6 Nov 2025), 30 years after the 1995 Copenhagen Summit."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Who took oath as the 53rd Chief Justice of India on 24 November 2025?",
                           "options":  [
+                                          "Justice Sanjiv Khanna",
                                           "Justice B.R. Gavai",
                                           "Justice Surya Kant",
-                                          "Justice Sanjiv Khanna",
                                           "Justice Vikram Nath"
                                       ],
-                          "answer":  1,
+                          "answer":  2,
                           "explanation":  "Justice Surya Kant was sworn in as the 53rd Chief Justice of India on 24 November 2025 by President Droupadi Murmu, succeeding Justice B.R. Gavai. His tenure runs till February 2027."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Which author won the 2025 Booker Prize for the novel Flesh?",
                           "options":  [
-                                          "Kiran Desai",
                                           "Banu Mushtaq",
-                                          "David Szalay",
-                                          "Samantha Harvey"
+                                          "Kiran Desai",
+                                          "Samantha Harvey",
+                                          "David Szalay"
                                       ],
-                          "answer":  2,
-                          "explanation":  "/ Q24 / Q48: Flesh by David Szalay won the 2025 Booker Prize; Banu Mushtaq (Heart Lamp, tr. Deepa Bhasthi) won the International Booker Prize 2025; Kiran Desai was shortlisted for The Loneliness of Sonia and Sunny."
+                          "answer":  3,
+                          "explanation":  "Flesh by David Szalay won the 2025 Booker Prize; Banu Mushtaq (Heart Lamp, tr. Deepa Bhasthi) won the International Booker Prize 2025; Kiran Desai was shortlisted for The Loneliness of Sonia and Sunny."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Which country hosted the 20th G20 Leaders\u0027 Summit (22–23 November 2025), the first-ever G20 summit on the African continent?",
                           "options":  [
                                           "Egypt",
-                                          "Kenya",
                                           "Nigeria",
+                                          "Kenya",
                                           "South Africa"
                                       ],
                           "answer":  3,
@@ -66,24 +66,24 @@ window.MPSC_TESTS.push({
                           "section":  "November 2025 CA",
                           "question":  "India won its maiden ICC Women\u0027s Cricket World Cup title on 2 November 2025 by defeating which team in the final at Navi Mumbai?",
                           "options":  [
-                                          "South Africa",
                                           "Australia",
+                                          "South Africa",
                                           "England",
                                           "New Zealand"
                                       ],
-                          "answer":  0,
+                          "answer":  1,
                           "explanation":  "India (298/7) defeated South Africa (246) by 52 runs on 2 November 2025 at Dr. DY Patil Sports Academy, Navi Mumbai to win its maiden ICC Women\u0027s Cricket World Cup title."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Who was named Player of the Tournament in the ICC Women\u0027s Cricket World Cup 2025?",
                           "options":  [
-                                          "Shafali Verma",
                                           "Deepti Sharma",
+                                          "Shafali Verma",
                                           "Harmanpreet Kaur",
                                           "Smriti Mandhana"
                                       ],
-                          "answer":  1,
+                          "answer":  0,
                           "explanation":  "Deepti Sharma was named Player of the Tournament in the ICC Women\u0027s Cricket World Cup 2025 after taking 22 wickets overall and delivering 58 runs and 5/39 in the final."
                       },
                       {
@@ -91,23 +91,23 @@ window.MPSC_TESTS.push({
                           "question":  "Which heavy communication satellite (~4,400 kg) was launched by ISRO aboard LVM3-M5 on 2 November 2025?",
                           "options":  [
                                           "EOS-09",
+                                          "GSAT-24",
                                           "RISAT-2BR2",
-                                          "CMS-03 (GSAT-7R)",
-                                          "GSAT-24"
+                                          "CMS-03 (GSAT-7R)"
                                       ],
-                          "answer":  2,
+                          "answer":  3,
                           "explanation":  "ISRO launched CMS-03 (GSAT-7R), India\u0027s heaviest communication satellite (~4,400 kg), aboard LVM3-M5 (\"Bahubali\") from Sriharikota on 2 November 2025 into GTO for strategic and naval communications."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "In which Brazilian city was the UN Climate Change Conference (COP30) held from 10 to 21 November 2025?",
                           "options":  [
-                                          "Rio de Janeiro",
                                           "Brasília",
-                                          "Manaus",
-                                          "Belém"
+                                          "Belém",
+                                          "Rio de Janeiro",
+                                          "Manaus"
                                       ],
-                          "answer":  3,
+                          "answer":  1,
                           "explanation":  "COP30 was held in Belém, Brazil (in the Amazon) from 10 to 21 November 2025 as the \"Implementation COP\". It pushed the Baku-to-Belém climate finance roadmap and launched the Tropical Forests Forever Facility (TFFF)."
                       },
                       {
@@ -115,9 +115,9 @@ window.MPSC_TESTS.push({
                           "question":  "On which date did all four consolidated Labour Codes come into effect nationwide in India?",
                           "options":  [
                                           "21 November 2025",
-                                          "1 November 2025",
                                           "14 November 2025",
-                                          "26 November 2025"
+                                          "26 November 2025",
+                                          "1 November 2025"
                                       ],
                           "answer":  0,
                           "explanation":  "All four consolidated Labour Codes came into force nationwide on 21 November 2025, replacing 29 central labour laws and extending social security to gig and unorganized workers."
@@ -126,72 +126,72 @@ window.MPSC_TESTS.push({
                           "section":  "November 2025 CA",
                           "question":  "Who chaired the 16th Finance Commission that submitted its 2026–31 report to the President on 17 November 2025?",
                           "options":  [
-                                          "N.K. Singh",
                                           "Dr. Arvind Panagariya",
                                           "Bibek Debroy",
+                                          "N.K. Singh",
                                           "Dr. Raghuram Rajan"
                                       ],
-                          "answer":  1,
+                          "answer":  0,
                           "explanation":  "The 16th Finance Commission, chaired by Dr. Arvind Panagariya, submitted its 2026–31 report to President Droupadi Murmu on 17 November 2025. It retained vertical tax devolution to states at 41% of the divisible pool."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "In the November 2025 Bihar Legislative Assembly elections (243 seats), how many seats did the NDA win?",
                           "options":  [
-                                          "174",
-                                          "186",
                                           "202",
-                                          "215"
+                                          "174",
+                                          "215",
+                                          "186"
                                       ],
-                          "answer":  2,
+                          "answer":  0,
                           "explanation":  "In the 243-seat Bihar Legislative Assembly election (results 14 November 2025), the NDA won a landslide 202 seats—BJP 89, JD(U) 85, and LJP-RV 19—while RJD won 25 seats."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Who took oath as the Chief Minister of Bihar for a record 10th time on 20 November 2025?",
                           "options":  [
-                                          "Samrat Choudhary",
-                                          "Chirag Paswan",
                                           "Tejashwi Yadav",
-                                          "Nitish Kumar"
+                                          "Chirag Paswan",
+                                          "Nitish Kumar",
+                                          "Samrat Choudhary"
                                       ],
-                          "answer":  3,
+                          "answer":  2,
                           "explanation":  "JD(U) leader Nitish Kumar took oath as Chief Minister of Bihar for a record 10th time on 20 November 2025 at Gandhi Maidan, Patna, administered by Governor Arif Mohammed Khan."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Which film won the Golden Peacock Award for Best Feature Film at the 56th IFFI in Goa?",
                           "options":  [
+                                          "Toxic",
                                           "Skin of Youth",
-                                          "Safe House",
                                           "Little Trouble Girls",
-                                          "Toxic"
+                                          "Safe House"
                                       ],
-                          "answer":  0,
+                          "answer":  1,
                           "explanation":  "Vietnamese drama Skin of Youth, directed by Ashleigh Mayfair, won the Golden Peacock Award for Best Feature Film at the 56th IFFI in Goa."
                       },
                       {
                           "section":  "November 2025 CA",
-                          "question":  "Who won the 74th Miss Universe 2025 crown in Bangkok, Thailand?",
+                          "question":  "On 7 November 2025, PM Narendra Modi inaugurated the year-long commemoration of the 150th anniversary of \u0027Vande Mataram\u0027 in New Delhi. Which commemorative coin denomination was released on the occasion?",
                           "options":  [
-                                          "Victoria Kjær Theilvig",
-                                          "Fátima Bosch",
-                                          "Maria Fernanda",
-                                          "Opal Suchata"
+                                          "₹150 coin",
+                                          "₹100 coin",
+                                          "₹200 coin",
+                                          "₹75 coin"
                                       ],
-                          "answer":  1,
-                          "explanation":  "Fátima Bosch of Mexico won the 74th Miss Universe 2025 crown held in Bangkok, Thailand."
+                          "answer":  0,
+                          "explanation":  "On 7 November 2025 (marking 150 years since Bankim Chandra Chattopadhyay composed \u0027Vande Mataram\u0027 on 7 November 1875), PM Modi inaugurated the year-long commemoration (Nov 2025–Nov 2026) at Indira Gandhi Indoor Stadium, New Delhi, releasing a ₹150 commemorative coin, a special postal stamp, and the portal vandemataram150.in."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Which country did India defeat by 7 wickets in the final to win the inaugural Women\u0027s Blind T20 World Cup 2025 in Colombo?",
                           "options":  [
-                                          "Sri Lanka",
                                           "Pakistan",
-                                          "Nepal",
-                                          "Bangladesh"
+                                          "Sri Lanka",
+                                          "Bangladesh",
+                                          "Nepal"
                                       ],
-                          "answer":  2,
+                          "answer":  3,
                           "explanation":  "India defeated Nepal by 7 wickets in the final at Colombo, Sri Lanka to lift the inaugural Women\u0027s Blind T20 World Cup 2025 trophy."
                       },
                       {
@@ -199,23 +199,23 @@ window.MPSC_TESTS.push({
                           "question":  "What was India\u0027s rank in the Climate Change Performance Index (CCPI) 2026 released during COP30 in November 2025?",
                           "options":  [
                                           "7th",
-                                          "10th",
+                                          "23rd",
                                           "17th",
-                                          "23rd"
+                                          "10th"
                                       ],
-                          "answer":  3,
-                          "explanation":  "/ Q34: At COP30 (Belém), TFFF was launched, and India dropped 13 places in CCPI 2026 from 10th to 23rd (\"medium performer\")."
+                          "answer":  1,
+                          "explanation":  "At COP30 (Belém, Brazil), the Tropical Forests Forever Facility (TFFF) was launched, and India dropped 13 places in CCPI 2026 from 10th to 23rd (\u0027medium performer\u0027)."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Who was appointed Chairman of the Central Board of Indirect Taxes \u0026 Customs (CBIC) in November 2025?",
                           "options":  [
+                                          "Tuhin Kanta Pandey",
                                           "Vivek Chaturvedi",
-                                          "Sanjay Kumar Agarwal",
                                           "Ravi Agrawal",
-                                          "Tuhin Kanta Pandey"
+                                          "Sanjay Kumar Agarwal"
                                       ],
-                          "answer":  0,
+                          "answer":  1,
                           "explanation":  "Vivek Chaturvedi (IRS-1990) was appointed Chairman of the Central Board of Indirect Taxes \u0026 Customs (CBIC) in November 2025, succeeding Sanjay Kumar Agarwal."
                       },
                       {
@@ -223,19 +223,19 @@ window.MPSC_TESTS.push({
                           "question":  "What was India\u0027s real GDP growth rate in Q2 FY2025–26 (July–September) as released in late November 2025?",
                           "options":  [
                                           "7.4%",
-                                          "8.2%",
                                           "6.7%",
-                                          "8.8%"
+                                          "8.8%",
+                                          "8.2%"
                                       ],
-                          "answer":  1,
+                          "answer":  3,
                           "explanation":  "NSO data released in late November 2025 showed India\u0027s real GDP grew 8.2% in Q2 FY2025–26 (July–September), driven by domestic consumption and investment."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "What was the theme of Constitution Day 2025 (Samvidhan Diwas, 26 November)?",
                           "options":  [
-                                          "Samvidhan Aur Vikas",
                                           "Republic at 75",
+                                          "Samvidhan Aur Vikas",
                                           "Hamara Samvidhan – Hamara Swabhiman",
                                           "Justice, Liberty, Equality"
                                       ],
@@ -246,12 +246,12 @@ window.MPSC_TESTS.push({
                           "section":  "November 2025 CA",
                           "question":  "Which Indian Naval Ship represented India in the 29th edition of Exercise Malabar 2025 off Guam?",
                           "options":  [
-                                          "INS Vikrant",
-                                          "INS Shivalik",
                                           "INS Kolkata",
-                                          "INS Sahyadri"
+                                          "INS Sahyadri",
+                                          "INS Shivalik",
+                                          "INS Vikrant"
                                       ],
-                          "answer":  3,
+                          "answer":  1,
                           "explanation":  "INS Sahyadri represented the Indian Navy in the 29th edition of Exercise Malabar 2025 (10–18 November) held off Guam in the Northern Pacific alongside the US, Japan, and Australia."
                       },
                       {
@@ -259,9 +259,9 @@ window.MPSC_TESTS.push({
                           "question":  "In Maharashtra\u0027s November 2025 cabinet decision, the enhanced health cover limit under the combined MJPJAY–PMJAY scheme for serious illnesses was raised to:",
                           "options":  [
                                           "₹10 lakh",
+                                          "₹15 lakh",
                                           "₹7.5 lakh",
-                                          "₹12 lakh",
-                                          "₹15 lakh"
+                                          "₹12 lakh"
                                       ],
                           "answer":  0,
                           "explanation":  "In November 2025, the Maharashtra Cabinet chaired by CM Devendra Fadnavis raised the serious-illness health cover limit under the combined MJPJAY–PMJAY scheme to ₹10 lakh."
@@ -271,11 +271,11 @@ window.MPSC_TESTS.push({
                           "question":  "Exercise Garuda-25 (8th edition) between the IAF and French Air \u0026 Space Force was held at which air base?",
                           "options":  [
                                           "Jodhpur",
-                                          "Mont-de-Marsan",
                                           "Istres",
+                                          "Mont-de-Marsan",
                                           "Ambala"
                                       ],
-                          "answer":  1,
+                          "answer":  2,
                           "explanation":  "The 8th edition of Exercise Garuda-25 (16–27 November 2025) between the IAF (Su-30MKI, IL-78, C-17) and the French Air \u0026 Space Force was held at Mont-de-Marsan Air Base, France."
                       },
                       {
@@ -328,7 +328,7 @@ window.MPSC_TESTS.push({
                       },
                       {
                           "section":  "November 2025 CA",
-                          "question":  "Consider the following statements about the G20 Johannesburg Summit 2025:\n1. Its core theme was \"Solidarity, Equality, Sustainability\".\n2. It was the second G20 summit hosted in Africa after Cairo 2022.\nWhich of the statements given above is/are correct?",
+                          "question":  "Consider the following statements about the 20th G20 Leaders\u0027 Summit in Johannesburg (22-23 November 2025):\n1. Its core theme under South Africa\u0027s presidency was \"Solidarity, Equality, Sustainability\".\n2. The African Union was formally admitted as a permanent G20 member at this Johannesburg Summit.\nWhich of the statements given above is/are correct?",
                           "options":  [
                                           "Only 2",
                                           "Both 1 and 2",
@@ -336,7 +336,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  2,
-                          "explanation":  "Johannesburg 2025 was the first-ever G20 summit held on the African continent."
+                          "explanation":  "Statement 1 is correct. Statement 2 is incorrect — while Johannesburg 2025 was the first-ever G20 summit on the African continent, the African Union had already been admitted as a permanent G20 member at the 18th G20 Summit in New Delhi (September 2023)."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -427,40 +427,40 @@ window.MPSC_TESTS.push({
                           "question":  "Match the Summit (Nov 2025) with its Host City:\nA. 2nd World Summit for Social Dev. — 1. Baku\nB. COP30 — 2. Johannesburg\nC. 20th G20 Summit — 3. Doha\nD. WTDC-25 — 4. Belém",
                           "options":  [
                                           "A-3, B-2, C-4, D-1",
-                                          "A-4, B-3, C-2, D-1",
                                           "A-3, B-4, C-2, D-1",
+                                          "A-4, B-3, C-2, D-1",
                                           "A-1, B-4, C-2, D-3"
                                       ],
-                          "answer":  2,
+                          "answer":  1,
                           "explanation":  "Correct matches: 2nd World Summit for Social Development — Doha (4–6 Nov), COP30 — Belém (10–21 Nov), 20th G20 Summit — Johannesburg (22–23 Nov), and WTDC-25 — Baku (concluded 28 Nov)."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Match the Defence Exercise (Nov 2025) with its Venue:\nA. Malabar 2025 — 1. Western Sector\nB. Garuda-25 — 2. Mahajan Ranges\nC. Ajeya Warrior-25 — 3. Mont-de-Marsan\nD. MahaGujRaj-25 — 4. Guam",
                           "options":  [
+                                          "A-4, B-3, C-2, D-1",
                                           "A-4, B-2, C-3, D-1",
                                           "A-3, B-4, C-2, D-1",
-                                          "A-4, B-3, C-1, D-2",
-                                          "A-4, B-3, C-2, D-1"
+                                          "A-4, B-3, C-1, D-2"
                                       ],
-                          "answer":  3,
+                          "answer":  0,
                           "explanation":  "Correct matches: Malabar 2025 — Guam, Garuda-25 — Mont-de-Marsan (France), Ajeya Warrior-25 — Mahajan Field Firing Ranges (Rajasthan), and MahaGujRaj-25 — Western Sector."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Match the 56th IFFI Award with its Winner:\nA. Golden Peacock — 1. Skin of Youth\nB. ICFT–UNESCO Gandhi Medal — 2. Safe House\nC. Best Actor (Male) — 3. Ubeimar Ríos\nD. Best Actor (Female) — 4. Jara Sofija Ostan",
                           "options":  [
-                                          "A-1, B-2, C-3, D-4",
-                                          "A-2, B-1, C-3, D-4",
                                           "A-1, B-2, C-4, D-3",
+                                          "A-2, B-1, C-3, D-4",
+                                          "A-1, B-2, C-3, D-4",
                                           "A-2, B-1, C-4, D-3"
                                       ],
-                          "answer":  0,
+                          "answer":  2,
                           "explanation":  "At the 56th IFFI Goa: Golden Peacock went to Skin of Youth (Vietnam), ICFT–UNESCO Gandhi Medal to Safe House (Norway), Best Actor (Male) to Ubeimar Ríos, and Best Actor (Female) to Jara Sofija Ostan."
                       },
                       {
                           "section":  "November 2025 CA",
-                          "question":  "Match the Person with their Role / Distinction (Nov 2025):\nA. Justice Surya Kant — 1. CBIC Chairman\nB. Vivek Chaturvedi — 2. 53rd CJI\nC. Baba Kalyani — 3. 16th FC Chairman\nD. Dr. Arvind Panagariya — 4. Indian of the Year (Business)",
+                          "question":  "Match the Person with their Role / Office (Nov 2025):\nA. Justice Surya Kant   1. CBIC Chairman\nB. Vivek Chaturvedi   2. 53rd CJI\nC. Arif Mohammed Khan   3. 16th FC Chairman\nD. Dr. Arvind Panagariya   4. Governor of Bihar",
                           "options":  [
                                           "A-2, B-1, C-3, D-4",
                                           "A-2, B-1, C-4, D-3",
@@ -468,74 +468,74 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-4, D-1"
                                       ],
                           "answer":  1,
-                          "explanation":  "Correct matches: Justice Surya Kant — 53rd CJI, Vivek Chaturvedi — CBIC Chairman, Baba Kalyani (Bharat Forge CMD) — CNN-News18 Indian of the Year (Business), and Dr. Arvind Panagariya — 16th FC Chairman."
+                          "explanation":  "Correct matches: Justice Surya Kant (53rd CJI, oath 24 Nov 2025), Vivek Chaturvedi (CBIC Chairman), Arif Mohammed Khan (Governor of Bihar, administered oath to CM Nitish Kumar on 20 Nov 2025), and Dr. Arvind Panagariya (16th Finance Commission Chairman)."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Match the Book with its Author:\nA. Flesh — 1. Berjis Desai\nB. The Loneliness of Sonia and Sunny — 2. Harish Bhatt\nC. Doing the Right Thing — 3. David Szalay\nD. Modi\u0027s Mission — 4. Kiran Desai",
                           "options":  [
-                                          "A-3, B-4, C-1, D-2",
-                                          "A-4, B-3, C-2, D-1",
+                                          "A-3, B-2, C-4, D-1",
                                           "A-3, B-4, C-2, D-1",
-                                          "A-3, B-2, C-4, D-1"
+                                          "A-3, B-4, C-1, D-2",
+                                          "A-4, B-3, C-2, D-1"
                                       ],
-                          "answer":  2,
+                          "answer":  1,
                           "explanation":  "Correct author pairings: Flesh — David Szalay, The Loneliness of Sonia and Sunny — Kiran Desai, Doing the Right Thing — Harish Bhatt, and Modi\u0027s Mission — Berjis Desai."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Match the November 2025 Day with its Date:\nA. World Tsunami Awareness Day — 1. 26 Nov\nB. National Cancer Awareness Day — 2. 9 Nov\nC. National Legal Services Day — 3. 7 Nov\nD. Constitution Day — 4. 5 Nov",
                           "options":  [
-                                          "A-4, B-2, C-3, D-1",
-                                          "A-3, B-4, C-2, D-1",
+                                          "A-4, B-3, C-2, D-1",
                                           "A-4, B-3, C-1, D-2",
-                                          "A-4, B-3, C-2, D-1"
+                                          "A-4, B-2, C-3, D-1",
+                                          "A-3, B-4, C-2, D-1"
                                       ],
-                          "answer":  3,
+                          "answer":  0,
                           "explanation":  "Correct November dates: World Tsunami Awareness Day — 5 Nov, National Cancer Awareness Day — 7 Nov, National Legal Services Day — 9 Nov, and Constitution Day — 26 Nov."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Match the Maharashtra Cabinet Item (Nov 2025) with its Location / Detail:\nA. 30,000-house PMAY exemption — 1. Kumbhari, Solapur\nB. New Govt Polytechnic College — 2. Mul, Chandrapur\nC. ₹7 cr/yr technical grant (5 yrs) — 3. LIT Nagpur\nD. Loan guarantee via HUDCO — 4. Virar–Alibaug Corridor",
                           "options":  [
-                                          "A-1, B-2, C-3, D-4",
+                                          "A-1, B-2, C-4, D-3",
                                           "A-2, B-1, C-3, D-4",
-                                          "A-1, B-3, C-2, D-4",
-                                          "A-1, B-2, C-4, D-3"
+                                          "A-1, B-2, C-3, D-4",
+                                          "A-1, B-3, C-2, D-4"
                                       ],
-                          "answer":  0,
+                          "answer":  2,
                           "explanation":  "Maharashtra Cabinet items: 30,000-house PMAY exemption — Kumbhari (Solapur), new govt polytechnic — Mul (Chandrapur), ₹7 cr/yr grant for 5 yrs — LIT Nagpur, and HUDCO loan guarantee — Virar–Alibaug Multi-Modal Corridor."
                       },
                       {
                           "section":  "November 2025 CA",
-                          "question":  "Match the November 2025 Obituary with their Field:\nA. Dharmendra — 1. Kannada actor (KGF)\nB. Sulakshana Pandit — 2. Hindi cinema actor (Sholay)\nC. Harish Rai — 3. Actress \u0026 playback singer",
+                          "question":  "Match the following November 2025 national/cultural milestones with their key facts:\nA. 56th IFFI Goa (Country of Focus)   1. 150th birth anniversary (15 Nov 2025)\nB. 56th IFFI Goa (Opening Film)   2. The Blue Trail\nC. Bhagwan Birsa Munda   3. Japan",
                           "options":  [
-                                          "A-2, B-1, C-3",
                                           "A-2, B-3, C-1",
+                                          "A-3, B-1, C-2",
                                           "A-3, B-2, C-1",
-                                          "A-1, B-3, C-2"
+                                          "A-1, B-2, C-3"
                                       ],
-                          "answer":  1,
-                          "explanation":  "Correct November 2025 obituaries: Dharmendra (d. 24 Nov, age 89) — Hindi cinema actor (Sholay), Sulakshana Pandit (d. 7 Nov) — actress \u0026 playback singer, and Harish Rai — Kannada actor (KGF)."
+                          "answer":  2,
+                          "explanation":  "At the 56th IFFI Goa (20–28 Nov 2025; \u003e240 films from 81 countries), Japan was the Country of Focus and \u0027The Blue Trail\u0027 (dir. Gabriel Mascaro) was the Opening Film. On 15 November 2025, India celebrated the 150th birth anniversary of Bhagwan Birsa Munda (Janjatiya Gaurav Divas)."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Arrange the following November 2025 events in correct chronological order:\n1. Submission of 16th Finance Commission report\n2. ISRO LVM3-M5 / CMS-03 launch\n3. Implementation of Four Labour Codes\n4. Swearing-in of Justice Surya Kant as 53rd CJI",
                           "options":  [
-                                          "2, 1, 4, 3",
-                                          "1, 2, 3, 4",
                                           "2, 1, 3, 4",
+                                          "1, 2, 3, 4",
+                                          "2, 1, 4, 3",
                                           "2, 3, 1, 4"
                                       ],
-                          "answer":  2,
+                          "answer":  0,
                           "explanation":  "CMS-03 launch (2 Nov) → 16th FC report (17 Nov) → 4 Labour Codes (21 Nov) → CJI Surya Kant oath (24 Nov)."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Arrange the following international summits of November 2025 in chronological order (earliest to latest):\n1. 20th G20 Summit (Johannesburg)\n2. 2nd World Summit for Social Development (Doha)\n3. Start of COP30 (Belém)",
                           "options":  [
-                                          "3, 2, 1",
                                           "2, 1, 3",
+                                          "3, 2, 1",
                                           "1, 2, 3",
                                           "2, 3, 1"
                                       ],
@@ -546,12 +546,12 @@ window.MPSC_TESTS.push({
                           "section":  "November 2025 CA",
                           "question":  "Which of the following Labour Codes were implemented on 21 November 2025?\n1. Code on Wages, 2019   2. Industrial Relations Code, 2020   3. Code on Social Security, 2020   4. OSHWC Code, 2020",
                           "options":  [
-                                          "1, 2, 3 and 4",
+                                          "2, 3 and 4 only",
                                           "1 and 2 only",
                                           "1, 2 and 3 only",
-                                          "2, 3 and 4 only"
+                                          "1, 2, 3 and 4"
                                       ],
-                          "answer":  0,
+                          "answer":  3,
                           "explanation":  "All four Labour Codes—Code on Wages (2019), Industrial Relations Code (2020), Code on Social Security (2020), and OSHWC Code (2020)—came into effect nationwide on 21 November 2025, replacing 29 central laws."
                       },
                       {
@@ -559,60 +559,60 @@ window.MPSC_TESTS.push({
                           "question":  "Which of the following statements about Maharashtra in Nov 2025 are true?\n1. A dedicated Urban Health Directorate was approved.\n2. NHM contractual employees with 10+ years of service got a one-time regularization approval.\n3. Kashi Tamil Sangamam 4.0 was hosted in Pune.",
                           "options":  [
                                           "1, 2 and 3",
-                                          "1 and 2 only",
                                           "2 and 3 only",
-                                          "1 and 3 only"
+                                          "1 and 3 only",
+                                          "1 and 2 only"
                                       ],
-                          "answer":  1,
+                          "answer":  3,
                           "explanation":  "Kashi Tamil Sangamam 4.0 was hosted in Varanasi, Uttar Pradesh (not Pune)."
                       },
                       {
                           "section":  "November 2025 CA",
-                          "question":  "Which of the following is NOT a member of the Quad navies that participated in Exercise Malabar 2025?",
+                          "question":  "Which of the following statements regarding the Tropical Forests Forever Facility (TFFF) launched at COP30 in Belém, Brazil (November 2025) is INCORRECT?",
                           "options":  [
-                                          "India",
-                                          "Australia",
-                                          "France",
-                                          "Japan"
+                                          "It is structured entirely as a mandatory UN-assessed grant fund with zero private capital.",
+                                          "It provides results-based annual payments to tropical forest countries maintaining low deforestation.",
+                                          "It is a Global South-led blended-finance mechanism targeting $125 billion in total capital.",
+                                          "India joined the initiative as an Observer during the COP30 Leaders\u0027 Summit."
                                       ],
-                          "answer":  2,
-                          "explanation":  "Quad = India, US, Japan, Australia. France joined bilateral air drill Garuda-25, not Malabar."
+                          "answer":  0,
+                          "explanation":  "Statement (d) is incorrect. TFFF is a blended-finance mechanism targeting ~ billion (~ billion public/philanthropic sponsor capital leveraging ~ billion private market capital), NOT a mandatory UN-assessed grant fund. India officially joined TFFF as an Observer at COP30."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Which of the following pairs regarding November 2025 sports \u0026 awards is INCORRECT?",
                           "options":  [
-                                          "Women\u0027s ODI WC Final — DY Patil Stadium, Navi Mumbai",
                                           "Women\u0027s Blind T20 WC Winner — India",
-                                          "Miss Universe 2025 — Fátima Bosch (Mexico)",
-                                          "Booker Prize 2025 — Banu Mushtaq (Flesh)"
+                                          "56th IFFI Golden Peacock — Skin of Youth (Vietnam)",
+                                          "Booker Prize 2025 — Banu Mushtaq (Flesh)",
+                                          "Women\u0027s ODI WC Final — DY Patil Stadium, Navi Mumbai"
                                       ],
-                          "answer":  3,
+                          "answer":  2,
                           "explanation":  "David Szalay won the 2025 Booker Prize for Flesh. Banu Mushtaq won the separate International Booker Prize 2025 for Heart Lamp (translated by Deepa Bhasthi)."
                       },
                       {
                           "section":  "November 2025 CA",
                           "question":  "Which of the following was NOT true about the November 2025 Bihar Assembly Election?",
                           "options":  [
-                                          "Votes were counted on 24 November 2025",
-                                          "Total assembly strength is 243 seats",
                                           "Voter turnout was roughly 67.25%",
-                                          "NDA won 202 seats"
+                                          "Votes were counted on 24 November 2025",
+                                          "NDA won 202 seats",
+                                          "Total assembly strength is 243 seats"
                                       ],
-                          "answer":  0,
+                          "answer":  1,
                           "explanation":  "Bihar votes were counted and results declared on 14 November 2025 (not 24 Nov)."
                       },
                       {
                           "section":  "November 2025 CA",
-                          "question":  "Which of the following statements about important days in November 2025 is INCORRECT?",
+                          "question":  "Which of the following November 2025 milestone/observance pairs is INCORRECT?",
                           "options":  [
-                                          "1 November — World Vegan Day",
-                                          "14 November — World Television Day",
-                                          "20 November — World Children\u0027s Day",
-                                          "25 November — International Day for Elimination of Violence against Women"
+                                          "7 November 2025 — 150th anniversary launch of Vande Mataram",
+                                          "15 November 2025 — 150th birth anniversary of Birsa Munda (Janjatiya Gaurav Divas)",
+                                          "21 November 2025 — Implementation of all four Labour Codes nationwide",
+                                          "26 November 2025 — Official launch of Janjatiya Gaurav Varsh Pakhwada"
                                       ],
-                          "answer":  1,
-                          "explanation":  "World Television Day is 21 November; 14 November is Children\u0027s Day (India)."
+                          "answer":  3,
+                          "explanation":  "Option (d) is incorrect. Janjatiya Gaurav Varsh Pakhwada was observed from 1 to 15 November 2025 (culminating on 15 Nov, Birsa Munda\u0027s 150th birth anniversary). 26 November is Constitution Day (Samvidhan Diwas), observed in 2025 with the theme \u0027Hamara Samvidhan – Hamara Swabhiman\u0027."
                       }
                   ]
 });
