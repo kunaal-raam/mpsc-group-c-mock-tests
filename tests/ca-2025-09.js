@@ -1,4 +1,4 @@
-﻿window.MPSC_TESTS = window.MPSC_TESTS || [];
+window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "ca-2025-09",
     "category":  "Current Affairs",
@@ -24,7 +24,7 @@ window.MPSC_TESTS.push({
                                           "Jagdeep Dhankhar"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "NDA candidate and former Maharashtra Governor C.P. Radhakrishnan won the 17th Vice-Presidential election with 452 of 767 valid votes, defeating B. Sudershan Reddy. He assumed office as India\u0027s 15th Vice President on 12 September 2025."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -36,7 +36,7 @@ window.MPSC_TESTS.push({
                                           "Kalraj Mishra"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Gujarat Governor Acharya Devvrat took oath on 15 September 2025 with additional charge as Governor of Maharashtra. He succeeded C.P. Radhakrishnan following the latter\u0027s election as Vice President of India."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -48,7 +48,7 @@ window.MPSC_TESTS.push({
                                           "Fourth"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "In the 6th edition of the State Energy Efficiency Index (SEEI) 2024 (for FY 2023–24, by BEE and AEEE), Maharashtra ranked 1st in Group 1 (\u003e15 MToE energy consumption) under the Front Runner category (\u003e60% score)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -60,7 +60,7 @@ window.MPSC_TESTS.push({
                                           "Nagpur–Nagbhid"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "The Maharashtra Cabinet approved an additional allocation of over ₹491 crore to convert the 116 km narrow-gauge Nagpur–Nagbhid railway line into broad-gauge to strengthen connectivity in Vidarbha."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -72,7 +72,7 @@ window.MPSC_TESTS.push({
                                           "Nashik"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The Maharashtra Cabinet waived approximately ₹9 crore in stamp duty and registration charges for 884 residential units built for women beedi workers in Solapur."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -84,7 +84,7 @@ window.MPSC_TESTS.push({
                                           "Mithun Chakraborty"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Malayalam actor Mohanlal was conferred the Dadasaheb Phalke Award (for 2023) by President Droupadi Murmu on 23 September 2025 at Vigyan Bhawan, New Delhi, during the 71st National Film Awards ceremony."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                                           "Sam Bahadur"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Directed by Vidhu Vinod Chopra, 12th Fail won Best Feature Film at the 71st National Film Awards presented on 23 September 2025, which honoured films certified in 2023."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -108,7 +108,7 @@ window.MPSC_TESTS.push({
                                           "Shah Rukh Khan"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Shah Rukh Khan (for Jawan, his first National Award) shared the Best Actor honour with Vikrant Massey (for 12th Fail) at the 71st National Film Awards."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                                           "Goonj"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Founded in 2007 by Safeena Husain, Educate Girls (Foundation to Educate Girls Globally) became the first-ever Indian organization to win the Ramon Magsaysay Award in 2025 for returning out-of-school rural girls to classrooms."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -132,7 +132,7 @@ window.MPSC_TESTS.push({
                                           "New Delhi, India"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "The 25th SCO Council of Heads of State Summit was held from 31 August to 1 September 2025 at Tianjin Meijiang International Convention \u0026 Exhibition Center, China, under President Xi Jinping\u0027s rotating chair; PM Narendra Modi attended."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -144,7 +144,7 @@ window.MPSC_TESTS.push({
                                           "Association for Democratic Reforms v. UOI"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "In Mansi Brar Fernandes v. Shubha Sharma (12 September 2025), Justices J.B. Pardiwala and R. Mahadevan held the right to housing and timely possession to be a facet of Article 21 and barred speculative investors from misusing IBC Section 7."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -156,7 +156,7 @@ window.MPSC_TESTS.push({
                                           "38th"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "In WIPO\u0027s Global Innovation Index (GII) 2025 covering 139 economies, India ranked 38th (up from 48th in 2020 and 66th in 2019). It retained #1 among lower-middle-income economies and in Central and Southern Asia."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -168,7 +168,7 @@ window.MPSC_TESTS.push({
                                           "Air Force Station Jodhpur"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "The IAF de-inducted its MiG-21 fighter jets at Air Force Station Chandigarh on 26 September 2025 after 62 years of service since 1963. The final two operational squadrons were No. 23 \"Panthers\" and No. 3 \"Cobras\"."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                                           "5,000 km"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "DRDO and the Strategic Forces Command (SFC) conducted the first-of-its-kind operational test of the canisterised, nuclear-capable Agni-Prime (Agni-P) intermediate-range ballistic missile (range up to 2,000 km) from a rail-based mobile launcher on 24 September 2025."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -192,7 +192,7 @@ window.MPSC_TESTS.push({
                                           "United States (Hawaii)"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "The 21st edition of the India–US joint military exercise Yudh Abhyas 2025 (1–14 September) was hosted at Fort Wainwright, Alaska, focusing on high-altitude, cold-weather warfare and UAS integration with the US 11th Airborne Division."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -204,7 +204,7 @@ window.MPSC_TESTS.push({
                                           "Thailand"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "The 14th edition of the India–Thailand joint military exercise Maitree 2025 was held from 1 to 14 September at Umroi, Meghalaya, focusing on counter-terrorism and jungle warfare in semi-urban terrain under a UN mandate."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -216,7 +216,7 @@ window.MPSC_TESTS.push({
                                           "Suryakumar Yadav"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Tilak Varma won Player of the Match for his unbeaten 69* as India beat Pakistan by 5 wickets in the Men\u0027s Asia Cup 2025 (T20I) final in Dubai on 28 September to lift a record 9th title."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -228,7 +228,7 @@ window.MPSC_TESTS.push({
                                           "Coco Gauff"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Aryna Sabalenka won the US Open 2025 Women\u0027s Singles title (defeating Amanda Anisimova 6–3, 7–6) in New York. Carlos Alcaraz won the Men\u0027s Singles title, beating Jannik Sinner."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -240,7 +240,7 @@ window.MPSC_TESTS.push({
                                           "From science to global action"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Observed on 16 September, World Ozone Day 2025 carried the theme \"From science to global action\"."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -252,7 +252,7 @@ window.MPSC_TESTS.push({
                                           "BPCL"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Oil India Limited (OIL) made its first confirmed natural gas/hydrocarbon discovery in a shallow offshore block near the Andaman Islands in September 2025."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                                           "P. Chidambaram"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "The book Atal Bihari Vajpayee: The Eternal Statesman, launched in New Delhi in September 2025, was authored by Vijay Goel."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -276,7 +276,7 @@ window.MPSC_TESTS.push({
                                           "Lucknow"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The 3rd edition of the International Literature Festival \"Unmesha\" was hosted in Patna, Bihar, from 25 to 28 September 2025."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -288,7 +288,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Statements 1 and 2 are correct under the 56th GST Council decisions (3 Sep 2025; effective 22 Sep 2025). Statement 3 is incorrect: pan masala, gutkha, cigarettes, zarda, unmanufactured tobacco, and bidi remain under legacy rates plus compensation cess until pending loan obligations are discharged."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -300,7 +300,7 @@ window.MPSC_TESTS.push({
                                           "1 and 2 only"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "C.P. Radhakrishnan won 452 of 767 valid votes against B. Sudershan Reddy, making Statements 1 and 2 correct. Statement 3 is incorrect: he was the Governor of Maharashtra (not Gujarat); Gujarat Governor Acharya Devvrat took additional charge of Maharashtra."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -312,7 +312,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "In Mansi Brar Fernandes v. Shubha Sharma, Justices J.B. Pardiwala and R. Mahadevan warned that RERA bodies must not become \"toothless tigers\". Statement 2 is incorrect: the SC barred speculative investors driven purely by assured-return/buy-back clauses from misusing IBC Section 7."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -324,7 +324,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct: inducted in 1963, the MiG-21 served over 62 years before retirement at AFS Chandigarh on 26 September 2025. The final squadrons were No. 23 \"Panthers\" and No. 3 \"Cobras\", and the last sortie was flown by ACM A.P. Singh and Sqn Ldr Priya Sharma."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -336,7 +336,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Sarvesh Anil Kushare finished 6th in high jump (2.28 m PB) and Animesh Kujur became the first Indian to qualify for the men\u0027s 200m at the Worlds. Statement 1 is incorrect: India won 0 medals in Tokyo, with Neeraj Chopra finishing 8th (84.03 m)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -348,7 +348,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "All three decisions are correct: Maharashtra approved ₹9.5–22 lakh critical illness aid via State Health Guarantee Society reserves, allotted concessional land to the Nashik branch of Maharashtra Sahitya Parishad, and aligned Vidarbha–Marathwada Dairy Development Phase-II (₹328.42 crore) across 19 districts."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -360,7 +360,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "In WIPO\u0027s GII 2025 (139 economies), India ranked 38th overall and #1 among lower-middle-income economies. Statement 3 is incorrect: India also ranked #1 (not 2nd) in Central and Southern Asia."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -372,7 +372,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct: the eight-sector India–Japan \"Joint Vision for the Next Decade\" features a ¥10 trillion Japanese investment pledge, a 500,000-person bilateral human resource exchange target, and Digital Partnership 2.0 focusing on AI and quantum computing."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -384,7 +384,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Rani Mukerji won her first National Award (Best Actress) for Mrs. Chatterjee vs Norway. Statement 2 is incorrect: the 71st National Film Awards presented on 23 September 2025 honoured films certified in 2023 (not 2024)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -396,7 +396,7 @@ window.MPSC_TESTS.push({
                                           "2 and 3 only"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Exercise Zapad 2025 (10–16 September) was held at Mulino Training Ground, Nizhniy, Russia, with a 65-personnel Indian tri-service contingent. Statement 1 is incorrect: it is a multilateral exercise, not a bilateral India–Russia drill."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -408,7 +408,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: PM E-DRIVE operational guidelines target installing over 72,300 public EV charging stations nationwide, and the 21st PM-KISAN instalment provided focused relief to flood-affected farmers in Himachal Pradesh, Punjab, and Uttarakhand."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -420,7 +420,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "India won its record 9th Asia Cup title (T20I format), and Abhishek Sharma won Player of the Tournament with 314 runs (7 innings, SR 200). Statement 2 is incorrect: India defeated Pakistan (not Sri Lanka) by 5 wickets in the Dubai final."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -432,7 +432,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Correct matching: Yudh Abhyas (21st ed., India–US) was held at Fort Wainwright, Alaska; Maitree (14th ed., India–Thailand) at Umroi, Meghalaya; and Zapad 2025 (multilateral) at Mulino Training Ground, Nizhniy, Russia."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -444,7 +444,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "2025 themes: International Literacy Day (8 Sep) — \"Promoting literacy in the digital era\"; World Ozone Day (16 Sep) — \"From science to global action\"; and World Tourism Day (27 Sep) — \"Tourism and Sustainable Transformation\"."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -456,7 +456,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "At the 71st National Film Awards (23 Sep 2025), Mohanlal received the Dadasaheb Phalke Award (for 2023), Rani Mukerji won Best Actress for Mrs. Chatterjee vs Norway, and Vidhu Vinod Chopra\u0027s 12th Fail won Best Feature Film."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -468,7 +468,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "September 2025 obituaries: Alladi Sarada (14 Sep) was a Bharatanatyam exponent and Kalakshetra teacher; Zubeen Garg (19 Sep) was an Assamese singer and composer; and Vijay Kumar Malhotra (30 Sep) was a veteran politician and sports administrator."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -480,7 +480,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "September 2025 appointments: C.P. Radhakrishnan became India\u0027s 15th Vice President, Gujarat Governor Acharya Devvrat took additional charge as Governor of Maharashtra, and Justice M. Sundar was sworn in as the 10th Chief Justice of the Manipur High Court."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -492,7 +492,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Correct dates: 14 September is Hindi Diwas, 15 September is Engineers\u0027 Day (also Int\u0027l Day of Democracy), and 25 September is Antyodaya Diwas (Pt. Deendayal Upadhyaya\u0027s birth anniversary)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -504,7 +504,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Maharashtra Cabinet locations: 884 women beedi workers\u0027 units (₹9 crore stamp duty waiver) in Solapur; 4,973+ unit SVP Nagar redevelopment in Andheri, Mumbai; and multispecialty hospital land at Achole (Vasai-Virar MC) in Palghar district."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Correct pairing: Carlos Alcaraz won the US Open 2025 Men\u0027s Singles title (def. Jannik Sinner), Dubai hosted the Asia Cup 2025 final, and Tokyo hosted the World Athletics Championships 2025 (13–21 Sep)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -528,7 +528,7 @@ window.MPSC_TESTS.push({
                                           "1 – 3 – 4 – 2"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Chronological order: 56th GST Council meeting (3 Sep) → 17th Vice-Presidential election (9 Sep) → SC Right to Housing verdict (12 Sep) → IAF MiG-21 retirement (26 Sep)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -540,7 +540,7 @@ window.MPSC_TESTS.push({
                                           "4 – 1 – 3 – 2"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Chronological order: GST 2.0 revised rates effective (22 Sep) → 71st National Film Awards ceremony (23 Sep) → rail-based Agni-Prime missile test (24 Sep) → Asia Cup 2025 Final (28 Sep)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -552,7 +552,7 @@ window.MPSC_TESTS.push({
                                           "1, 2, 3 and 4"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "The MHA extended AFSPA for 6 months starting October 2025 across designated disturbed areas in Manipur, Nagaland, and Arunachal Pradesh, but not Tripura."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -564,7 +564,7 @@ window.MPSC_TESTS.push({
                                           "1, 2, 3 and 4"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "The new 40% GST special demerit/sin rate covers luxury cars, SUVs, motorcycles above 350cc, private jets, yachts, and carbonated/caffeinated/energy drinks. Individual life and health insurance policies were exempted from GST, not taxed at 40%."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -576,7 +576,7 @@ window.MPSC_TESTS.push({
                                           "10th CJ, Manipur HC – Justice M. Sundar"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "At the 71st National Film Awards, Best Actress was won by Rani Mukerji (Mrs. Chatterjee vs Norway — her first National Award), not Alia Bhatt. The other three pairs are correctly matched."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -588,7 +588,7 @@ window.MPSC_TESTS.push({
                                           "It was retired after completing 50 years of operational service."
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Inducted in 1963 and de-inducted at AFS Chandigarh on 26 September 2025, the MiG-21 served the IAF for over 62 years (not 50 years)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -600,7 +600,7 @@ window.MPSC_TESTS.push({
                                           "Maharashtra ranked 1st in Group 1 (\u003e15 MToE)."
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "SEEI 2024 (6th edition, 36 states/UTs, 66 indicators, 7 sectors) was released by the Ministry of Power \u0026 BEE (with AEEE), not NITI Aayog and MNRE. Maharashtra ranked 1st in Group 1 (\u003e15 MToE)."
                       },
                       {
                           "section":  "September 2025 CA",
@@ -612,7 +612,7 @@ window.MPSC_TESTS.push({
                                           "Delhi DDA biodiversity parks recorded a 54% surge in dragonflies and damselflies."
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Mukhya Mantri Mahila Rozgar Yojana was launched by the Bihar government, not Gujarat. The other three statements on the 354 MT food grain harvest, NCMRWF–NSIL DBNet tie-up, and 54% dragonfly/damselfly surge in Delhi DDA parks are correct."
                       }
                   ]
 });

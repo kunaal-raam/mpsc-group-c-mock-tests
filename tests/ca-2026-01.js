@@ -19,7 +19,7 @@ window.MPSC_TESTS.push({
       question: "On which date did Ajit Pawar die in the Baramati plane crash?",
       options: ["31 January 2026", "26 January 2026", "27 January 2026", "28 January 2026"],
       answer: 3,
-      explanation: "28 January 2026."
+      explanation: "Maharashtra Deputy CM Ajit Pawar died in the Baramati plane crash on 28 January 2026."
     },
     {
       section: "January 2026 CA",
@@ -138,7 +138,7 @@ window.MPSC_TESTS.push({
       question: "Maharashtra's first woman DGP who retired on 3 January 2026 is:",
       options: ["Meeran Borwankar", "Rashmi Shukla", "Archana Tyagi", "Sanjay Verma"],
       answer: 1,
-      explanation: "Rashmi Shukla."
+      explanation: "Rashmi Shukla, Maharashtra's first woman DGP, retired on 3 January 2026."
     },
     {
       section: "January 2026 CA",

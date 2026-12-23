@@ -1,4 +1,4 @@
-﻿window.MPSC_TESTS = window.MPSC_TESTS || [];
+window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "ca-2025-07",
     "category":  "Current Affairs",
@@ -24,7 +24,7 @@ window.MPSC_TESTS.push({
                                           "46th"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Maratha Military Landscapes of India was inscribed as India\u0027s 44th UNESCO World Heritage Site at the 47th WHC session in Paris under cultural criteria (iv) and (vi)."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -36,7 +36,7 @@ window.MPSC_TESTS.push({
                                           "12 forts; 1 in Gujarat"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): It comprises 12 forts—11 in Maharashtra (Salher, Shivneri, Lohagad, Khanderi, Raigad, Rajgad, Pratapgad, Suvarnadurg, Panhala, Vijaydurg, Sindhudurg) and 1 outside the state, Gingee Fort in Tamil Nadu."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -48,7 +48,7 @@ window.MPSC_TESTS.push({
                                           "24 July 2025"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): On 10 July 2025, Cultural Affairs Minister Ashish Shelar announced in the Maharashtra Legislative Assembly that Sarvajanik Ganeshotsav would be accorded official State Festival status to boost culture and tourism."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -60,7 +60,7 @@ window.MPSC_TESTS.push({
                                           "₹57,509.7 crore"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Tabled by Finance Minister Ajit Pawar, the Maharashtra Legislative Assembly passed supplementary demands worth ₹57,509.7 crore for infrastructure and upcoming local body preparations within FRBM limits."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -72,7 +72,7 @@ window.MPSC_TESTS.push({
                                           "1 July – 25 July 2025"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): The 2025 Monsoon Session of the Maharashtra Legislature was held from 30 June to 18 July 2025 at Vidhan Bhavan, Mumbai, passing four structural bills on internal security, regional authorities, and anti-crime laws."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -84,7 +84,7 @@ window.MPSC_TESTS.push({
                                           "Mandatory CCTV installation in housing societies"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): The Maharashtra Special Public Safety Bill, 2025 aims to curb urban Naxalism, Maoist front organisations, and subversive networks by enabling bans on unlawful organisations and activities."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                                           "90th"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Nineteen-year-old Divya Deshmukh from Nagpur became India\u0027s 88th Grandmaster (and 4th Indian woman GM) after winning the FIDE Women\u0027s World Cup 2025, also qualifying for the 2026 Women\u0027s Candidates Tournament."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -108,7 +108,7 @@ window.MPSC_TESTS.push({
                                           "Koneru Humpy"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): In the first-ever all-Indian final of the FIDE Women\u0027s World Cup 2025 in Batumi, Georgia, Divya Deshmukh defeated Koneru Humpy 2.5–1.5 in the rapid tie-break."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                                           "Johannesburg, South Africa"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): The 17th BRICS Summit was held on 6–7 July 2025 in Rio de Janeiro under Brazil\u0027s presidency (Luiz Inácio Lula da Silva) with the theme \"Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance.\""
                       },
                       {
                           "section":  "July 2025 CA",
@@ -132,7 +132,7 @@ window.MPSC_TESTS.push({
                                           "Nigeria"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Indonesia formally joined as a full member at the 17th BRICS Summit in July 2025, taking total full membership to 11 alongside 10 partner countries."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -144,7 +144,7 @@ window.MPSC_TESTS.push({
                                           "150 districts; ₹20,000 crore/year"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Approved on 16 July 2025 for six years (2025–26 to 2030–31), PM-DDKY covers 100 low-performing agri-districts (at least 1 per state) with ~₹24,000 crore/year via convergence of 36 schemes across 11 ministries."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -156,7 +156,7 @@ window.MPSC_TESTS.push({
                                           "Varanasi"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): The Kashi Declaration (a 5-year anti-drug roadmap via the MY Bharat platform) was adopted at the Youth Spiritual Summit held on 18–20 July 2025 at the Rudraksh Centre in Varanasi, Uttar Pradesh."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -168,7 +168,7 @@ window.MPSC_TESTS.push({
                                           "Virgin Australia"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): On 30 July 2025, former Chief Digital Officer Nikhil Ravishankar was named the next CEO of Air New Zealand (effective 20 October 2025), succeeding Greg Foran."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                                           "SSLV-D4"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): The joint NASA–ISRO satellite NISAR was launched on 30 July 2025 (17:40 IST) from SDSC SHAR, Sriharikota aboard GSLV-F16—the 18th GSLV flight and its first to a Sun-Synchronous Polar Orbit."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -192,7 +192,7 @@ window.MPSC_TESTS.push({
                                           "NASA\u0027s Ku-band and ISRO\u0027s Ka-band"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): NISAR combines NASA\u0027s L-band and ISRO\u0027s S-band Synthetic Aperture Radars sharing a 12-metre unfurlable mesh reflector antenna to map land/ice deformation and ecosystems."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -204,7 +204,7 @@ window.MPSC_TESTS.push({
                                           "Pacific Ocean off California"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): After undocking from the ISS on 14 July 2025 following 18 days of microgravity experiments, Shubhanshu Shukla splashed down aboard SpaceX Crew Dragon Grace on 15 July 2025 in the Pacific Ocean off California (near San Diego)."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -216,7 +216,7 @@ window.MPSC_TESTS.push({
                                           "Manchester"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): The India–UK CETA was signed on 24 July 2025 in London by Commerce Minister Piyush Goyal and UK\u0027s Jonathan Reynolds in the presence of PM Modi and PM Keir Starmer, offering zero/reduced duty on ~99% of Indian exports."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -228,7 +228,7 @@ window.MPSC_TESTS.push({
                                           "Alexander Zverev"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Italy\u0027s Jannik Sinner won the Wimbledon 2025 Men\u0027s Singles title by defeating Carlos Alcaraz (4–6, 6–4, 6–4, 6–4), becoming the first Italian man to win Wimbledon."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -240,7 +240,7 @@ window.MPSC_TESTS.push({
                                           "Coco Gauff"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Poland\u0027s Iga Świątek defeated Amanda Anisimova 6–0, 6–0 in the Wimbledon 2025 Women\u0027s Singles final, becoming the first Polish player to win a Wimbledon singles title."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -252,7 +252,7 @@ window.MPSC_TESTS.push({
                                           "77th"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): In the July 2025 Henley Passport Index, India ranked 77th—climbing 8 spots from 85th in January 2025—with visa-free or visa-on-arrival access to 59 destinations."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                                           "Aircraft Carrier"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Commissioned in July 2025 and built by Hindustan Shipyard Ltd. (Visakhapatnam), INS Nistar is India\u0027s first fully indigenous Diving Support Vessel (DSV) for deep-sea saturation diving and submarine rescue."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -276,7 +276,7 @@ window.MPSC_TESTS.push({
                                           "Vidit Gujrathi"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): In the July 2025 FIDE rankings, R. Praggnanandhaa rose to World No. 4 to become India No. 1, ahead of Arjun Erigaisi (World No. 5) and World Champion D. Gukesh (World No. 6)."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -480,7 +480,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2, D-4"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Kunwar Anand Singh (veteran UP politician/former MP, d. 7 Jul 2025); Dr. B.V. Pattabhiram (hypnotist \u0026 psychologist); Dilip Doshi (Test cricketer, left-arm spinner); Dr. N.K. Kalia \u0026 Sreemati Sen (authors of The Legacy of Captain Saurabh Kalia)."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -504,7 +504,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-4, C-2, D-3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Indore \u0026 Navi Mumbai entered Swachh Survekshan\u0027s Super Swachh League; Ahmedabad \u0026 Bhopal led Top Million-Plus Swachh Shehars; Nagpur is Divya Deshmukh\u0027s hometown; Maldives received portable BHISHM hospital cubes."
                       },
                       {
                           "section":  "July 2025 CA",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2, D-4"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): National Doctors\u0027 Day (1 Jul)—\"Behind the Mask: Who Heals the Healers?\"; Sports Journalists Day (2 Jul)—\"Championing Fair Play\"; World Bioproduct Day (7 Jul)—\"The BioE3 Way\"; World Population Day (11 Jul)—\"Empowering young people to create the families they want in a fair and hopeful world.\""
                       },
                       {
                           "section":  "July 2025 CA",

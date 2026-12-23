@@ -1,4 +1,4 @@
-﻿window.MPSC_TESTS = window.MPSC_TESTS || [];
+window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "ca-2025-12",
     "category":  "Current Affairs",
@@ -24,7 +24,7 @@ window.MPSC_TESTS.push({
                                           "50,000"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "MSEDCL installed 45,911 off-grid solar agricultural pumps in a single 30-day audited window under PM-KUSUM (Component B) and Magel Tyala Saur Krushi Pump Yojana. This placed Maharashtra 1st in India and 2nd globally after China in solar pump deployment speed."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -36,7 +36,7 @@ window.MPSC_TESTS.push({
                                           "5.25%"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "At the 58th MPC meeting (3–5 Dec 2025) chaired by Governor Sanjay Malhotra, the RBI unanimously cut the repo rate by 25 bps from 5.50% to 5.25% with a Neutral stance. SDF was revised to 5.00% and MSF/Bank Rate to 5.50%."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -48,7 +48,7 @@ window.MPSC_TESTS.push({
                                           "Space Pioneers"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Announced on 11 Dec 2025, TIME named \u0027Architects of AI\u0027 as its Person of the Year 2025. The group honoured leaders including Sam Altman, Jensen Huang, Dario Amodei, Demis Hassabis, Mark Zuckerberg, Elon Musk, Lisa Su, and Fei-Fei Li."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -60,7 +60,7 @@ window.MPSC_TESTS.push({
                                           "BHEL"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "C-DOT (Centre for Development of Telematics) became the first-ever Indian organization to win the prestigious IEEE SA Corporate Award 2025 for global standards."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -72,7 +72,7 @@ window.MPSC_TESTS.push({
                                           "OneWeb"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Launched on 24 Dec 2025 via NSIL, ISRO\u0027s LVM3-M6 placed U.S. firm AST SpaceMobile\u0027s BlueBird Block-2 direct-to-cell 4G/5G broadband satellite into Low Earth Orbit (LEO)."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -84,7 +84,7 @@ window.MPSC_TESTS.push({
                                           "7,200 kg"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "BlueBird Block-2 weighs approximately 6,100 kg, making it the heaviest commercial payload ever launched by ISRO aboard LVM3-M6 on 24 Dec 2025."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                                           "100%"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Passed during the Parliament Winter Session (1–19 Dec 2025), the Sabka Bima Sabki Raksha Bill, 2025 amends the Insurance Act, 1938 to raise the FDI limit in insurance to 100%. It also lowers capital requirements for foreign re-insurers and co-operatives and expands IRDAI powers."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -108,7 +108,7 @@ window.MPSC_TESTS.push({
                                           "84"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "The Repealing and Amending Bill, 2025 formally repealed 71 obsolete laws, including the Indian Tramways Act, 1886. It also made minor technical amendments to 4 acts such as the General Clauses Act, 1897 and the Disaster Management Act, 2005."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                                           "BrahMos Aerospace formation"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Held in New Delhi on 4–5 Dec 2025 during Russian President Vladimir Putin\u0027s visit, the 23rd Summit marked the 25th anniversary of the India–Russia Strategic Partnership established in October 2000. Talks at Hyderabad House focused on energy, defence, trade, and high-tech cooperation."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -132,7 +132,7 @@ window.MPSC_TESTS.push({
                                           "Tamil Nadu"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Jharkhand defeated Haryana by 69 runs in the 2025–26 Syed Mushtaq Ali Trophy final hosted in Pune in December 2025 to clinch its maiden title."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -144,7 +144,7 @@ window.MPSC_TESTS.push({
                                           "Argentina"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "At the FIH Men\u0027s Junior Hockey World Cup in Tamil Nadu (Dec 2025), India beat Argentina 4–2 to win its first-ever bronze medal. Germany claimed a record 8th title."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -156,7 +156,7 @@ window.MPSC_TESTS.push({
                                           "28th"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "In the Climate Change Performance Index (CCPI) 2026, India ranked 23rd, dropping 13 places from 10th and moving from a \u0027high\u0027 to a \u0027medium\u0027 performer."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -168,7 +168,7 @@ window.MPSC_TESTS.push({
                                           "150 km"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Tested on 29 Dec 2025 at ITR Chandipur, DRDO\u0027s Pinaka Long-Range Guided Rocket (LRGR-120) hit its target at a maximum range of 120 km from standard in-service launchers."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                                           "Appiko Movement"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Dr. Baba Adhav (passed away at 95 on 8 Dec 2025 in Pune) was a veteran socialist leader and champion of unorganized workers. He led the landmark \u0027Ek Gaav, Ek Panvatha\u0027 anti-caste movement."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -192,7 +192,7 @@ window.MPSC_TESTS.push({
                                           "Dhule"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Renowned sculptor Ram Vanji Sutar (\u0027Statue Man of India\u0027), who created the Statue of Unity, passed away at 100 on 18 Dec 2025 in Noida. He was born in Dhule, Maharashtra, and received the Maharashtra Bhushan, Padma Bhushan, and Padma Shri."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -204,7 +204,7 @@ window.MPSC_TESTS.push({
                                           "Tamil Nadu"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "At the National Energy Conservation Awards (NECA) 2025 conferred by the Bureau of Energy Efficiency (BEE) on 14 Dec 2025, Andhra Pradesh won the top state honour for energy efficiency."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -216,7 +216,7 @@ window.MPSC_TESTS.push({
                                           "Raveena Tandon"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Sonakshi Sinha was named PETA India\u0027s Person of the Year 2025 for championing cruelty-free fashion and animal adoption."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -228,7 +228,7 @@ window.MPSC_TESTS.push({
                                           "Gautam Adani"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Anant Ambani received the Global Humanitarian Award 2025 from the Global Humane Society for wildlife rehabilitation and animal healthcare through Vantara."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -240,7 +240,7 @@ window.MPSC_TESTS.push({
                                           "Vice Chair"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "In December 2025, India assumed the role of Vice Chair of the Kimberley Process, the global initiative for tracking conflict diamonds."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -252,7 +252,7 @@ window.MPSC_TESTS.push({
                                           "Soil and Water: A Source of Life"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Observed on 5 Dec 2025, World Soil Day carried the theme \u0027Healthy Soils for Healthy Cities\u0027."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                                           "Recover Better – Stand Up for Human Rights"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Human Rights Day is observed annually on 10 December, and the 2025 theme was \u0027Our Everyday Essentials\u0027."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -276,7 +276,7 @@ window.MPSC_TESTS.push({
                                           "Mizoram"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Maharashtra lifted the Tier-2 championship trophy at the 2025–26 Dr. T. Ao Junior Girls National Football Championship held in Nagaland in December 2025."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -300,7 +300,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Alongside the repo rate cut in December 2025, the RBI announced Open Market Operation (OMO) G-sec purchases of ₹1.0 trillion and a $5 billion 3-year USD/INR buy/sell forex swap auction to inject liquidity."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -336,7 +336,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct: senior Congress leader Shivraj Patil served as the 10th Speaker of the Lok Sabha, Union Home Minister (2004–2008), and Governor of Punjab before passing away at 90 in Latur on 12 Dec 2025."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -348,7 +348,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: the Health Security cum National Security Cess Bill, 2025 levies a cess on pan masala production equipment/processes, while the Central Excise (Amendment) Bill, 2025 amends the 1944 Act to revise upward excise duties on tobacco and substitutes."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -360,7 +360,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "President Droupadi Murmu inaugurated the Param Vir Dirgha at Rashtrapati Bhavan on Vijay Diwas (16 Dec 2025). It is a permanent gallery honouring all 21 Param Vir Chakra recipients."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -384,7 +384,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Exercise Surya Kiran XIX (25 Nov–8 Dec 2025) was held between India and Nepal at Pithoragarh, Uttarakhand, with 334 troops each from the Indian Army\u0027s Assam Regiment and Nepal\u0027s Devi Datta Regiment."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -396,7 +396,7 @@ window.MPSC_TESTS.push({
                                           "Both 1 and 2"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Vijay Diwas (16 Dec) commemorates India\u0027s victory in the 1971 Indo-Pakistan War, marking the surrender of 93,000 Pakistani soldiers and the liberation of Bangladesh. On Vijay Diwas 2025, Param Vir Dirgha was inaugurated."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -420,7 +420,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "In the December 2025 men\u0027s bilateral series against South Africa, India won the ODI series 2–1 with Virat Kohli named Player of the Series, and also clinched the T20I series."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -444,7 +444,7 @@ window.MPSC_TESTS.push({
                                           "A-3, B-1, C-2"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Indian Army contingents in December 2025 exercises: Dogra Regiment participated in Harimau Shakti (India–Malaysia), Garhwal Rifles in Ekuverin (India–Maldives), and Assam Regiment in Surya Kiran XIX (India–Nepal)."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -456,7 +456,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-4, C-1, D-3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Verified December observances: World AIDS Day is 1 Dec, Indian Navy Day is 4 Dec, National Mathematics Day (Srinivasa Ramanujan\u0027s birth anniversary) is 22 Dec, and Good Governance Day (Atal Bihari Vajpayee\u0027s birth anniversary) is 25 Dec."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -468,7 +468,7 @@ window.MPSC_TESTS.push({
                                           "A-4, B-3, C-1, D-2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Key December 2025 appointments: Arun Kumar Singh as Chairman of ONGC, B. Sairam as CMD of Coal India Ltd, Usha Janakiraman as Executive Director of RBI, and Kalikesh Narayan Singh Deo as President of NRAI."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -480,7 +480,7 @@ window.MPSC_TESTS.push({
                                           "A-3, B-2, C-1"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Notable December 2025 obituaries: Dr. Baba Adhav was a veteran social activist, Ram Vanji Sutar was the sculptor of the Statue of Unity, and Sreenivasan was a noted Malayalam actor and filmmaker."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -492,7 +492,7 @@ window.MPSC_TESTS.push({
                                           "A-3, B-1, C-4, D-2"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "December 2025 awards: TIME Person of the Year went to Architects of AI, IEEE SA Corporate Award to C-DOT, Global Humanitarian Award to Anant Ambani, and PETA India Person of the Year to Sonakshi Sinha."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -504,7 +504,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Following the unanimous 25 bps cut at the 58th RBI MPC (3–5 Dec 2025), the revised policy rates stood at Repo Rate 5.25%, SDF 5.00%, and MSF/Bank Rate 5.50%."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Verified 2025 themes: World AIDS Day (1 Dec) — \u0027Overcoming disruption, transforming the AIDS response\u0027; World Soil Day (5 Dec) — \u0027Healthy Soils for Healthy Cities\u0027; Human Rights Day (10 Dec) — \u0027Our Everyday Essentials\u0027."
                       },
                       {
                           "section":  "December 2025 CA",
@@ -552,7 +552,7 @@ window.MPSC_TESTS.push({
                                           "1 only"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "All three bills featured in the Parliament Winter Session (1–19 Dec 2025): the Manipur GST (Amendment) Bill replaced an ordinance, the Securities Markets Code merged key capital-market acts, and the Viksit Bharat Shiksha Adhishthan Bill was referred to a Joint Committee of Parliament."
                       },
                       {
                           "section":  "December 2025 CA",

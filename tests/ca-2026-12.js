@@ -1,4 +1,4 @@
-﻿window.MPSC_TESTS = window.MPSC_TESTS || [];
+window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "ca-2026-12",
     "category":  "Current Affairs",
@@ -24,7 +24,7 @@ window.MPSC_TESTS.push({
                                           "31"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Both Houses of the Maharashtra Legislature passed 35 bills during the 12-day Nagpur Winter Session (Dec 7–18, 2026); 1 bill was referred to a Joint Committee."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -36,7 +36,7 @@ window.MPSC_TESTS.push({
                                           "Bhagat Singh Koshyari"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Governor Jishnu Dev Varma prorogued the 2026 Nagpur Winter Session on Dec 18, 2026. The prorogation orders were read by Speaker Rahul Narwekar and Council Chairman Ram Shinde."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -48,7 +48,7 @@ window.MPSC_TESTS.push({
                                           "450"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Both Houses unanimously ratified the Constitution (132nd Amendment) Bill linked to delimitation and women\u0027s reservation, paving the way to expand the Assembly from 288 to 432 seats."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -60,7 +60,7 @@ window.MPSC_TESTS.push({
                                           "10 years jail and ₹10 crore fine"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): The Maharashtra Prevention of Unfair Means in Competitive Examinations Bill, 2026 prescribes up to 10 years imprisonment and fines up to ₹10 crore for paper leaks and exam malpractices."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -72,7 +72,7 @@ window.MPSC_TESTS.push({
                                           "Public Trusts Amendment Bill, 2026"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): The Maharashtra Land Ownership Rights Bill, 2026 was the lone bill referred to a Joint Committee during the 12-day Nagpur Winter Session (Dec 7–18, 2026), while 35 bills were passed."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -84,7 +84,7 @@ window.MPSC_TESTS.push({
                                           "Narhari Zirwal"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Legislative Council Chairman Ram Shinde read the prorogation notice in the Council on Dec 18, 2026, while Assembly Speaker Rahul Narwekar read it in the Assembly."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                                           "March 1, 2027"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Following prorogation of the Nagpur Winter Session on Dec 18, 2026, the next Budget Session of the Maharashtra Legislature is scheduled to begin in Mumbai on March 1, 2027."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -108,7 +108,7 @@ window.MPSC_TESTS.push({
                                           "5.50%"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): At the 64th MPC meeting (Dec 2–4, 2026) chaired by Governor Sanjay Malhotra, the RBI hiked the repo rate by 50 bps from 5.50% to 6.00% by a 5–1 majority."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                                           "Dr. Michael Patra"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Dr. Nagesh Kumar dissented on the rate-hike quantum, voting for 25 bps instead of 50 bps. Separately, Prof. Ram Singh dissented on the stance, favouring neutral over \"calibrated tightening\"."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -132,7 +132,7 @@ window.MPSC_TESTS.push({
                                           "6.25%"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Post the Dec 4, 2026 RBI policy hike, the SDF rate stands at 5.75%, 25 bps below the 6.00% repo rate. The MSF and Bank Rate sit 25 bps above at 6.25%."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -144,7 +144,7 @@ window.MPSC_TESTS.push({
                                           "7.5%"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): After Q2:2026–27 real GDP grew 7.9%, the RBI revised its full-year FY 2026–27 real GDP growth projection upward to 7.5% on Dec 4, 2026."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -156,7 +156,7 @@ window.MPSC_TESTS.push({
                                           "6.1%"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): The RBI projected FY 2026–27 headline CPI inflation at 5.3% (Q3: 6.3%, Q4: 6.1%), citing October 2026 CPI hitting 6.1% along with upside risks from extended El Niño."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -168,7 +168,7 @@ window.MPSC_TESTS.push({
                                           "Samarthya"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): The 10th Global Technology Summit (Dec 2–4, 2026, New Delhi), co-hosted by MEA and Carnegie India, carried the theme \u0027Pravaah\u0027 (\"flow\"), focusing on AI at scale (e.g., BHASHINI) and digital governance."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                                           "South Africa"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): At the International IDEA Council meeting in New Delhi on Dec 3, 2026, Chief Election Commissioner Gyanesh Kumar handed the 2027 chairship to South Africa."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -192,7 +192,7 @@ window.MPSC_TESTS.push({
                                           "9"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): India and Angola signed 7 agreements/MoUs at the 2nd Joint Commission Meeting in New Delhi (Dec 4, 2026) covering air services, urban development, higher education, S\u0026T, vocational training, tourism, and broadcasting."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -204,7 +204,7 @@ window.MPSC_TESTS.push({
                                           "B.K. Das"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Missile scientist Jagannath Nayak (DG, Missiles and Strategic Systems, Hyderabad) was appointed DRDO Chairman by the ACC, filling a 6-month vacancy after Samir V. Kamat\u0027s tenure ended in May 2026."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -216,7 +216,7 @@ window.MPSC_TESTS.push({
                                           "Arvind Kumar"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Sunil Kumar took charge as ONGC Chairman in Dec 2026, succeeding Arun Kumar Singh, for a 3-year total term through superannuation on Dec 31, 2028 plus contract extension."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -228,7 +228,7 @@ window.MPSC_TESTS.push({
                                           "Gagan Narang"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Olympic bronze medalist shooter Gagan Narang was elected IOA President (2026–2030) on Dec 5, 2026, succeeding P.T. Usha as the first Olympic medalist to head the IOA."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -240,7 +240,7 @@ window.MPSC_TESTS.push({
                                           "Vice Admiral Dinesh K. Tripathi"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Vice Admiral CR Praveen Nair assumed charge as the 38th Commandant of the National Defence College (NDC), New Delhi, in Dec 2026, succeeding Air Marshal Manish Kumar Gupta."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -252,7 +252,7 @@ window.MPSC_TESTS.push({
                                           "Sameer Nigam"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Former BlackRock Asia-Pacific Chairman Rohit Bhagat was appointed Executive Chair \u0026 CEO of Flipkart Group (effective late Feb 2027), succeeding Kalyan Krishnamurthy; CPTO Balaji Thiagarajan oversees interim operations."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                                           "Prof. Ashutosh Sharma"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): IIT Madras Chemistry professor Thalappil Pradeep was elected US NAI Fellow (Class of 2026) for nanoscale clean drinking water tech — the 3rd Indian after Dr. R.A. Mashelkar (2016) and Prof. G.D. Yadav (2022)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -276,7 +276,7 @@ window.MPSC_TESTS.push({
                                           "Jensen Huang"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): TIME named Dario Amodei, co-founder and CEO of Anthropic (creator of Claude AI), as its 2026 Person of the Year on Dec 10, 2026 for pioneering frontier AI and addressing its risks."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -288,7 +288,7 @@ window.MPSC_TESTS.push({
                                           "Uttar Pradesh"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): At the 7th National Water Awards (2025) announced on Dec 14, 2026, Uttar Pradesh won 1st Place in Best State – Water Resource Management, followed by Haryana (2nd) and Gujarat (3rd)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -300,7 +300,7 @@ window.MPSC_TESTS.push({
                                           "Chandrapur"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Maharashtra\u0027s Bhandara district won 3rd Place in Best District – Jal Jeevan Mission (West Zone), while NGO Jaltara Save Groundwater won 3rd Place in Special Mention – JSJB."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -312,7 +312,7 @@ window.MPSC_TESTS.push({
                                           "Tamil Nadu"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Andhra Pradesh topped the Best State – Jal Sanchay Jan Bhagidari (JSJB) category at the 7th National Water Awards (2025), ahead of Chhattisgarh (2nd) and Madhya Pradesh (3rd)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -324,7 +324,7 @@ window.MPSC_TESTS.push({
                                           "Garden Reach Shipbuilders \u0026 Engineers"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Garden Reach Shipbuilders \u0026 Engineers (GRSE), Kolkata, delivered INS Vindhyagiri (Yard 3024), the 7th and final Project 17A Nilgiri-class stealth frigate, on Nov 27, 2026, completing all 7 ships in 23 months."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -336,7 +336,7 @@ window.MPSC_TESTS.push({
                                           "Maritime Strength Through Unity"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Observed on Dec 4, 2026 to mark 55 years of Operation Trident (1971), Indian Navy Day carried the theme \"Combat Ready, Cohesive and Self-Reliant\"."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -348,7 +348,7 @@ window.MPSC_TESTS.push({
                                           "250 warships \u0026 600 aircraft"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Ahead of Navy Day 2026, Navy Chief Admiral Krishna Swaminathan announced a long-term fleet target of 230 warships and around 500 aircraft."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -360,7 +360,7 @@ window.MPSC_TESTS.push({
                                           "Kalam-100"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Skyroot\u0027s Vikram-I achieved India\u0027s first private orbital launch from Indian soil, highlighted in ISRO\u0027s Dec 17, 2026 Year-End Review alongside ~440 space start-ups."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -372,7 +372,7 @@ window.MPSC_TESTS.push({
                                           "83"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Per ISRO\u0027s Dec 17, 2026 Year-End Review, 83 indigenous technologies were transferred to Indian industry across 118 agreements via NSIL and IN-SPACe."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -384,7 +384,7 @@ window.MPSC_TESTS.push({
                                           "Meghalaya"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): The new grasshopper species Heteracris jalukie (Family Acrididae) was discovered in Jalukie B village, Peren district, Nagaland — the 1st record of the genus in Northeast India (4th in India)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -396,7 +396,7 @@ window.MPSC_TESTS.push({
                                           "Chhimtuipui River"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Pseudolaguvia tuirini (Family Sisoridae, 22.7–28.5 mm) is a tiny freshwater torrent catfish discovered in the Tuirini River, Saitual district, Mizoram (Barak–Surma–Meghna system)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -408,7 +408,7 @@ window.MPSC_TESTS.push({
                                           "Thackeray Wildlife Foundation"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): The Thackeray Wildlife Foundation documented the new wild flowering plant Begonia siangensis (Family Begoniaceae) in Siang Valley, Upper Siang, Arunachal Pradesh (~600 m)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -420,7 +420,7 @@ window.MPSC_TESTS.push({
                                           "Tadoba-Andhari Tiger Reserve"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Liocheles similipalensis (Family Hormuridae, 44–53 mm), a glossy bluish-black scorpion, was discovered in Similipal Tiger Reserve, Mayurbhanj, Odisha — the 1st genus record in Odisha."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -432,7 +432,7 @@ window.MPSC_TESTS.push({
                                           "112"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): As of December 2026, India has 103 designated Ramsar wetlands of international importance."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -444,7 +444,7 @@ window.MPSC_TESTS.push({
                                           "61"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): As of December 2026, India has 58 Tiger Reserves notified under the National Tiger Conservation Authority (NTCA)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -456,7 +456,7 @@ window.MPSC_TESTS.push({
                                           "Kuala Lumpur, Malaysia"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): On Dec 12, 2026, both India\u0027s men\u0027s and women\u0027s youth teams won the inaugural FIH Youth Hockey5s World Cup titles in Cairo, Egypt."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -468,7 +468,7 @@ window.MPSC_TESTS.push({
                                           "Narinder Batra"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): RP Singh was elected President of Hockey India for the 2026–2030 term in December 2026."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -480,7 +480,7 @@ window.MPSC_TESTS.push({
                                           "290.819 km"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Amar Singh Devanda set a new Asian 24-hour ultrarunning record of 290.819 km at the Soochow University International Ultra Marathon in Taipei."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -492,7 +492,7 @@ window.MPSC_TESTS.push({
                                           "Argentina"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Italy won its maiden FIFA U-17 World Cup title by defeating Spain 3–1 in December 2026."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -504,7 +504,7 @@ window.MPSC_TESTS.push({
                                           "Justice U.U. Lalit"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Former Supreme Court judge Justice Sanjay Kishan Kaul authored Without Fear or Favour (late 2026); Awtar Kaul: The (In)Complete Story was authored by Vinod Kaul."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                                           "Ending AIDS starts with access"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): World AIDS Day on December 1, 2026 was observed under the theme \"Ending AIDS starts with access\"."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -528,7 +528,7 @@ window.MPSC_TESTS.push({
                                           "Bhupendra Patel"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Union Home Minister Amit Shah was appointed to chair the Group of Ministers (GoM) overseeing preparations for the 2030 Ahmedabad Commonwealth Games."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -540,7 +540,7 @@ window.MPSC_TESTS.push({
                                           "R. Venkataramani"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): On Dec 18, 2026, the SC Collegium headed by CJI Surya Kant recommended Senior Advocate and ASG K.M. Nataraj for direct Bar elevation to the Supreme Court (after CJ Ashwani Kumar Mishra on Dec 16)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -564,7 +564,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Both statements are correct — the 64th RBI MPC retained \"calibrated tightening\" by a 5–1 majority, with Prof. Ram Singh dissenting in favour of a neutral stance."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -600,7 +600,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Both statements are correct — the 10th GTS (Dec 2–4, 2026, New Delhi) was co-hosted by MEA and Carnegie India under the theme \u0027Pravaah\u0027 (\"flow\")."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -624,7 +624,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Both statements are correct — Parliament\u0027s Winter Session (Dec 21–30, 2026) lists 6 new bills, including the Banking Corporate Governance Reforms Bill amending Banking Companies Acts and the SBI Act."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -648,7 +648,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Both statements are correct — the Bill amends the 2011 parent Act to extend protection for Delhi\u0027s unauthorized colonies and slums from Jan 1, 2027 to Dec 31, 2030."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -660,7 +660,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Both statements are correct — Union Jal Shakti Minister C.R. Patil announced the 7th National Water Awards (2025) on Dec 14, 2026, with Tamil Nadu topping Best State (JJM) ahead of Lakshadweep and Haryana."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -684,7 +684,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Both statements are correct — ISRO tested the 200-tonne semi-cryogenic engine power-head for LVM3 and advanced the 1,100 kN LOX-Methane (LME1100) engine for NGLV."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -696,7 +696,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Both statements are correct — Heteracris jalukie (Peren, Nagaland) marks the 1st genus record in Northeast India and features reddish-orange hind tibiae and transparent forewings."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -720,7 +720,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Both statements are correct — Gagan Narang succeeded P.T. Usha as IOA President (2026–30), while PV Sindhu and Harmanpreet Singh were elected unopposed as Athletes\u0027 Commission Chair and Vice-Chair."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -732,7 +732,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Both statements are correct — the CGST, IGST, and UTGST (Amendment) Bills, 2026 enact compliance, enforcement, and refund recommendations from the 57th GST Council meeting held on Oct 8, 2026."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -744,7 +744,7 @@ window.MPSC_TESTS.push({
                                           "Both I and II"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Both statements are correct — EAM S. Jaishankar and Angola\u0027s FM Téte António co-chaired the New Delhi meeting, signing 7 MoUs including broadcasting via Prasar Bharati."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -756,7 +756,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Both statements are correct — the MSF and Bank Rate stand at 6.25% (+25 bps over the 6.00% repo), after Oct 2026 headline CPI breached the upper band at 6.1%."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -792,7 +792,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Both statements are correct — Dr. Ashok Kumar Mahapatra was a Padma Shri-awarded eminent neurosurgeon and former Director of AIIMS Bhubaneswar."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -804,7 +804,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Both statements are correct — Tamil Nadu\u0027s Sai Sudharsan smashed an unbeaten 231 off 153 balls against Bihar in Rajkot, setting a List A captaincy record."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -828,7 +828,7 @@ window.MPSC_TESTS.push({
                                           "Neither I nor II"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Both statements are correct — Maharashtra NGO Jaltara Save Groundwater placed 3rd (JSJB Special Mention), and President Droupadi Murmu confers the awards on Dec 28, 2026 at Vigyan Bhawan."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -840,7 +840,7 @@ window.MPSC_TESTS.push({
                                           "A-3, B-1, C-2, D-4"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Correct matches — Jagannath Nayak (DRDO Chairman), Sunil Kumar (ONGC Chairman), Gagan Narang (IOA President), and RP Singh (Hockey India President)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -852,7 +852,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2, D-4"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Correct matches — Heteracris jalukie (Nagaland), Pseudolaguvia tuirini (Mizoram), Begonia siangensis (Arunachal Pradesh), and Liocheles similipalensis (Odisha)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -864,7 +864,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2, D-4"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Correct matches — Heteracris jalukie (grasshopper), Pseudolaguvia tuirini (torrent catfish), Begonia siangensis (wild flowering plant), and Liocheles similipalensis (scorpion)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -876,7 +876,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Correct 1st-place Best State winners — Uttar Pradesh (Water Resource Management), Tamil Nadu (Jal Jeevan Mission), and Andhra Pradesh (Jal Sanchay Jan Bhagidari)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -888,7 +888,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1, D-4"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Correct dates — World AIDS Day (Dec 1), National Pollution Control Day (Dec 2, Bhopal gas tragedy), Armed Forces Flag Day (Dec 7), and Vijay Diwas (Dec 16, 1971 victory)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -900,7 +900,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-2, C-3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Post the Dec 4, 2026 64th RBI MPC hike (+50 bps), Repo Rate is 6.00%, SDF is 5.75% (-25 bps), and MSF \u0026 Bank Rate are 6.25% (+25 bps)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -912,7 +912,7 @@ window.MPSC_TESTS.push({
                                           "A-3, B-4, C-2, D-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Correct ISRO 2026 matches — EOS-05 (geosynchronous imaging sat, GSLV-F17), NavIC NVS-03 (PNT restoration, GSLV-F18), Vikram-I (1st private orbital launch), and SpaDeX (docking/undocking mission)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -924,7 +924,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-4, D-3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Correct matches — Dario Amodei (TIME Person of the Year 2026), Prof. Thalappil Pradeep (US NAI Fellow 2026), Vice Adm. CR Praveen Nair (38th NDC Commandant), and Rohit Bhagat (Flipkart Group CEO)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -936,7 +936,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Without Fear or Favour was authored by Justice Sanjay Kishan Kaul, while Awtar Kaul: The (In)Complete Story was written by Vinod Kaul."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -948,7 +948,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Correct Dec 2026 transitions — Gagan Narang succeeded P.T. Usha (IOA), Sunil Kumar succeeded Arun Kumar Singh (ONGC), and Rohit Bhagat succeeds Kalyan Krishnamurthy (Flipkart)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -960,7 +960,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1, D-4"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Correct dates — Constitution Day (Nov 26), Indian Navy Day (Dec 4), Human Rights Day (Dec 10, UDHR adoption), and National Energy Conservation Day (Dec 14)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -972,7 +972,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): New Delhi diplomatic dates — 10th Global Technology Summit (Dec 2–4), International IDEA handover to South Africa (Dec 3), and 2nd India–Angola Joint Commission (Dec 4)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -984,7 +984,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): Banking Governance Bill amends the SBI Act and Banking Companies Acts; Anti-Doping Bill adds Ch. VIA (Offences \u0026 Penalties); Delhi Special Provisions Bill extends protection till Dec 31, 2030."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -996,7 +996,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): Indian US NAI Fellows in order — Dr. R.A. Mashelkar (2016), Prof. G.D. Yadav (2022), and Prof. Thalappil Pradeep (2026, IIT Madras)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -1008,7 +1008,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Maharashtra roles (Dec 2026) — Jishnu Dev Varma (Governor), Rahul Narwekar (Legislative Assembly Speaker), and Ram Shinde (Legislative Council Chairman)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -1020,7 +1020,7 @@ window.MPSC_TESTS.push({
                                           "Both built 4 each"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): Under the ₹45,000-crore Project 17A (Nilgiri-class) programme, MDL built 4 stealth frigates and GRSE built 3 (completed in 23 months with INS Vindhyagiri)."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -1044,7 +1044,7 @@ window.MPSC_TESTS.push({
                                           "1, 3 and 5 only"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "(c): Commonwealth Sport added all 5 sports — archery, badminton, shooting, squash, and wrestling — to the 2030 Ahmedabad CWG programme, alongside launching the official Gujarat website."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -1068,7 +1068,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "(d): All 3 bills — anti-paper leak exam bill, micro/small loan coercive recovery bill, and medical establishments regulation bill — were among the 35 bills passed in Nagpur."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -1092,7 +1092,7 @@ window.MPSC_TESTS.push({
                                           "1 and 4 only"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "(a): The 7 India–Angola MoUs covered air services, sustainable urban development, broadcasting (Prasar Bharati), and higher education, plus S\u0026T, vocational training, and tourism."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",
@@ -1116,7 +1116,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "(b): All 3 sets — Banking Corporate Governance Reforms Bill, CGST/IGST/UTGST (Amendment) Bills, and National Anti-Doping (Amendment) Bill — are among the 6 new bills listed for Dec 21–30, 2026."
                       },
                       {
                           "section":  "Dec 2026 (25 Nov–18 Dec)",

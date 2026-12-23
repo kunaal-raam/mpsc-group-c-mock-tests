@@ -1,4 +1,4 @@
-﻿window.MPSC_TESTS = window.MPSC_TESTS || [];
+window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "ca-2025-11",
     "category":  "Current Affairs",
@@ -36,7 +36,7 @@ window.MPSC_TESTS.push({
                                           "Justice Vikram Nath"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Justice Surya Kant was sworn in as the 53rd Chief Justice of India on 24 November 2025 by President Droupadi Murmu, succeeding Justice B.R. Gavai. His tenure runs till February 2027."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -60,7 +60,7 @@ window.MPSC_TESTS.push({
                                           "South Africa"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "South Africa hosted the 20th G20 Leaders\u0027 Summit in Johannesburg on 22–23 November 2025—the first-ever G20 summit on the African continent. Its core theme was \"Solidarity, Equality, Sustainability\"."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -72,7 +72,7 @@ window.MPSC_TESTS.push({
                                           "New Zealand"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "India (298/7) defeated South Africa (246) by 52 runs on 2 November 2025 at Dr. DY Patil Sports Academy, Navi Mumbai to win its maiden ICC Women\u0027s Cricket World Cup title."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -84,7 +84,7 @@ window.MPSC_TESTS.push({
                                           "Smriti Mandhana"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Deepti Sharma was named Player of the Tournament in the ICC Women\u0027s Cricket World Cup 2025 after taking 22 wickets overall and delivering 58 runs and 5/39 in the final."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                                           "GSAT-24"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "ISRO launched CMS-03 (GSAT-7R), India\u0027s heaviest communication satellite (~4,400 kg), aboard LVM3-M5 (\"Bahubali\") from Sriharikota on 2 November 2025 into GTO for strategic and naval communications."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -108,7 +108,7 @@ window.MPSC_TESTS.push({
                                           "Belém"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "COP30 was held in Belém, Brazil (in the Amazon) from 10 to 21 November 2025 as the \"Implementation COP\". It pushed the Baku-to-Belém climate finance roadmap and launched the Tropical Forests Forever Facility (TFFF)."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                                           "26 November 2025"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "All four consolidated Labour Codes came into force nationwide on 21 November 2025, replacing 29 central labour laws and extending social security to gig and unorganized workers."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -132,7 +132,7 @@ window.MPSC_TESTS.push({
                                           "Dr. Raghuram Rajan"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The 16th Finance Commission, chaired by Dr. Arvind Panagariya, submitted its 2026–31 report to President Droupadi Murmu on 17 November 2025. It retained vertical tax devolution to states at 41% of the divisible pool."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -144,7 +144,7 @@ window.MPSC_TESTS.push({
                                           "215"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "In the 243-seat Bihar Legislative Assembly election (results 14 November 2025), the NDA won a landslide 202 seats—BJP 89, JD(U) 85, and LJP-RV 19—while RJD won 25 seats."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -156,7 +156,7 @@ window.MPSC_TESTS.push({
                                           "Nitish Kumar"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "JD(U) leader Nitish Kumar took oath as Chief Minister of Bihar for a record 10th time on 20 November 2025 at Gandhi Maidan, Patna, administered by Governor Arif Mohammed Khan."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -168,7 +168,7 @@ window.MPSC_TESTS.push({
                                           "Toxic"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Vietnamese drama Skin of Youth, directed by Ashleigh Mayfair, won the Golden Peacock Award for Best Feature Film at the 56th IFFI in Goa."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                                           "Opal Suchata"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Fátima Bosch of Mexico won the 74th Miss Universe 2025 crown held in Bangkok, Thailand."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -192,7 +192,7 @@ window.MPSC_TESTS.push({
                                           "Bangladesh"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "India defeated Nepal by 7 wickets in the final at Colombo, Sri Lanka to lift the inaugural Women\u0027s Blind T20 World Cup 2025 trophy."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -216,7 +216,7 @@ window.MPSC_TESTS.push({
                                           "Tuhin Kanta Pandey"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Vivek Chaturvedi (IRS-1990) was appointed Chairman of the Central Board of Indirect Taxes \u0026 Customs (CBIC) in November 2025, succeeding Sanjay Kumar Agarwal."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -228,7 +228,7 @@ window.MPSC_TESTS.push({
                                           "8.8%"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "NSO data released in late November 2025 showed India\u0027s real GDP grew 8.2% in Q2 FY2025–26 (July–September), driven by domestic consumption and investment."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -240,7 +240,7 @@ window.MPSC_TESTS.push({
                                           "Justice, Liberty, Equality"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Constitution Day (Samvidhan Diwas) 2025 on 26 November had the theme \"Hamara Samvidhan – Hamara Swabhiman\". At Samvidhan Sadan, the Constitution was released in 9 additional regional languages along with a calligraphy booklet."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -252,7 +252,7 @@ window.MPSC_TESTS.push({
                                           "INS Sahyadri"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "INS Sahyadri represented the Indian Navy in the 29th edition of Exercise Malabar 2025 (10–18 November) held off Guam in the Northern Pacific alongside the US, Japan, and Australia."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                                           "₹15 lakh"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "In November 2025, the Maharashtra Cabinet chaired by CM Devendra Fadnavis raised the serious-illness health cover limit under the combined MJPJAY–PMJAY scheme to ₹10 lakh."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -276,7 +276,7 @@ window.MPSC_TESTS.push({
                                           "Ambala"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The 8th edition of Exercise Garuda-25 (16–27 November 2025) between the IAF (Su-30MKI, IL-78, C-17) and the French Air \u0026 Space Force was held at Mont-de-Marsan Air Base, France."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -288,7 +288,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: the Maharashtra Cabinet approved winding up MAHA ARC Ltd. (set up Sept 2022) after RBI denied it a licence in 2023, and sanctioned a new government polytechnic college at Mul in Chandrapur district."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -300,7 +300,7 @@ window.MPSC_TESTS.push({
                                           "Only 1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Statement 1 is correct—David Szalay won the 2025 Booker Prize for Flesh. Statement 2 is incorrect—Banu Mushtaq won the International Booker Prize 2025 for Heart Lamp (tr. Deepa Bhasthi), while Kiran Desai was shortlisted for the Booker Prize."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -312,7 +312,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: the Four Labour Codes implemented on 21 November 2025 replaced 29 central labour laws and bring gig and unorganized workers under social security coverage."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -348,7 +348,7 @@ window.MPSC_TESTS.push({
                                           "Both 1 and 2"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: in the Women\u0027s Cricket World Cup 2025 final at Navi Mumbai, Shafali Verma won Player of the Match (87 off 78), while Deepti Sharma scored 58 and took 5/39."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -360,7 +360,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: Maharashtra expanded MJPJAY–PMJAY from 1,356 treatments (34 specialties) to 2,399 diseases across 38 specialist services, with 223 treatments reserved exclusively for government hospitals."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -384,7 +384,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct: in November 2025, India\u0027s headline CPI inflation dropped to 0.71% (below RBI\u0027s lower tolerance threshold) and the unemployment rate declined to 4.7% (from 5.2% in October 2025)."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -420,7 +420,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Statement 1 is correct—COP30 in Belém launched the Tropical Forests Forever Facility (TFFF). Statement 2 is incorrect—India dropped 13 places in CCPI 2026, from 10th to 23rd (\"medium performer\")."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -432,7 +432,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-4, C-2, D-3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Correct matches: 2nd World Summit for Social Development — Doha (4–6 Nov), COP30 — Belém (10–21 Nov), 20th G20 Summit — Johannesburg (22–23 Nov), and WTDC-25 — Baku (concluded 28 Nov)."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -444,7 +444,7 @@ window.MPSC_TESTS.push({
                                           "A-4, B-3, C-2, D-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Correct matches: Malabar 2025 — Guam, Garuda-25 — Mont-de-Marsan (France), Ajeya Warrior-25 — Mahajan Field Firing Ranges (Rajasthan), and MahaGujRaj-25 — Western Sector."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -456,7 +456,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-4, D-3"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "At the 56th IFFI Goa: Golden Peacock went to Skin of Youth (Vietnam), ICFT–UNESCO Gandhi Medal to Safe House (Norway), Best Actor (Male) to Ubeimar Ríos, and Best Actor (Female) to Jara Sofija Ostan."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -468,7 +468,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-4, D-1"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Correct matches: Justice Surya Kant — 53rd CJI, Vivek Chaturvedi — CBIC Chairman, Baba Kalyani (Bharat Forge CMD) — CNN-News18 Indian of the Year (Business), and Dr. Arvind Panagariya — 16th FC Chairman."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -480,7 +480,7 @@ window.MPSC_TESTS.push({
                                           "A-3, B-2, C-4, D-1"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Correct author pairings: Flesh — David Szalay, The Loneliness of Sonia and Sunny — Kiran Desai, Doing the Right Thing — Harish Bhatt, and Modi\u0027s Mission — Berjis Desai."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -492,7 +492,7 @@ window.MPSC_TESTS.push({
                                           "A-4, B-3, C-2, D-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Correct November dates: World Tsunami Awareness Day — 5 Nov, National Cancer Awareness Day — 7 Nov, National Legal Services Day — 9 Nov, and Constitution Day — 26 Nov."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -504,7 +504,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-2, C-4, D-3"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Maharashtra Cabinet items: 30,000-house PMAY exemption — Kumbhari (Solapur), new govt polytechnic — Mul (Chandrapur), ₹7 cr/yr grant for 5 yrs — LIT Nagpur, and HUDCO loan guarantee — Virar–Alibaug Multi-Modal Corridor."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Correct November 2025 obituaries: Dharmendra (d. 24 Nov, age 89) — Hindi cinema actor (Sholay), Sulakshana Pandit (d. 7 Nov) — actress \u0026 playback singer, and Harish Rai — Kannada actor (KGF)."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -552,7 +552,7 @@ window.MPSC_TESTS.push({
                                           "2, 3 and 4 only"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "All four Labour Codes—Code on Wages (2019), Industrial Relations Code (2020), Code on Social Security (2020), and OSHWC Code (2020)—came into effect nationwide on 21 November 2025, replacing 29 central laws."
                       },
                       {
                           "section":  "November 2025 CA",
@@ -588,7 +588,7 @@ window.MPSC_TESTS.push({
                                           "Booker Prize 2025 — Banu Mushtaq (Flesh)"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "David Szalay won the 2025 Booker Prize for Flesh. Banu Mushtaq won the separate International Booker Prize 2025 for Heart Lamp (translated by Deepa Bhasthi)."
                       },
                       {
                           "section":  "November 2025 CA",

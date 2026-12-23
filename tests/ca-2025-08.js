@@ -1,4 +1,4 @@
-﻿window.MPSC_TESTS = window.MPSC_TESTS || [];
+window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "ca-2025-08",
     "category":  "Current Affairs",
@@ -24,7 +24,7 @@ window.MPSC_TESTS.push({
                                           "7 districts"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The Kolhapur Bench (5th bench of the Bombay High Court), functional from 18 August 2025, has jurisdiction over 6 districts: Kolhapur, Sangli, Satara, Solapur, Ratnagiri, and Sindhudurg."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -36,7 +36,7 @@ window.MPSC_TESTS.push({
                                           "Section 12 of the High Courts Act, 1954"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "The gazette notification for the Kolhapur Bench was issued on 1 August 2025 by Bombay HC Chief Justice Alok Aradhe under Section 51(3) of the States Reorganisation Act, 1956. It became the 5th bench after Mumbai, Nagpur, Chhatrapati Sambhajinagar, and Panaji."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -48,7 +48,7 @@ window.MPSC_TESTS.push({
                                           "SEWA"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Educate Girls (Foundation to Educate Girls Globally, founded by Safeena Husain in 2007) became the first-ever Indian organization to win the Ramon Magsaysay Award, often called Asia’s Nobel Prize."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -60,7 +60,7 @@ window.MPSC_TESTS.push({
                                           "Nitin Gadkari"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Union Minister Nitin Gadkari received the 43rd Lokmanya Tilak National Award on 1 August 2025 (Tilak’s death anniversary) at Pune from the Tilak Smarak Mandir Trust for infrastructure and national progress."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -72,7 +72,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Both statements are correct. Inaugurated on 17 August 2025 in Mumbai, the Lodha Mathematical Sciences Institute (LMSI) is India’s first privately funded mathematics research institute (Lodha Foundation), led by Dr. V. Kumar Murty with Fields Medalist Manjul Bhargava in its advisory/leadership framework."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -84,7 +84,7 @@ window.MPSC_TESTS.push({
                                           "Satara"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Pune is not included under the Kolhapur Bench. Its 6-district jurisdiction covers only Kolhapur, Sangli, Satara, Solapur, Ratnagiri, and Sindhudurg."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                                           "₹500 crore"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Launched on 6 August 2025, the Maharashtra Startup, Entrepreneurship and Innovation Policy 2025 features a ₹500-crore Maha-Fund. It also supports incubators and innovation hubs across urban and industrial centres such as Mumbai, Pune, and Nagpur."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -108,7 +108,7 @@ window.MPSC_TESTS.push({
                                           "Baipan Bhari Deva"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "At the 71st National Film Awards (announced 1 August 2025 for calendar year 2023), Shyamchi Aai won Best Marathi Film. Another Marathi film, Naal 2, won Best Children’s Film."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                                           "Vicky Kaushal and Allu Arjun"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "The Best Actor award at the 71st National Film Awards was shared jointly by Shah Rukh Khan (for Jawan) and Vikrant Massey (for 12th Fail)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -132,7 +132,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2, D-4"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "71st National Film Awards winners: Best Feature Film — 12th Fail (Vidhu Vinod Chopra); Best Actress — Rani Mukerji (Mrs Chatterjee Vs Norway); Best Children’s Film — Naal 2 (Marathi); Best Director — Sudipto Sen (The Kerala Story)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -144,7 +144,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct. Educate Girls was founded by Safeena Husain in 2007 and became the first Indian organization to win the Ramon Magsaysay Award (Asia’s Nobel Prize), alongside Shaahina Ali (Maldives) and Flaviano Antonio L. Villanueva (Philippines)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -156,7 +156,7 @@ window.MPSC_TESTS.push({
                                           "Prof. Ademola Adenle"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Nigerian scientist Prof. Ademola Adenle received the inaugural global M.S. Swaminathan Award for Food and Peace (instituted with TWAS) from PM Modi at the New Delhi centenary conference in August 2025. Separately, Dr. Ch. Srinivasa Rao (ICAR-NAARM) won the 9th national Prof. M.S. Swaminathan Award."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -168,7 +168,7 @@ window.MPSC_TESTS.push({
                                           "Arvind Virmani"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Dr. Urjit Patel, the 24th RBI Governor (2016–18), was appointed by the ACC in late August 2025 as Executive Director at the IMF for 3 years (effective 1 September 2025), succeeding Krishnamurthy Subramanian."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                                           "India, Myanmar, Bhutan and Sri Lanka"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "As IMF Executive Director effective 1 September 2025, Dr. Urjit Patel represents the four-country constituency of India, Bangladesh, Bhutan, and Sri Lanka."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -192,7 +192,7 @@ window.MPSC_TESTS.push({
                                           "T. V. Ravichandran"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Anish Dayal Singh (1988-batch IPS, Manipur cadre), a former DG of CRPF and ITBP, was appointed Deputy National Security Advisor on 24 August 2025, reporting to NSA Ajit Doval."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -204,7 +204,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-3, C-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Shibu Soren (died 4 Aug, age 81) was JMM co-founder and former CM of Jharkhand; Satya Pal Malik (died 5 Aug, age 79) was former Governor of Jammu \u0026 Kashmir, Goa, and Meghalaya; La Ganesan (died 15 Aug, age 80) was the sitting Governor of Nagaland."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -216,7 +216,7 @@ window.MPSC_TESTS.push({
                                           "Arif Mohammed Khan and Justice B. Sudershan Reddy"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Following Jagdeep Dhankhar’s resignation, nominations closed on 21 August 2025 with Maharashtra Governor C. P. Radhakrishnan as the NDA nominee and former SC judge Justice B. Sudershan Reddy as the INDIA bloc nominee (poll scheduled for 9 September 2025)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -228,7 +228,7 @@ window.MPSC_TESTS.push({
                                           "Helsinki, Finland"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "US President Donald Trump and Russian President Vladimir Putin met on 15 August 2025 at Joint Base Elmendorf–Richardson in Anchorage, Alaska, focusing on ending the Russia–Ukraine war. It marked Putin’s first visit to US soil in a decade."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -240,7 +240,7 @@ window.MPSC_TESTS.push({
                                           "Qingdao, China"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Tianjin, China hosted the 25th SCO Heads of State Summit on 31 August – 1 September 2025 (chaired by Xi Jinping). Attended by PM Narendra Modi, Vladimir Putin, and Xi Jinping, it focused on multipolarity, security, and economic cooperation amid US tariff pressures."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -252,7 +252,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct. In his 12th consecutive Red Fort address on 15 August 2025, PM Modi announced the ₹1 lakh crore PM Viksit Bharat Rozgar Yojana (~3 crore youth), a 10× nuclear capacity target in 20 years, and India’s first Made-in-India microchip by end-2025."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                                           "Neither 1 nor 2"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Only statement 1 is correct. The Promotion and Regulation of Online Gaming Act, 2025 (Act No. 32 of 2025, assent 22 August) imposes a blanket ban on online money games (up to 3 years’ jail / ₹1 crore fine) while actively promoting e-sports and safe online social/educational games."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -276,7 +276,7 @@ window.MPSC_TESTS.push({
                                           "1–2–4–3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Chronological order: Union Cabinet approved the MERITE scheme (8 Aug) → Lok Sabha passed the National Sports Governance Bill (11 Aug) → Presidential assent to the Sports Governance Act (18 Aug) → Presidential assent to the Online Gaming Act (22 Aug)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -288,7 +288,7 @@ window.MPSC_TESTS.push({
                                           "National Sports Election Panel"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "The National Sports Governance Act, 2025 (Act No. 25 of 2025, replacing the 2011 Sports Code) establishes three bodies: the National Sports Board, National Sports Tribunal, and National Sports Election Panel — not a National Anti-Doping Appellate Authority."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -300,7 +300,7 @@ window.MPSC_TESTS.push({
                                           "275 institutions"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Approved on 8 August 2025 as a Central Sector Scheme (2025–26 to 2029–30), MERITE has a ₹4,200 crore outlay (including a ₹2,100 crore World Bank loan) covering 275 technical institutions — 175 engineering colleges and 100 polytechnics under NEP 2020."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -312,7 +312,7 @@ window.MPSC_TESTS.push({
                                           "Odisha, Gujarat and Kerala"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The 4 new semiconductor projects approved under ISM on 12 August 2025 (~₹4,594–4,600 crore) are located across Odisha, Andhra Pradesh, and Punjab. The approved entities are SiCSem, CDIL, 3D Glass Solutions Inc., and ASIP Technologies."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -324,7 +324,7 @@ window.MPSC_TESTS.push({
                                           "₹3,950 crore; 10.1 km"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Approved on 12 August 2025, Lucknow Metro Phase-1B spans 11.165 km with 12 stations (7 underground and 5 elevated) at a cost of ₹5,801 crore."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -336,7 +336,7 @@ window.MPSC_TESTS.push({
                                           "₹30,000 crore"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "In August 2025, the Union Cabinet approved a ₹30,000 crore compensation package for public sector OMCs (IOCL, BPCL, and HPCL) to offset domestic LPG under-recoveries, alongside continued support for PM Ujjwala Yojana refills."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -348,7 +348,7 @@ window.MPSC_TESTS.push({
                                           "6.00%; Withdrawal of accommodation"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "In August 2025, the RBI MPC chaired by Governor Sanjay Malhotra unanimously held the policy repo rate steady at 5.50% (after 100 bps of cumulative cuts earlier in 2025) and maintained a Neutral stance."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -360,7 +360,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-1, C-3"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "With the policy repo rate held at 5.50% in August 2025, the Standing Deposit Facility (SDF) rate stood at 5.25%, while the Marginal Standing Facility (MSF) and Bank Rate stood at 5.75%."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -372,7 +372,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct. S\u0026P Global upgraded India’s sovereign rating from BBB− to BBB (Stable) after 18 years; MoSPI reported Q1 FY26 real GDP growth at 7.8%; and the RBI revised its FY26 CPI inflation projection downward to 3.1%."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -384,7 +384,7 @@ window.MPSC_TESTS.push({
                                           "20.01 billion (₹24.85 lakh crore)"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "In August 2025, UPI crossed the 20-billion monthly transaction mark for the first time, processing 20.01 billion transactions (+34% YoY) worth ₹24.85 lakh crore."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -396,7 +396,7 @@ window.MPSC_TESTS.push({
                                           "The CPI inflation forecast for FY26 stood at 3.1%."
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Statement (a) is incorrect. In its August 2025 MPC meeting, the RBI retained India’s FY26 real GDP growth projection at 6.5% (not 7.2%), voted unanimously to hold the repo rate at 5.50%, and revised the FY26 CPI inflation forecast downward to 3.1%."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -408,7 +408,7 @@ window.MPSC_TESTS.push({
                                           "INS Mahendragiri and INS Dunagiri"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Project 17A Nilgiri-class stealth frigates (\u003e75% indigenous) INS Udaygiri and INS Himgiri were simultaneously commissioned on 26 August 2025 at Visakhapatnam by Defence Minister Rajnath Singh — the first time two frontline warships from two separate shipyards were commissioned together."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -420,7 +420,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct. INS Udaygiri (built by MDL, Mumbai) is the 100th warship designed by the Indian Navy’s Warship Design Bureau, while INS Himgiri was built by GRSE, Kolkata."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -432,7 +432,7 @@ window.MPSC_TESTS.push({
                                           "Sriharikota, Andhra Pradesh"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "ISRO conducted the first Integrated Air Drop Test (IADT-01) for the Gaganyaan crew module parachute system on 24 August 2025 at Sriharikota, Andhra Pradesh, with joint support from the IAF (Chinook helicopter) and the Indian Navy."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -444,7 +444,7 @@ window.MPSC_TESTS.push({
                                           "Pinaka, Nag and QRSAM"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Maiden-tested on 23 August 2025 off the Odisha coast, DRDO’s multi-layered Integrated Air Defence Weapon System (IADWS) integrates QRSAM, VSHORADS, and a high-power laser-based Directed Energy Weapon (DEW)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -456,7 +456,7 @@ window.MPSC_TESTS.push({
                                           "2–4–3–1"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "Chronological order: Agni-5 strategic test (20 Aug) → DRDO IADWS maiden flight test (23 Aug) → ISRO Gaganyaan IADT-01 parachute test (24 Aug) → simultaneous commissioning of INS Udaygiri and INS Himgiri (26 Aug)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -468,7 +468,7 @@ window.MPSC_TESTS.push({
                                           "Bengaluru FC"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "NorthEast United FC defeated Diamond Harbour FC 6–1 in the final on 23 August 2025 at Salt Lake Stadium, Kolkata, to defend their title and win the 134th Durand Cup."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -480,7 +480,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-2, C-1"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "At the 134th Durand Cup (2025), NorthEast United FC’s Alaaeddine Ajaraie (Morocco) swept both the Golden Boot (8 goals) and Golden Ball, while teammate Gurmeet Singh won the Golden Glove for the second consecutive year."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -492,7 +492,7 @@ window.MPSC_TESTS.push({
                                           "Dhruv Kapila and Tanisha Crasto"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Men’s doubles pair Satwiksairaj Rankireddy and Chirag Shetty won bronze at the BWF World Championships 2025 (25–31 August, Adidas Arena, Paris), earning their second World Championships medal after bronze in 2022."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -504,7 +504,7 @@ window.MPSC_TESTS.push({
                                           "36 medals (16G, 10S, 10B)"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "At the 2025 Asian Shooting Championships held from 16–30 August in Shymkent, Kazakhstan, India won 31 medals — 14 Gold, 8 Silver, and 9 Bronze — finishing closely behind China."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                                           "A-1, B-3, C-2"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "At The World Games 2025 in Chengdu, China (7–17 Aug; India won 3 medals, ranked 65th), Namrata Batra won Silver in Wushu (52 kg), Rishabh Yadav won Bronze in Archery (Compound), and Anandkumar Velkumar won Bronze in Track Speed Skating (1,000m)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -528,7 +528,7 @@ window.MPSC_TESTS.push({
                                           "Aryabhatta to Gaganyaan: Ancient Wisdom to Infinite Possibilities"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "India observed National Space Day on 23 August 2025 (commemorating the Chandrayaan-3 landing) with the theme \u0027Aryabhatta to Gaganyaan: Ancient Wisdom to Infinite Possibilities\u0027."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -540,7 +540,7 @@ window.MPSC_TESTS.push({
                                           "Intergenerational Solidarity"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "International Youth Day (12 August 2025; also World Elephant Day) carried the UN theme \u0027Local Youth Actions for the SDGs and Beyond\u0027."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -552,7 +552,7 @@ window.MPSC_TESTS.push({
                                           "A-2, B-4, C-3, D-1"
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "August 2025 observances: National Handloom Day — 7 August; World Elephant Day (and International Youth Day) — 12 August; Akshaya Urja Diwas (and World Mosquito Day) — 20 August; National Sports Day (Major Dhyan Chand’s birth anniversary) — 29 August."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -564,7 +564,7 @@ window.MPSC_TESTS.push({
                                           "1, 2 and 3"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "Pairs 1 and 2 are correct: the State Cabinet approved the Nagpur–Gondia Access Expressway and conversion/expansion of barrages on the Sindaphana River in Beed district. Pair 3 is incorrect because the 43rd Lokmanya Tilak National Award was presented in Pune, not Mumbai."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -576,7 +576,7 @@ window.MPSC_TESTS.push({
                                           "Sam Bahadur won Best Feature Film at the 71st National Film Awards."
                                       ],
                           "answer":  1,
-                          "explanation":  ""
+                          "explanation":  "The 71st National Film Awards (honouring 2023 films, not 2024) announced category winners on 1 August 2025, with the ceremony held on 23 September 2025. Mohanlal’s Dadasaheb Phalke Award was announced separately on 20 September 2025, and 12th Fail (not Sam Bahadur) won Best Feature Film."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -588,7 +588,7 @@ window.MPSC_TESTS.push({
                                           "Step up for breastfeeding"
                                       ],
                           "answer":  0,
-                          "explanation":  ""
+                          "explanation":  "Observed from 1–7 August 2025, World Breastfeeding Week carried the WHO/UNICEF theme \u0027Invest in breastfeeding, invest in the future\u0027 (while WABA’s theme was \u0027Prioritise Breastfeeding: Create Sustainable Support Systems\u0027)."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -600,7 +600,7 @@ window.MPSC_TESTS.push({
                                           "Exercise Maitree — India and Indonesia"
                                       ],
                           "answer":  3,
-                          "explanation":  ""
+                          "explanation":  "Exercise Maitree is a bilateral army exercise between India and Thailand (not Indonesia), focused on counter-terrorism and UN mandate interoperability. All other pairs are correctly matched."
                       },
                       {
                           "section":  "August 2025 CA",
@@ -612,7 +612,7 @@ window.MPSC_TESTS.push({
                                           "1 and 3 only"
                                       ],
                           "answer":  2,
-                          "explanation":  ""
+                          "explanation":  "All three statements are correct: CJ Alok Aradhe notified the Kolhapur Bench on 1 August 2025; the Online Gaming Act, 2025 prescribes up to 3 years’ jail and/or ₹1 crore fine for operating online money games; and the RBI Digital Payments Index (RBI-DPI) stood at 493.22 for March 2025 (released July 2025)."
                       }
                   ]
 });

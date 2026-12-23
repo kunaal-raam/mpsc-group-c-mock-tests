@@ -544,7 +544,7 @@ window.MPSC_TESTS.push({
       question: "Mamta Kalia won the Sahitya Akademi Award 2025 (Hindi) for:",
       options: ["Kitne Shahron Mein Kitni Baar", "Dukkham Sukkham", "Bechain", "Jeete Jee Allahabad"],
       answer: 3,
-      explanation: "Memoir."
+      explanation: "Mamta Kalia won the Sahitya Akademi Award 2025 (Hindi) for her memoir 'Jeete Jee Allahabad'."
     },
     {
       section: "March 2026 CA",
