@@ -12,176 +12,8 @@ window.MPSC_TESTS.push({
     "negativeMarks":  0.25,
     "questions":  [
                       {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2026] Which of the following element belong to ‘p’ block in the modern periodic table ?",
-                          "questionMr":  "[MPSC PYQ 2026] खालीलपैकी कोणते मुलद्रव्य आवर्तसारणी मधील ‘पी’ गणात समावेश आहे ?",
-                          "options":  [
-                                          "Francium (Fr)",
-                                          "Uranium (U)",
-                                          "Indium (In)",
-                                          "Copper (Cu)"
-                                      ],
-                          "optionsMr":  [
-                                            "फ्रान्सशियम (Fr)",
-                                            "युरॅनियम (U)",
-                                            "इंडियम (In)",
-                                            "कॉपर (Cu)"
-                                        ],
-                          "answer":  2,
-                          "explanation":  "Indium (In, atomic number 49, Group 13) belongs to the p-block. Francium is s-block, Copper is d-block, and Uranium is f-block.",
-                          "explanationMr":  "इंडियम (In, अणुअंक ४९, गण १३) हे मूलद्रव्य आधुनिक आवर्तसारणीच्या p-खंडात (p-block) येते. फ्रान्सशियम s-खंड, कॉपर d-खंड आणि युरेनियम f-खंडात येते."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2026] How many neutrons are there in an atom of ₉₂U²³⁸ ?\na. 92\nb. 238\nc. 330\nd. 184",
-                          "questionMr":  "[MPSC PYQ 2026] ₉₂U²³⁸ च्या अणूमध्ये किती न्यूट्रॉन्स असतात ?\nअ. 92\nब. 238\nक. 330\nड. 184",
-                          "options":  [
-                                          "(b – a)",
-                                          "(c – a)",
-                                          "(a + d)",
-                                          "(b – d)"
-                                      ],
-                          "optionsMr":  [
-                                            "(ब – अ)",
-                                            "(क – अ)",
-                                            "(अ + ड)",
-                                            "(ब – ड)"
-                                        ],
-                          "answer":  0,
-                          "explanation":  "Number of neutrons = Mass number (A = 238, given as b) minus Atomic number (Z = 92, given as a) = 238 - 92 = 146, which corresponds to (b - a).",
-                          "explanationMr":  "न्यूट्रॉन्सची संख्या = अणुवस्तुमानांक (ब = २३८) वजा अणुअंक (अ = ९२) = २३८ - ९२ = १४६, म्हणजेच (ब - अ)."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2020] According to Moseley, the basis for the periodic arrangement of elements is ______.",
-                          "questionMr":  "[MPSC PYQ 2020] मोसले प्रमाणे, आवर्त सारणीतील मुलद्रव्यांची रचना ______ च्या आधारे आहे.",
-                          "options":  [
-                                          "Atomic weight",
-                                          "Atomic mass",
-                                          "Atomic number",
-                                          "Atomic volume"
-                                      ],
-                          "optionsMr":  [
-                                            "अणुचे वजन",
-                                            "अणुचे वस्तुमान",
-                                            "अणुचा क्रमांक",
-                                            "अणुचे आकारमान"
-                                        ],
-                          "answer":  2,
-                          "explanation":  "Henry Moseley formulated the Modern Periodic Law, showing that chemical properties of elements are a periodic function of their atomic numbers.",
-                          "explanationMr":  "हेन्री मोसले यांनी दाखवून दिले की मूलद्रव्यांचे गुणधर्म हे त्यांच्या अणुक्रमांकाचे (Atomic number) आवर्ती फल असतात."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2022] In ________ model of an atom, the angular momentum (mvr) of an electron is an integral multiple of the quantity h/2π.",
-                          "questionMr":  "[MPSC PYQ 2022] ________ च्या अणूच्या मॉडेलमध्ये, इलेक्ट्रॉनचा कोनीय संवेग हा h/2π या परिमाणाचा अविभाज्य गुणक आहे.",
-                          "options":  [
-                                          "Rutherford\u0027s",
-                                          "Dalton\u0027s",
-                                          "Bohr\u0027s",
-                                          "Fermi\u0027s"
-                                      ],
-                          "optionsMr":  [
-                                            "रुदरफोर्ड",
-                                            "डाल्टन",
-                                            "बोहर",
-                                            "फर्मी"
-                                        ],
-                          "answer":  2,
-                          "explanation":  "According to Niels Bohr\u0027s atomic model (1913), electrons revolve in stationary orbits where their angular momentum is quantized: mvr = nh / 2π.",
-                          "explanationMr":  "नील्स बोहरच्या अणुप्रारूपानुसार इलेक्ट्रॉन फक्त अशाच स्थिर कक्षेत फिरतात ज्यांचा कोनीय संवेग (mvr) हा h/2π च्या पूर्णांक पटीत असतो."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2025] What is the atomic mass number of most abundant isotope of carbon ?",
-                          "questionMr":  "[MPSC PYQ 2025] कार्बनच्या सर्वाधिक मुबलक समस्थानिकेची अणूवस्तुमान संख्या किती आहे ?",
-                          "options":  [
-                                          "6",
-                                          "14",
-                                          "13",
-                                          "12"
-                                      ],
-                          "optionsMr":  [
-                                            "6",
-                                            "14",
-                                            "13",
-                                            "12"
-                                        ],
-                          "answer":  3,
-                          "explanation":  "Carbon-12 (¹²C), with an atomic mass number of 12 (6 protons and 6 neutrons), accounts for roughly 98.9% of all naturally occurring carbon.",
-                          "explanationMr":  "निसर्गात कार्बनचे समस्थानिक कार्बन-१२ (¹²C) सर्वाधिक मुबलक प्रमाणात (सुमारे ९८.९%) आढळते; त्याची अणुवस्तुमान संख्या १२ आहे."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2019] The third shell of an atom can have a maximum of ________ electrons.",
-                          "questionMr":  "[MPSC PYQ 2019] अणुच्या तिसऱ्या कक्षेत जास्तीत जास्त ________ इलेक्ट्रॉन असू शकतात.",
-                          "options":  [
-                                          "3",
-                                          "18",
-                                          "8",
-                                          "32"
-                                      ],
-                          "optionsMr":  [
-                                            "3",
-                                            "18",
-                                            "8",
-                                            "32"
-                                        ],
-                          "answer":  1,
-                          "explanation":  "According to the Bohr-Bury formula 2n², where n is the shell number, the maximum capacity of the third shell (M shell, n = 3) is 2 × 3² = 18 electrons.",
-                          "explanationMr":  "2n² या सूत्रानुसार, तिसऱ्या कक्षेत (n = 3) जास्तीत जास्त 2 × 3² = 18 इलेक्ट्रॉन असू शकतात."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2017] Sb is the chemical symbol of the element ______.",
-                          "questionMr":  "[MPSC PYQ 2017] Sb ही ______ या मूलद्रव्याची रासायनिक संज्ञा आहे.",
-                          "options":  [
-                                          "Seaborgium",
-                                          "Antimony",
-                                          "Arsenic",
-                                          "None of the above"
-                                      ],
-                          "optionsMr":  [
-                                            "सीबोर्गियम",
-                                            "अँटिमनी",
-                                            "अर्सेनिक",
-                                            "वरीलपैकी कोणतेही नाही"
-                                        ],
-                          "answer":  1,
-                          "explanation":  "Sb (from Latin \u0027stibium\u0027) is the chemical symbol for Antimony (atomic number 51).",
-                          "explanationMr":  "Sb (लॅटिन नाव \u0027स्टिबियम\u0027वरून) ही अँटिमनी (अणुक्रमांक 51) या मूलद्रव्याची रासायनिक संज्ञा आहे."
-                      },
-                      {
-                          "section":  "1: Atomic Structure \u0026 Periodic Table",
-                          "sectionMr":  "१: अणुसंरचना व आवर्तसारणी",
-                          "question":  "[MPSC PYQ 2018] The Discoverer of electron is :",
-                          "questionMr":  "[MPSC PYQ 2018] इलेक्ट्रॉनचा शोध ________ याने लावला.",
-                          "options":  [
-                                          "Sir J.J. Thomson",
-                                          "Gold Stein",
-                                          "James Chadwick",
-                                          "Rutherford"
-                                      ],
-                          "optionsMr":  [
-                                            "सर जे.जे. थॉमसन",
-                                            "गोल्ड स्टिन",
-                                            "जेम्स चॅडविक",
-                                            "रुदरफोर्ड"
-                                        ],
-                          "answer":  0,
-                          "explanation":  "Sir J.J. Thomson discovered the electron in 1897 through cathode ray experiments. Goldstein discovered canal rays/proton, Rutherford the nucleus, and Chadwick the neutron.",
-                          "explanationMr":  "सर जे.जे. थॉमसन यांनी 1897 मध्ये कॅथोड किरण प्रयोगातून इलेक्ट्रॉनचा शोध लावला."
-                      },
-                      {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2024] Bronze is an alloy of",
                           "questionMr":  "[MPSC PYQ 2024] ब्रॉन्झ हा खालील धातूचा मिश्रधातू आहे",
                           "options":  [
@@ -201,8 +33,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "ब्रॉन्झ (कांस्य) हा तांबे (Cu) आणि कथिल (Sn) यांचा मिश्रधातू आहे (पितळ हा तांबे व जस्त यांचा मिश्रधातू आहे)."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2023] German Silver is alloy of",
                           "questionMr":  "[MPSC PYQ 2023] जर्मन सिल्वर हा मिश्रधातू खालील धातूंच्या मिश्रणातून तयार होतो",
                           "options":  [
@@ -222,8 +54,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "जर्मन सिल्व्हर हा तांबे (Cu), निकेल (Ni) आणि जस्त (Zn) यांच्या मिश्रणातून तयार केलेला संमिश्र धातू आहे."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2021] The high strength-to-weight ratio of ________ alloy mainly recommends their use in aircraft and automobile industries.",
                           "questionMr":  "[MPSC PYQ 2021] ________ मिश्र धातुचे, उच्च सामर्थ्य ते वजन गुणोत्तर प्रामुख्याने विमान आणि ऑटोमोबाईल उद्योगांमध्ये वापर करण्याची शिफारस करतात.",
                           "options":  [
@@ -243,8 +75,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "हलक्या अॅल्युमिनियमच्या मिश्रधातूंचे (उदा. ड्युराल्युमिन) सामर्थ्य-ते-वजन गुणोत्तर उच्च असल्याने त्यांचा विमान आणि ऑटोमोबाईल उद्योगांत प्रामुख्याने वापर केला जातो."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2020] The copper alloy German Silver contains ______.",
                           "questionMr":  "[MPSC PYQ 2020] कॉपरच्या जर्मन सिल्व्हर धातुमिश्रणात ______ असते.",
                           "options":  [
@@ -264,8 +96,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "जर्मन सिल्व्हर या संमिश्रात तांबे (Cu), जस्त (Zn) आणि निकेल (Ni) असते; त्यात चांदी (Ag) नसते."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2026] Which metal can be obtained from Haematite ?",
                           "questionMr":  "[MPSC PYQ 2026] हॅमेटाईट पासून कोणता धातू मिळवला जातो ?",
                           "options":  [
@@ -285,8 +117,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "हेमेटाईट (Fe₂O₃) हे लोखंडाचे प्रमुख धातुक असून त्यापासून लोखंड (Fe) मिळवले जाते."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2025 Grp C] Malachite is ore of ____________.",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] मॅलाकाइट हे ____________ धातूचे मूळ (ore) आहे.",
                           "options":  [
@@ -306,8 +138,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "मॅलाकाइट [Cu₂CO₃(OH)₂] हे हिरव्या रंगाचे कार्बोनेट खनिज असून ते तांबे (Copper) या धातूचे धातुक (ore) आहे."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2018] Match the columns :\nI — II\n(a) Cryolite — (i) CuCO₃·Cu(OH)₂\n(b) Magnetite — (ii) Al₂O₃·xH₂O\n(c) Malachite — (iii) ZnCO₃\n(d) Sphalerite — (iv) Fe₃O₄\n(v) Fe₂O₃\n(vi) CuFeS₂\n(vii) Na₃AlF₆\n(viii) ZnS",
                           "questionMr":  "[MPSC PYQ 2018] जोड्या लावा :\nI — II\n(a) क्रिओलाइट — (i) CuCO₃·Cu(OH)₂\n(b) मॅग्नेटाइट — (ii) Al₂O₃·xH₂O\n(c) मॅलॅचाइट — (iii) ZnCO₃\n(d) स्फॅलेराइट — (iv) Fe₃O₄\n(v) Fe₂O₃\n(vi) CuFeS₂\n(vii) Na₃AlF₆\n(viii) ZnS",
                           "options":  [
@@ -327,8 +159,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "धातुकांची सूत्रे: क्रिओलाइट (Na₃AlF₆), मॅग्नेटाइट (Fe₃O₄), मॅलॅचाइट (CuCO₃·Cu(OH)₂), स्फॅलेराइट (ZnS)."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2025] Which is the Principle ore of Aluminium ?",
                           "questionMr":  "[MPSC PYQ 2025] अॅल्युमिनियमचे प्रमुख खनिज कोणते ?",
                           "options":  [
@@ -348,8 +180,8 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "बॉक्साईट (Al₂O₃·2H₂O) हे अॅल्युमिनियमचे प्रमुख धातुक (खनिज) आहे. मॅलाकाइट हे तांब्याचे तर गॅलिना हे शिशाचे खनिज आहे."
                       },
                       {
-                          "section":  "2: Metals, Ores \u0026 Alloys",
-                          "sectionMr":  "२: धातू, धातुके व संमिश्रे",
+                          "section":  "1: Metals, Ores \u0026 Alloys (9 Qs)",
+                          "sectionMr":  "१: धातू, धातुके व संमिश्रे",
                           "question":  "[MPSC PYQ 2025 Grp C] Brass is an alloy of ____________.",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] पितळ हा ____________ मिश्रधातू आहे.",
                           "options":  [
@@ -369,7 +201,175 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पितळ (Brass) हा तांबे (Copper) आणि जस्त (Zinc) यांचा मिश्रधातू आहे, तर कांस्य (Bronze) हा तांबे व कथील यांचा मिश्रधातू आहे."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2026] Which of the following element belong to ‘p’ block in the modern periodic table ?",
+                          "questionMr":  "[MPSC PYQ 2026] खालीलपैकी कोणते मुलद्रव्य आवर्तसारणी मधील ‘पी’ गणात समावेश आहे ?",
+                          "options":  [
+                                          "Francium (Fr)",
+                                          "Uranium (U)",
+                                          "Indium (In)",
+                                          "Copper (Cu)"
+                                      ],
+                          "optionsMr":  [
+                                            "फ्रान्सशियम (Fr)",
+                                            "युरॅनियम (U)",
+                                            "इंडियम (In)",
+                                            "कॉपर (Cu)"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Indium (In, atomic number 49, Group 13) belongs to the p-block. Francium is s-block, Copper is d-block, and Uranium is f-block.",
+                          "explanationMr":  "इंडियम (In, अणुअंक ४९, गण १३) हे मूलद्रव्य आधुनिक आवर्तसारणीच्या p-खंडात (p-block) येते. फ्रान्सशियम s-खंड, कॉपर d-खंड आणि युरेनियम f-खंडात येते."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2026] How many neutrons are there in an atom of ₉₂U²³⁸ ?\na. 92\nb. 238\nc. 330\nd. 184",
+                          "questionMr":  "[MPSC PYQ 2026] ₉₂U²³⁸ च्या अणूमध्ये किती न्यूट्रॉन्स असतात ?\nअ. 92\nब. 238\nक. 330\nड. 184",
+                          "options":  [
+                                          "(b – a)",
+                                          "(c – a)",
+                                          "(a + d)",
+                                          "(b – d)"
+                                      ],
+                          "optionsMr":  [
+                                            "(ब – अ)",
+                                            "(क – अ)",
+                                            "(अ + ड)",
+                                            "(ब – ड)"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Number of neutrons = Mass number (A = 238, given as b) minus Atomic number (Z = 92, given as a) = 238 - 92 = 146, which corresponds to (b - a).",
+                          "explanationMr":  "न्यूट्रॉन्सची संख्या = अणुवस्तुमानांक (ब = २३८) वजा अणुअंक (अ = ९२) = २३८ - ९२ = १४६, म्हणजेच (ब - अ)."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2020] According to Moseley, the basis for the periodic arrangement of elements is ______.",
+                          "questionMr":  "[MPSC PYQ 2020] मोसले प्रमाणे, आवर्त सारणीतील मुलद्रव्यांची रचना ______ च्या आधारे आहे.",
+                          "options":  [
+                                          "Atomic weight",
+                                          "Atomic mass",
+                                          "Atomic number",
+                                          "Atomic volume"
+                                      ],
+                          "optionsMr":  [
+                                            "अणुचे वजन",
+                                            "अणुचे वस्तुमान",
+                                            "अणुचा क्रमांक",
+                                            "अणुचे आकारमान"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Henry Moseley formulated the Modern Periodic Law, showing that chemical properties of elements are a periodic function of their atomic numbers.",
+                          "explanationMr":  "हेन्री मोसले यांनी दाखवून दिले की मूलद्रव्यांचे गुणधर्म हे त्यांच्या अणुक्रमांकाचे (Atomic number) आवर्ती फल असतात."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2022] In ________ model of an atom, the angular momentum (mvr) of an electron is an integral multiple of the quantity h/2π.",
+                          "questionMr":  "[MPSC PYQ 2022] ________ च्या अणूच्या मॉडेलमध्ये, इलेक्ट्रॉनचा कोनीय संवेग हा h/2π या परिमाणाचा अविभाज्य गुणक आहे.",
+                          "options":  [
+                                          "Rutherford\u0027s",
+                                          "Dalton\u0027s",
+                                          "Bohr\u0027s",
+                                          "Fermi\u0027s"
+                                      ],
+                          "optionsMr":  [
+                                            "रुदरफोर्ड",
+                                            "डाल्टन",
+                                            "बोहर",
+                                            "फर्मी"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "According to Niels Bohr\u0027s atomic model (1913), electrons revolve in stationary orbits where their angular momentum is quantized: mvr = nh / 2π.",
+                          "explanationMr":  "नील्स बोहरच्या अणुप्रारूपानुसार इलेक्ट्रॉन फक्त अशाच स्थिर कक्षेत फिरतात ज्यांचा कोनीय संवेग (mvr) हा h/2π च्या पूर्णांक पटीत असतो."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2025] What is the atomic mass number of most abundant isotope of carbon ?",
+                          "questionMr":  "[MPSC PYQ 2025] कार्बनच्या सर्वाधिक मुबलक समस्थानिकेची अणूवस्तुमान संख्या किती आहे ?",
+                          "options":  [
+                                          "6",
+                                          "14",
+                                          "13",
+                                          "12"
+                                      ],
+                          "optionsMr":  [
+                                            "6",
+                                            "14",
+                                            "13",
+                                            "12"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "Carbon-12 (¹²C), with an atomic mass number of 12 (6 protons and 6 neutrons), accounts for roughly 98.9% of all naturally occurring carbon.",
+                          "explanationMr":  "निसर्गात कार्बनचे समस्थानिक कार्बन-१२ (¹²C) सर्वाधिक मुबलक प्रमाणात (सुमारे ९८.९%) आढळते; त्याची अणुवस्तुमान संख्या १२ आहे."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2019] The third shell of an atom can have a maximum of ________ electrons.",
+                          "questionMr":  "[MPSC PYQ 2019] अणुच्या तिसऱ्या कक्षेत जास्तीत जास्त ________ इलेक्ट्रॉन असू शकतात.",
+                          "options":  [
+                                          "3",
+                                          "18",
+                                          "8",
+                                          "32"
+                                      ],
+                          "optionsMr":  [
+                                            "3",
+                                            "18",
+                                            "8",
+                                            "32"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "According to the Bohr-Bury formula 2n², where n is the shell number, the maximum capacity of the third shell (M shell, n = 3) is 2 × 3² = 18 electrons.",
+                          "explanationMr":  "2n² या सूत्रानुसार, तिसऱ्या कक्षेत (n = 3) जास्तीत जास्त 2 × 3² = 18 इलेक्ट्रॉन असू शकतात."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2017] Sb is the chemical symbol of the element ______.",
+                          "questionMr":  "[MPSC PYQ 2017] Sb ही ______ या मूलद्रव्याची रासायनिक संज्ञा आहे.",
+                          "options":  [
+                                          "Seaborgium",
+                                          "Antimony",
+                                          "Arsenic",
+                                          "None of the above"
+                                      ],
+                          "optionsMr":  [
+                                            "सीबोर्गियम",
+                                            "अँटिमनी",
+                                            "अर्सेनिक",
+                                            "वरीलपैकी कोणतेही नाही"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "Sb (from Latin \u0027stibium\u0027) is the chemical symbol for Antimony (atomic number 51).",
+                          "explanationMr":  "Sb (लॅटिन नाव \u0027स्टिबियम\u0027वरून) ही अँटिमनी (अणुक्रमांक 51) या मूलद्रव्याची रासायनिक संज्ञा आहे."
+                      },
+                      {
+                          "section":  "2: Atomic Structure \u0026 Periodic Table (8 Qs)",
+                          "sectionMr":  "२: अणुसंरचना व आवर्तसारणी",
+                          "question":  "[MPSC PYQ 2018] The Discoverer of electron is :",
+                          "questionMr":  "[MPSC PYQ 2018] इलेक्ट्रॉनचा शोध ________ याने लावला.",
+                          "options":  [
+                                          "Sir J.J. Thomson",
+                                          "Gold Stein",
+                                          "James Chadwick",
+                                          "Rutherford"
+                                      ],
+                          "optionsMr":  [
+                                            "सर जे.जे. थॉमसन",
+                                            "गोल्ड स्टिन",
+                                            "जेम्स चॅडविक",
+                                            "रुदरफोर्ड"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Sir J.J. Thomson discovered the electron in 1897 through cathode ray experiments. Goldstein discovered canal rays/proton, Rutherford the nucleus, and Chadwick the neutron.",
+                          "explanationMr":  "सर जे.जे. थॉमसन यांनी 1897 मध्ये कॅथोड किरण प्रयोगातून इलेक्ट्रॉनचा शोध लावला."
+                      },
+                      {
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2019] Calculate the Miller Indices of the Face having the following intercepts with the three axes perpendicular to each other :\n2a, 3b, 4c",
                           "questionMr":  "[MPSC PYQ 2019] एकमेकांशी काटकोनात असलेल्या अक्षावर समपृष्ठाचे छेद खालीलप्रमाणे असतील तर त्या समपृष्ठाचे मिलर निर्देशांकाचे परिगणन करा :\n2a, 3b, 4c",
@@ -390,7 +390,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "(2, 3, 4) या छेदांचे व्यस्त 1/2, 1/3, 1/4 होतात; यांना लसावि 12 ने गुणल्यास मिलर निर्देशांक (6, 4, 3) मिळतात."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2020] A crystalline solid has\na. definite geometry.\nb. sharp melting point.\nc. anisotropic property.",
                           "questionMr":  "[MPSC PYQ 2020] स्फटिकासारख्या पदार्थांना\nअ. निश्चित भौमितिक रचना असते.\nब. निश्चित द्रवीभवन बिंदू असतो.\nक. दिशानुवर्ती गुणधर्म असतात.",
@@ -411,7 +411,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "स्फटिकीय स्थायूंना निश्चित भौमितिक आकार, तीक्ष्ण/निश्चित द्रवीभवन बिंदू आणि दिशानुवर्ती (anisotropic) गुणधर्म असतात."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2021] Diamond is a ________.",
                           "questionMr":  "[MPSC PYQ 2021] हिरा ________ आहे.",
@@ -432,7 +432,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "हिरा हा \u0027सहसंयुजी स्फटिक\u0027 (Covalent Crystal) आहे, ज्यामध्ये प्रत्येक कार्बन अणू इतर चार कार्बन अणूंशी मजबूत सहसंयुजी बंधांनी जोडलेला असतो."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2023] The terms Hard and Soft - Acids and Bases were given by",
                           "questionMr":  "[MPSC PYQ 2023] कठीण आणि मृदु - आम्ल आणि अल्कली या संज्ञा कोणी दिल्या ?",
@@ -453,7 +453,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "कठीण आणि मृदू आम्ल व अल्कली (HSAB) ही संकल्पना व संज्ञा राल्फ पियरसन (Pearson) यांनी १९६३ मध्ये मांडली."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2022] Choose the incorrect answer :\n(1) Bonding molecular orbitals are formed by the additive effect of the atomic orbitals.\n(2) The electron density in the internuclear region in bonding molecular orbital is very low.\n(3) Energy of the antibonding molecular orbital is higher than that of the combining atomic orbitals.\n(4) Antibonding molecular orbitals are represented by σ*, π*, δ*, etc.",
                           "questionMr":  "[MPSC PYQ 2022] खालीलपैकी चुकीचे विधान निवडा.\n(1) रेणूमधील बाँडिंग कक्षा ह्या अणू कक्षांच्या बेरजेच्या प्रभावाने तयार होतात.\n(2) बाँडिंग रेणू कक्षेमध्ये दोन केंद्रकामधील भागात इलेक्ट्रॉन घनता फार कमी असते.\n(3) एकत्र येणाऱ्या अणूकक्षापेक्षा अँटीबाँडिंग रेणू कक्षेची ऊर्जा ही जास्त असते.\n(4) σ*, π*, δ*, इत्यादि चिन्हांनी अँटीबाँडिंग रेणू कक्षा दर्शविल्या जातात.",
@@ -474,7 +474,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "बाँडिंग आण्विक कक्षेत दोन केंद्रकांमधील भागात इलेक्ट्रॉन घनता खूप जास्त असते (कमी नसते), म्हणून विधान (२) चुकीचे आहे."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2019] When a current of 100 A is passed through molten sodium chloride for 965 s, then (Na=23, Cl=35.5)",
                           "questionMr":  "[MPSC PYQ 2019] जेव्हा वितळलेल्या सोडियम क्लोराइड मधून 100 A विद्युत प्रवाह 965 से. करिता प्रवाहित केला, तर (Na=23, Cl=35.5)",
@@ -495,7 +495,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकूण विद्युतभार Q = 100 × 965 = 96,500 कूलॉम = 1 फॅरेडे. त्यामुळे कॅथोडवर 1 सममूल्य सोडियम (23 ग्रॅ.) निक्षेप होईल आणि अॅनोडवर 1 सममूल्य क्लोरीन वायू (35.5 ग्रॅ.) मुक्त होईल."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2017] In which of the following compounds does the central atom have expanded octet ?",
                           "questionMr":  "[MPSC PYQ 2017] खालीलपैकी कोणत्या संयुगा/संयुगांमध्ये केंद्रभागी असलेल्या मूलद्रव्याच्या संयुजा अष्टकाचा विस्तार झाला आहे/त ?",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "BrF₃ मध्ये केंद्रभागी असलेल्या ब्रोमीनभोवती 10 इलेक्ट्रॉन आणि BrF₅ मध्ये 12 इलेक्ट्रॉन असल्याने दोन्ही संयुगांत अष्टकाचा विस्तार झालेला आहे."
                       },
                       {
-                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry",
+                          "section":  "3: Chemical Bonding, Solid State \u0026 Electrochemistry (8 Qs)",
                           "sectionMr":  "३: रासायनिक बंध, स्थायू अवस्था व विद्युत रसायन",
                           "question":  "[MPSC PYQ 2025 Grp C] Calcium and chlorine combine to form calcium chloride by ____________.",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] कॅल्शियम आणि क्लोरीन ____________ बंधाने एकत्र येऊन कॅल्शियम क्लोराईड तयार होते.",
@@ -537,7 +537,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "कॅल्शियम हा धातू दोन इलेक्ट्रॉन देऊन Ca²⁺ आयन तयार करतो आणि दोन क्लोरीन अणू प्रत्येकी एक इलेक्ट्रॉन घेऊन Cl⁻ आयन बनतात; या विरुद्ध प्रभारित आयनांमधील आयनिक बंधाने कॅल्शियम क्लोराईड (CaCl₂) तयार होते."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2023] Antimony compounds are recommended for the treatment of",
                           "questionMr":  "[MPSC PYQ 2023] अँटीमोनी संयुगे ________ च्या उपचारांसाठी वापरण्याची शिफारस केली जाते.",
@@ -558,7 +558,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अँटीमोनी संयुगे \u0027शिस्टोमियासिस\u0027 (Schistosomiasis) या परजीवी रोगाच्या उपचारांसाठी वापरली जातात."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2022] Which of the following is used to disinfect surfaces?",
                           "questionMr":  "[MPSC PYQ 2022] निर्जंतुकीकरण करण्यासाठी खालीलपैकी कोणाचा वापर होतो?",
@@ -579,7 +579,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पृष्ठभागांचे निर्जंतुकीकरण (Disinfection) करण्यासाठी अतिनील प्रकाशाचा (Ultraviolet light) वापर केला जातो."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2018] General formula of alkynes is ________.",
                           "questionMr":  "[MPSC PYQ 2018] सर्वसाधारण सूत्र अलकाइनसाठी ________ हे असते.",
@@ -600,7 +600,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अल्केनचे सामान्य सूत्र CₙH₂ₙ₊₂, अल्कीनचे CₙH₂ₙ आणि अल्काइनचे (तिहेरी बंध असलेल्या) सामान्य सूत्र CₙH₂ₙ₋₂ असते."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2024] How many grams of hydrogen can be obtained from two moles of formaldehyde (HCHO) considering 100% reaction and recovery ?\n(Atomic weights : H = 1, C = 12, O = 16)",
                           "questionMr":  "[MPSC PYQ 2024] १००% अभिक्रिया आणि पुनर्प्राप्ती लक्षात घेऊन, फॉर्मल्डिहाइडच्या (HCHO) दोन मोल पासून किती ग्रॅम हायड्रोजन मिळू शकेल ?\n(अणूभार : H = 1, C = 12, O = 16)",
@@ -621,7 +621,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "फॉर्मल्डिहाइडच्या (HCHO) १ मोलमध्ये हायड्रोजनचे २ मोल अणू (२ ग्रॅम) असतात; त्यामुळे २ मोल HCHO पासून १००% पुनर्प्राप्तीसह ४ ग्रॅम हायड्रोजन मिळेल."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2023] ________ are drugs which bind to receptors present in central nervous system and gastro-intestinal-tract.",
                           "questionMr":  "[MPSC PYQ 2023] ________ ही औषधे मध्यवर्ती मज्जासंस्था, पचनसंस्था यांच्यावरील संवेदी चेता तंतूच्या टोकावर बद्ध राहतात.",
@@ -642,7 +642,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "ओपिऑईड्स (Opioids) ही औषधे मध्यवर्ती मज्जासंस्था आणि पचनसंस्थेमध्ये असलेल्या विशिष्ट संवेदी ग्राही (receptors) ला बद्ध होतात."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2023] Chemical name of aspirin is",
                           "questionMr":  "[MPSC PYQ 2023] \"अॅस्पिरिन\" चे रसायनिक नाव",
@@ -663,7 +663,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अॅस्पिरिनचे रासायनिक नाव \u0027ओ-अॅसेटिल सॅलिसिलिक अॅसिड\u0027 (O-Acetyl Salicylic Acid) असे आहे."
                       },
                       {
-                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry",
+                          "section":  "4: Organic, Medicinal \u0026 Industrial Chemistry (7 Qs)",
                           "sectionMr":  "४: सेंद्रिय, औषधी व औद्योगिक रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2024] “Zeolites” are used as ______ in chemical industry.",
                           "questionMr":  "[MPSC PYQ 2024] रासायनिक उद्योगांमध्ये “झिओलाईट” चा उपयोग ______ म्हणून करतात.",
@@ -684,7 +684,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "रासायनिक आणि पेट्रोकेमिकल उद्योगांमध्ये झिओलाईटचा (उदा. ZSM-5) वापर आकार-निवडक उत्प्रेरक (Catalyst) म्हणून केला जातो."
                       },
                       {
-                          "section":  "5: Environmental Chemistry",
+                          "section":  "5: Environmental Chemistry (2 Qs)",
                           "sectionMr":  "५: पर्यावरणीय रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2021] In lower atmosphere, smog is formed by the reaction between hydrocarbon and nitrogen oxide. This interaction produces ________ as secondary pollutants.",
                           "questionMr":  "[MPSC PYQ 2021] खालच्या वातावरणात हायड्रोकार्बन आणि नायट्रोजन ऑक्साईड ह्यामध्ये अभिक्रिया होऊन धूहार तयार होतो. ह्याच अन्योन्यक्रियेत ________ हे दुय्यम उत्पाद असतात.",
@@ -705,7 +705,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "प्रकाशीय धुरके (Photochemical smog) तयार होताना हायड्रोकार्बन व नायट्रोजन ऑक्साईड्सच्या अभिक्रियेतून ओझोन, अल्डिहाइड, किटोन आणि परॉक्सिअॅसिल नायट्रेट (PAN) ही दुय्यम प्रदूषके तयार होतात."
                       },
                       {
-                          "section":  "5: Environmental Chemistry",
+                          "section":  "5: Environmental Chemistry (2 Qs)",
                           "sectionMr":  "५: पर्यावरणीय रसायनशास्त्र",
                           "question":  "[MPSC PYQ 2017] Ozone layer gets destroyed by\na. NO and NO₂ from natural sources.\nb. Cl atoms from chlorofluorocarbons.\nWhich of the above statements is/are correct ?",
                           "questionMr":  "[MPSC PYQ 2017] ओझोनचा स्तर नष्ट होण्या मागचे/ची कारण/णे\nअ. नैसर्गिक स्रोतापासून तयार होणारे NO आणि NO₂.\nब. क्लोरोफ्लुरोकार्बन पासून तयार होणारा Cl अणू.\nवरीलपैकी कोणत्या विधान/ने अचूक आहे/त ?",

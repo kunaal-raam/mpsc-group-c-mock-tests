@@ -12,7 +12,7 @@ window.MPSC_TESTS.push({
     "negativeMarks":  0.25,
     "questions":  [
                       {
-                          "section":  "1: Sound \u0026 Waves",
+                          "section":  "1: Sound \u0026 Waves (6 Qs)",
                           "sectionMr":  "१: ध्वनी व तरंग",
                           "question":  "[MPSC PYQ 2023] For each 1°C rise in temperature, the speed of sound in air increases by ________ cm/s.",
                           "questionMr":  "[MPSC PYQ 2023] तापमानातील प्रत्येक 1°C वाढीसाठी हवेतील ध्वनीचा वेग ________ से.मी./सेकंद ने वाढतो.",
@@ -33,7 +33,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "तापमानात प्रत्येक १°C वाढ झाल्यास हवेतील ध्वनीचा वेग ०.६१ मी./सेकंद म्हणजेच ६१ से.मी./सेकंद इतका वाढतो."
                       },
                       {
-                          "section":  "1: Sound \u0026 Waves",
+                          "section":  "1: Sound \u0026 Waves (6 Qs)",
                           "sectionMr":  "१: ध्वनी व तरंग",
                           "question":  "[MPSC PYQ 2024] What kind of waves are produced in a cylinder containing a liquid by moving its piston back and forth ?",
                           "questionMr":  "[MPSC PYQ 2024] दट्ट्या पुढे मागे हलवून द्रव असलेल्या सिलेंडरमध्ये कोणत्या प्रकारचे तरंग निर्माण होतात ?",
@@ -54,7 +54,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "द्रवामध्ये दट्ट्या पुढे-मागे हलवल्यास संपीडन व विरलन निर्माण होऊन तरंग प्रसाराच्या दिशेनेच कणांचे कंपन होते, म्हणून \u0027अनुतरंग\u0027 (Longitudinal waves) निर्माण होतात."
                       },
                       {
-                          "section":  "1: Sound \u0026 Waves",
+                          "section":  "1: Sound \u0026 Waves (6 Qs)",
                           "sectionMr":  "१: ध्वनी व तरंग",
                           "question":  "[MPSC PYQ 2022] Echo is heard if the distance between the source of sound and the obstacle is ________.",
                           "questionMr":  "[MPSC PYQ 2022] प्रतिध्वनी तरच ऐकू येतो, जर ध्वनीचा स्त्रोत आणि अडथळा यांतील अंतर ________ असेल.",
@@ -75,7 +75,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "ध्वनीची संवेदना मेंदूत ०.१ सेकंद टिकते व हवेतील ध्वनीचा वेग सुमारे ३४४ मी./से. असल्याने स्पष्ट प्रतिध्वनी ऐकू येण्यासाठी किमान अंतर १७ मीटर किंवा त्यापेक्षा जास्त असणे आवश्यक असते."
                       },
                       {
-                          "section":  "1: Sound \u0026 Waves",
+                          "section":  "1: Sound \u0026 Waves (6 Qs)",
                           "sectionMr":  "१: ध्वनी व तरंग",
                           "question":  "[MPSC PYQ 2019] Which of following statements are true for sound ?\n(a) Sound waves are transverse waves.\n(b) Audible sound waves have frequency range of 20 kHz and above.\n(c) Sound waves require medium for propagation.\n(d) Non-periodic sound waves are termed as \u0027Noise\u0027.",
                           "questionMr":  "[MPSC PYQ 2019] खालीलपैकी कोणते विधाने ध्वनीसाठी बरोबर आहेत?\n(a) ध्वनी तरंग हे अवतरंग असतात\n(b) ऐकू येणाऱ्या ध्वनी तरंगांची वारंवारिता 20 kHz आणि त्यापेक्षा अधिक असते.\n(c) ध्वनी तरंगांच्या प्रसारणासाठी माध्यमाची आवश्यकता असते.\n(d) अनियतकालिक ध्वनी तरंगांना गोंधळ (Noise) म्हटले जाते.",
@@ -96,7 +96,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "ध्वनी तरंग हे अनुतरंग असून त्यांच्या प्रसारणासाठी माध्यमाची गरज असते आणि अनियतकालिक ध्वनी तरंगांना गोंधळ म्हणतात. ऐकू येणाऱ्या ध्वनीची वारंवारिता 20 Hz ते 20 kHz असते."
                       },
                       {
-                          "section":  "1: Sound \u0026 Waves",
+                          "section":  "1: Sound \u0026 Waves (6 Qs)",
                           "sectionMr":  "१: ध्वनी व तरंग",
                           "question":  "[MPSC PYQ 2021] The minimum audible frequency of sound means",
                           "questionMr":  "[MPSC PYQ 2021] ध्वनीची कमीतकमी श्रवणीय वारंवारता म्हणजे",
@@ -117,7 +117,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "ध्वनीची वारंवारता ध्वनीची उंची (Pitch) ठरवते, म्हणून ध्वनीची कमीतकमी श्रवणीय वारंवारता (~२० Hz) म्हणजे ध्वनी श्रवणक्षमतेची न्यूनतम मर्यादा होय."
                       },
                       {
-                          "section":  "1: Sound \u0026 Waves",
+                          "section":  "1: Sound \u0026 Waves (6 Qs)",
                           "sectionMr":  "१: ध्वनी व तरंग",
                           "question":  "[MPSC PYQ 2026] Sound energy is the ______.",
                           "questionMr":  "[MPSC PYQ 2026] ध्वनी उर्जा म्हणजे ______.",
@@ -138,7 +138,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "ध्वनी लहरी या यांत्रिक लहरी असून त्या वस्तूंच्या कंपनामुळे निर्माण होतात; म्हणून ध्वनी ऊर्जा ही कंपन करणाऱ्या स्त्रोताची यांत्रिक ऊर्जा असते."
                       },
                       {
-                          "section":  "2: Light, Optics \u0026 EM Waves",
+                          "section":  "2: Light, Optics \u0026 EM Waves (6 Qs)",
                           "sectionMr":  "२: प्रकाश, भिंग व विद्युतचुंबकीय तरंग",
                           "question":  "[MPSC PYQ 2019] Consider the following statements :\n(a) Light ray changes its direction when it passes from one transparent medium to another.\n(b) The velocity of light is different in different media.",
                           "questionMr":  "[MPSC PYQ 2019] खालील विधाने विचारात घ्या :\n(a) प्रकाश किरणे एका पारदर्शक माध्यमातून दुसऱ्या माध्यमात जाताना त्यांचा मार्ग बदलतो.\n(b) वेगवेगळ्या माध्यमामध्ये प्रकाशाचा वेग वेगवेगळा असतो.",
@@ -159,7 +159,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "वेगवेगळ्या माध्यमांमध्ये प्रकाशाचा वेग वेगवेगळा असल्यानेच एका पारदर्शक माध्यमातून दुसऱ्या माध्यमात जाताना प्रकाश किरणांचा मार्ग बदलतो (अपवर्तन)."
                       },
                       {
-                          "section":  "2: Light, Optics \u0026 EM Waves",
+                          "section":  "2: Light, Optics \u0026 EM Waves (6 Qs)",
                           "sectionMr":  "२: प्रकाश, भिंग व विद्युतचुंबकीय तरंग",
                           "question":  "[MPSC PYQ 2024] In electromagnetic spectrum what is the wavelength range of visible light ?",
                           "questionMr":  "[MPSC PYQ 2024] विद्युतचुंबकीय वर्णपटामध्ये दृश्य प्रकाशाच्या तरंगलांबीची व्याप्ती किती असते ?",
@@ -180,7 +180,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "विद्युतचुंबकीय वर्णपटातील दृश्य प्रकाशाच्या तरंगलांबीची व्याप्ती सुमारे ४०० नॅनोमीटर (जांभळा) ते ७०० नॅनोमीटर (तांबडा) इतकी असते."
                       },
                       {
-                          "section":  "2: Light, Optics \u0026 EM Waves",
+                          "section":  "2: Light, Optics \u0026 EM Waves (6 Qs)",
                           "sectionMr":  "२: प्रकाश, भिंग व विद्युतचुंबकीय तरंग",
                           "question":  "[MPSC PYQ 2019] The beautiful rainbow seen in the sky in rainy season is the result of which of the following natural phenomenon ?\n(a) Refraction\n(b) Dispersion\n(c) Internal Reflection\n(d) External Reflection",
                           "questionMr":  "[MPSC PYQ 2019] पावसाळ्यात आकाशात दिसणारे सुंदर सप्तरंगी इंद्रधनुष्य खालीलपैकी कोणत्या नैसर्गिक घटनांचा परिणाम आहे?\n(a) अपवर्तन\n(b) अपस्करण\n(c) अंतर्गत परावर्तन\n(d) बाह्य परावर्तन",
@@ -201,7 +201,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पाण्याच्या थेंबांमध्ये सूर्यप्रकाशाचे अपवर्तन, अपस्करण आणि अंतर्गत परावर्तन या तीन नैसर्गिक घटनांमुळे इंद्रधनुष्य दिसते."
                       },
                       {
-                          "section":  "2: Light, Optics \u0026 EM Waves",
+                          "section":  "2: Light, Optics \u0026 EM Waves (6 Qs)",
                           "sectionMr":  "२: प्रकाश, भिंग व विद्युतचुंबकीय तरंग",
                           "question":  "[MPSC PYQ 2017] Which of the following sentences are correct ?\na. Long sightedness is corrected by convex lens.\nb. Short sightedness is corrected by convex lens.\nc. Long sightedness is corrected by concave lens.\nd. Short sightedness is corrected by concave lens.",
                           "questionMr":  "[MPSC PYQ 2017] खालीलपैकी कोणते विधाने बरोबर आहेत ?\nअ. दूरदृष्टीदोष हा बहीर्वक्र भिंग वापरून दूर करता येतो.\nब. लघूदृष्टीदोष हा बहीर्वक्र भिंग वापरून दूर करता येतो.\nक. दूरदृष्टीदोष हा आंतरवक्र भिंग वापरून दूर करता येतो.\nड. लघूदृष्टीदोष हा आंतरवक्र भिंग वापरून दूर करता येतो.",
@@ -222,7 +222,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दूरदृष्टीदोष बहिर्वक्र भिंगाने (convex lens) तर लघुदृष्टीदोष अंतर्वक्र भिंगाने (concave lens) दूर केला जातो."
                       },
                       {
-                          "section":  "2: Light, Optics \u0026 EM Waves",
+                          "section":  "2: Light, Optics \u0026 EM Waves (6 Qs)",
                           "sectionMr":  "२: प्रकाश, भिंग व विद्युतचुंबकीय तरंग",
                           "question":  "[MPSC PYQ 2025] State whether following statements are true or false :\n(a) X-rays are electromagnetic waves.\n(b) The wavelength of X-ray is very short.\n(c) X-rays are having negative charge.\n(d) X-rays are deflected by electric and magnetic fields.",
                           "questionMr":  "[MPSC PYQ 2025] खालील विधाने बरोबर की चूक ते सांगा :\n(a) क्ष-किरण या विद्युत चुंबकीय लहरी आहेत.\n(b) क्ष-किरणांची तरंगलांबी खूप कमी असते.\n(c) क्ष-किरणांच्या वर ऋण भार असतो.\n(d) क्ष-किरण विद्युत आणि चुंबकीय क्षेत्रामुळे विचलित होतात.",
@@ -243,7 +243,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "क्ष-किरण या अतिशय कमी तरंगलांबीच्या विद्युतचुंबकीय लहरी आहेत (a व b बरोबर). त्यांच्यावर कोणताही विद्युत भार नसल्याने त्या विद्युत व चुंबकीय क्षेत्रात विचलित होत नाहीत (c व d चूक)."
                       },
                       {
-                          "section":  "2: Light, Optics \u0026 EM Waves",
+                          "section":  "2: Light, Optics \u0026 EM Waves (6 Qs)",
                           "sectionMr":  "२: प्रकाश, भिंग व विद्युतचुंबकीय तरंग",
                           "question":  "[MPSC PYQ 2018] Which of the following statements is correct according to the laws of reflections for drawing ray diagrams of a concave mirror ?\n(A) If the incident ray is parallel to the principal axis then the reflected ray passes through the focus.\n(B) If the incident ray is passing through the focus then the reflected ray is parallel to the principal axis.\nSelect the correct option :",
                           "questionMr":  "[MPSC PYQ 2018] अंतर्वक्र आरशाच्या किरणाकृती काढण्यासाठी वापरल्या जाणाऱ्या नियमांनुसार खालीलपैकी कोणते विधान सत्य आहे ?\n(A) जर आपाती किरण मुख्य अक्षाला समांतर असेल तर परावर्तित किरण मुख्य नाभीतून जातात.\n(B) जर आपाती किरण मुख्य नाभीतून जात असेल तर परावर्तित किरण मुख्य अक्षाला समांतर असतात.\nयोग्य पर्याय निवडा :",
@@ -264,7 +264,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अंतर्वक्र आरशाच्या किरणाकृतीचे दोन्ही नियम बरोबर आहेत: मुख्य अक्षाला समांतर आपाती किरण परावर्तनानंतर मुख्य नाभीतून जातो आणि मुख्य नाभीतून जाणारा आपाती किरण परावर्तनानंतर मुख्य अक्षाला समांतर जातो."
                       },
                       {
-                          "section":  "3: Electricity, Energy \u0026 Power",
+                          "section":  "3: Electricity, Energy \u0026 Power (6 Qs)",
                           "sectionMr":  "३: विद्युत, ऊर्जा व शक्ती",
                           "question":  "[MPSC PYQ 2017] At the hydropower station, change of form of energy is",
                           "questionMr":  "[MPSC PYQ 2017] जलविद्युत केंद्रामध्ये ऊर्जाचे रूपान्तर होते",
@@ -285,7 +285,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "धरणात साठवलेल्या पाण्यातील स्थितिज ऊर्जेचे (Potential Energy) टर्बाइन फिरवताना गतिज ऊर्जेत (Kinetic Energy) आणि पुढे विद्युत ऊर्जेत रूपांतर होते."
                       },
                       {
-                          "section":  "3: Electricity, Energy \u0026 Power",
+                          "section":  "3: Electricity, Energy \u0026 Power (6 Qs)",
                           "sectionMr":  "३: विद्युत, ऊर्जा व शक्ती",
                           "question":  "[MPSC PYQ 2020] Working of a Solar cell is based on ______.",
                           "questionMr":  "[MPSC PYQ 2020] सोलार सेलचे (सौर घट) कार्य ______ वर आधारित आहे.",
@@ -306,7 +306,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सौर घट (Solar cell) हे फोटोव्होल्टाईक इफेक्टवर आधारित असून सूर्यप्रकाशाचे थेट विद्युत ऊर्जेत रूपांतर करते."
                       },
                       {
-                          "section":  "3: Electricity, Energy \u0026 Power",
+                          "section":  "3: Electricity, Energy \u0026 Power (6 Qs)",
                           "sectionMr":  "३: विद्युत, ऊर्जा व शक्ती",
                           "question":  "[MPSC PYQ 2018] Find the heat generated in calories if a current of 0.3A is passed through a coil of resistance 418Ω for one minute.",
                           "questionMr":  "[MPSC PYQ 2018] जर 0.3A इतकी विद्युतधारा 418Ω रोध असलेल्या तारेच्या कुंडलातून एका मिनिटासाठी प्रवाहित केली तर किती कॅलरी उष्मा निर्माण होईल ?",
@@ -327,7 +327,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "जूलच्या नियमानुसार उष्णता H = (I²Rt) / J = (0.3² × 418 × 60) / 4.18 = 0.09 × 100 × 60 = 540 कॅलरी."
                       },
                       {
-                          "section":  "3: Electricity, Energy \u0026 Power",
+                          "section":  "3: Electricity, Energy \u0026 Power (6 Qs)",
                           "sectionMr":  "३: विद्युत, ऊर्जा व शक्ती",
                           "question":  "[MPSC PYQ 2025 Grp C] A house uses 1 fan of 100 W for 10 hours/day, 2 bulbs of 50 W each 5 hours/day. If electricity costs ₹ 5 per unit (kWh), calculate the monthly electricity bill for 30 days.",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] एका घरामध्ये एक 100 W क्षमतेचा पंखा दररोज 10 तास चालवला जातो, दोन 50 W क्षमतेचे बल्ब दररोज पाच तास चालवले जातात. जर विजेचा दर प्रति युनिट (kWh) 5 रुपये असेल तर 30 दिवसासाठी महिन्याचे वीजबील किती रूपये येईल ?",
@@ -348,7 +348,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दररोजचा वीज वापर: पंखा = 100 W × 10 तास = 1000 Wh (1 युनिट); 2 बल्ब = 2 × 50 W × 5 तास = 500 Wh (0.5 युनिट). एकूण दररोज = 1.5 युनिट. 30 दिवसांसाठी = 1.5 × 30 = 45 युनिट्स. वीजबिल = 45 × 5 = 225 रुपये."
                       },
                       {
-                          "section":  "3: Electricity, Energy \u0026 Power",
+                          "section":  "3: Electricity, Energy \u0026 Power (6 Qs)",
                           "sectionMr":  "३: विद्युत, ऊर्जा व शक्ती",
                           "question":  "[MPSC PYQ 2025 Grp C] Which of the following is not the adverse effect of hydroelectric power plant ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] खालीलपैकी कोणता पर्याय जलविद्युत केंद्राचा संभावित दुष्परिणाम नाही ?",
@@ -369,7 +369,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "जलविद्युत प्रकल्पांत इंधनाचे ज्वलन होत नसल्याने त्यातून थेट वायू प्रदूषण होत नाही. मात्र धरणांच्या बांधकामामुळे जमिनीची धूप, नैसर्गिक प्रवाहास अडथळा आणि जलचरांच्या अधिवासास बाधा हे दुष्परिणाम होऊ शकतात."
                       },
                       {
-                          "section":  "3: Electricity, Energy \u0026 Power",
+                          "section":  "3: Electricity, Energy \u0026 Power (6 Qs)",
                           "sectionMr":  "३: विद्युत, ऊर्जा व शक्ती",
                           "question":  "[MPSC PYQ 2024] State whether the following statements are true or false.\ni. In “Solar PV” technology, solar radiation energy is directly converted into electrical energy.\nii. In “Solar thermal” technology, solar radiation energy is converted to heat energy.\niii. Biomass material contains nitrogen only.",
                           "questionMr":  "[MPSC PYQ 2024] खालील विधाने चूक की बरोबर ते सांगा.\ni. “सोलर पी.व्ही.” तंत्रज्ञानामध्ये, सूर्यापासून उत्सर्जित ऊर्जेचे सरळ विद्युत ऊर्जेत रूपांतर होते.\nii. “सोलर औष्णिक” तंत्रज्ञानामध्ये, सूर्यापासून उत्सर्जित ऊर्जेचे उष्णता ऊर्जेत रूपांतर होते.\niii. जैविक पदार्थांमध्ये फक्त नायट्रोजन असतो.",
@@ -390,7 +390,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सोलर पी.व्ही. मध्ये थेट विद्युत ऊर्जा मिळते (i: बरोबर), सोलर औष्णिकमध्ये उष्णता ऊर्जा मिळते (ii: बरोबर), परंतु जैविक पदार्थांमध्ये प्रामुख्याने कार्बन, हायड्रोजन व ऑक्सिजन असतात, केवळ नायट्रोजन नसतो (iii: चूक)."
                       },
                       {
-                          "section":  "4: Heat \u0026 Thermodynamics",
+                          "section":  "4: Heat \u0026 Thermodynamics (5 Qs)",
                           "sectionMr":  "४: उष्णता व उष्मागतिकी",
                           "question":  "[MPSC PYQ 2017] Calculate the energy released when 10 gm of water at 100°C is split on the hand. The specific heat capacity of water is taken to be 4200 J kg⁻¹ K⁻¹ and the temperature of the skin is 30°C.",
                           "questionMr":  "[MPSC PYQ 2017] जेव्हा 100°C तापमान असलेले 10 gm पाणी हातावर पसरले असता किती ऊर्जा तयार होते, ते काढा. पाण्याची विशिष्ट उष्णता क्षमता = 4200 J kg⁻¹ K⁻¹ व हाताच्या कातडीचे तापमान = 30°C.",
@@ -411,7 +411,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "उष्णता ऊर्जा Q = m × c × ΔT = 0.01 × 4200 × (100 - 30) = 0.01 × 4200 × 70 = 2940 J = 2.94 kJ."
                       },
                       {
-                          "section":  "4: Heat \u0026 Thermodynamics",
+                          "section":  "4: Heat \u0026 Thermodynamics (5 Qs)",
                           "sectionMr":  "४: उष्णता व उष्मागतिकी",
                           "question":  "[MPSC PYQ 2025] Latent heat of fusion is defined as ______.",
                           "questionMr":  "[MPSC PYQ 2025] अप्रकट विलयन उष्मा म्हणजे ______.",
@@ -432,7 +432,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकक वस्तुमानाच्या स्थायू पदार्थाचे त्याच्या विलयन बिंदूवर तापमान न बदलता (स्थिर तापमानास) द्रव अवस्थेत रूपांतर करण्यासाठी लागणाऱ्या उष्णतेस \u0027अप्रकट विलयन उष्मा\u0027 म्हणतात."
                       },
                       {
-                          "section":  "4: Heat \u0026 Thermodynamics",
+                          "section":  "4: Heat \u0026 Thermodynamics (5 Qs)",
                           "sectionMr":  "४: उष्णता व उष्मागतिकी",
                           "question":  "[MPSC PYQ 2023] Unit of specific heat in C.G.S. system is",
                           "questionMr":  "[MPSC PYQ 2023] विशिष्ट उष्मतेचे, सी.जी.एस. प्रणालीतील एकक ________ हे आहे.",
@@ -453,7 +453,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "विशिष्ट उष्माधारकतेचे C.G.S. प्रणालीतील एकक \u0027कॅलरीज्/ग्रॅम °C\u0027 (cal/g°C) हे आहे."
                       },
                       {
-                          "section":  "4: Heat \u0026 Thermodynamics",
+                          "section":  "4: Heat \u0026 Thermodynamics (5 Qs)",
                           "sectionMr":  "४: उष्णता व उष्मागतिकी",
                           "question":  "[MPSC PYQ 2021] Transfer of heat from a body at low temperature to a body at higher temperature is ________.",
                           "questionMr":  "[MPSC PYQ 2021] कमी तापमानाच्या वस्तूतून उच्च तापमानावरील वस्तूत, उष्णता स्थानांतरण ________.",
@@ -474,7 +474,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "उष्मागतिकीच्या दुसऱ्या नियमानुसार (क्लॉसियस विधान) थंड वस्तूकडून उष्ण वस्तूकडे उष्णतेचे वहन आपोआप होऊ शकत नाही, परंतु बाह्य कार्य करून (उदा. रेफ्रिजरेटर) ते शक्य आहे."
                       },
                       {
-                          "section":  "4: Heat \u0026 Thermodynamics",
+                          "section":  "4: Heat \u0026 Thermodynamics (5 Qs)",
                           "sectionMr":  "४: उष्णता व उष्मागतिकी",
                           "question":  "[MPSC PYQ 2022] Which of the following substance has the highest thermal conductivity?",
                           "questionMr":  "[MPSC PYQ 2022] खालीलपैकी कोणत्या पदार्थाची औष्णिक प्रवाहिता सर्वात जास्त असते ?",
@@ -495,7 +495,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दिलेल्या पदार्थांपैकी चांदी (Silver) या धातूची औष्णिक वाहकता (Thermal conductivity) सर्वात जास्त असते."
                       },
                       {
-                          "section":  "5: Nuclear, Magnetism \u0026 Scientists",
+                          "section":  "5: Nuclear, Magnetism \u0026 Scientists (5 Qs)",
                           "sectionMr":  "५: अणुऊर्जा, चुंबकत्व व शास्त्रज्ञ",
                           "question":  "[MPSC PYQ 2018] Match the following :\n(a) C.V. Raman — (i) Magnetism due to electric current\n(b) George Ohm — (ii) Electric Motor\n(c) Hans Oersted — (iii) Scattering of light\n(d) Michael Faraday — (iv) Resistance in an electric circuit\n(v) Electric current",
                           "questionMr":  "[MPSC PYQ 2018] योग्य जोड्या जुळवा :\n(a) सी.व्ही. रमण — (i) विद्युतधारेद्वारे चुंबकत्व निर्मिती\n(b) जॉर्ज ओहम — (ii) विद्युत मोटर\n(c) हॅन्स ओरस्टेड — (iii) प्रकाशाचे विकिरण\n(d) मायकेल फॅरेडे — (iv) विद्युत परिपथातील रोध\n(v) विद्युत धारा",
@@ -516,7 +516,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सी.व्ही. रमण (प्रकाशाचे विकिरण), जॉर्ज ओहम (विद्युत परिपथातील रोध), हॅन्स ओरस्टेड (विद्युतधारेद्वारे चुंबकत्व निर्मिती), मायकेल फॅरेडे (विद्युत मोटरचे तत्त्व)."
                       },
                       {
-                          "section":  "5: Nuclear, Magnetism \u0026 Scientists",
+                          "section":  "5: Nuclear, Magnetism \u0026 Scientists (5 Qs)",
                           "sectionMr":  "५: अणुऊर्जा, चुंबकत्व व शास्त्रज्ञ",
                           "question":  "[MPSC PYQ 2025 Grp C] Which of the following rays will not change direction in presence of magnetic field ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] खालीलपैकी कोणते किरण चुंबकाच्या सान्निध्यात दिशा बदलत नाहीत ?",
@@ -537,7 +537,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "गॅमा किरण हे विद्युतभाररहित विद्युतचुंबकीय तरंग आहेत, त्यामुळे चुंबकीय किंवा विद्युत क्षेत्रात त्यांची दिशा बदलत नाही. अल्फा (+), बीटा (-) व कॅथोड (-) किरण प्रभारित असल्याने वळतात."
                       },
                       {
-                          "section":  "5: Nuclear, Magnetism \u0026 Scientists",
+                          "section":  "5: Nuclear, Magnetism \u0026 Scientists (5 Qs)",
                           "sectionMr":  "५: अणुऊर्जा, चुंबकत्व व शास्त्रज्ञ",
                           "question":  "[MPSC PYQ 2026] Say whether it is true or false.\ni. In fission reaction heavy uranium atoms are used.\nii. Fission reaction releases large amount of energy.\niii. In fission heavy atom splits.\niv. In fission reaction due to neutrons chain reaction occurs.",
                           "questionMr":  "[MPSC PYQ 2026] खालील विधाने सत्य की असत्य ते लिहा.\ni. विखंडन (fission) अभिक्रियेमध्ये जड युरेनियम अणु वापरतात.\nii. विखंडन (fission) अभिक्रियेमध्ये खूप उर्जा बाहेर पडते.\niii. विखंडन अभिक्रियेमध्ये जड अणु विभागतात.\niv. विखंडन अभिक्रियेमध्ये न्युट्रॉन्समुळे शृंखला अभिक्रिया घडते.",
@@ -558,7 +558,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "केंद्रकीय विखंडन अभिक्रियेत जड युरेनियम अणूचे विभाजन होऊन प्रचंड ऊर्जा मुक्त होते व निर्माण होणाऱ्या न्यूट्रॉन्समुळे शृंखला अभिक्रिया घडते. सर्व चारही विधाने सत्य आहेत."
                       },
                       {
-                          "section":  "5: Nuclear, Magnetism \u0026 Scientists",
+                          "section":  "5: Nuclear, Magnetism \u0026 Scientists (5 Qs)",
                           "sectionMr":  "५: अणुऊर्जा, चुंबकत्व व शास्त्रज्ञ",
                           "question":  "[MPSC PYQ 2021] A neutron having energy of 0.025 eV is a/an ________.",
                           "questionMr":  "[MPSC PYQ 2021] 0.025 इलेक्ट्रॉन व्होल्ट ऊर्जा असलेला न्यूट्रॉन म्हणजे ________.",
@@ -579,7 +579,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "कक्ष तापमानास (~२९३ K) औष्णिक समतोलात असलेल्या न्यूट्रॉनची ऊर्जा सुमारे ०.०२५ eV असते; याला \u0027औष्णिक न्यूट्रॉन\u0027 (Thermal neutron) म्हणतात."
                       },
                       {
-                          "section":  "5: Nuclear, Magnetism \u0026 Scientists",
+                          "section":  "5: Nuclear, Magnetism \u0026 Scientists (5 Qs)",
                           "sectionMr":  "५: अणुऊर्जा, चुंबकत्व व शास्त्रज्ञ",
                           "question":  "[MPSC PYQ 2025] Match the pairs.\n(a) Alpha particle | (i) Curie\n(b) Beta particle | (ii) Electron\n(c) Unit of Radioactivity | (iii) ₂He⁴-Helium atom\n(d) Gamma rays | (iv) Photon of high energy",
                           "questionMr":  "[MPSC PYQ 2025] जोड्या जुळवा.\n(a) अल्फा कण | (i) क्युरी\n(b) बिटा कण | (ii) इलेक्ट्रॉन\n(c) किरणोत्साराचे एकक | (iii) ₂He⁴-हेलियम अणु\n(d) गॅमा किरण | (iv) उच्च ऊर्जेचे फोटॉन",
@@ -600,7 +600,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अल्फा कण - ₂He⁴ हेलियम अणू/केंद्रक (iii), बिटा कण - इलेक्ट्रॉन (ii), किरणोत्साराचे एकक - क्युरी (i), गॅमा किरण - उच्च ऊर्जेचे फोटॉन (iv)."
                       },
                       {
-                          "section":  "6: Space, Astronomy \u0026 Defence",
+                          "section":  "6: Space, Astronomy \u0026 Defence (4 Qs)",
                           "sectionMr":  "६: अवकाश, खगोलशास्त्र व संरक्षण",
                           "question":  "[MPSC PYQ 2016] Pick out the odd thing from the following :",
                           "questionMr":  "[MPSC PYQ 2016] विजोड गोष्ट ओळखा :",
@@ -621,7 +621,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अप्सरा, ध्रुव आणि कामिनी या भारताच्या अणु संशोधन भट्ट्या (Nuclear Research Reactors) आहेत, तर \u0027आर्यभट्ट\u0027 हा भारताचा पहिला कृत्रिम उपग्रह (1975) होता."
                       },
                       {
-                          "section":  "6: Space, Astronomy \u0026 Defence",
+                          "section":  "6: Space, Astronomy \u0026 Defence (4 Qs)",
                           "sectionMr":  "६: अवकाश, खगोलशास्त्र व संरक्षण",
                           "question":  "[MPSC PYQ 2016] What is \u0027Tejas\u0027 ?",
                           "questionMr":  "[MPSC PYQ 2016] \u0027तेजस\u0027 काय आहे ?",
@@ -642,7 +642,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "\u0027तेजस\u0027 हे भारताने स्वदेशी बनावटीने विकसित केलेले हलके लढाकू विमान (Light Combat Aircraft) आहे."
                       },
                       {
-                          "section":  "6: Space, Astronomy \u0026 Defence",
+                          "section":  "6: Space, Astronomy \u0026 Defence (4 Qs)",
                           "sectionMr":  "६: अवकाश, खगोलशास्त्र व संरक्षण",
                           "question":  "[MPSC PYQ 2025] Which of the following is correct order of atmospheric layers from ground to upwards ?",
                           "questionMr":  "[MPSC PYQ 2025] पृथ्वीच्या वातावरणाचे थर जे जमिनीपासून वरच्या दिशेने क्रमाने आहेत. त्यांचा खालीलपैकी कोणता क्रम बरोबर आहे ?",
@@ -663,7 +663,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पृथ्वीच्या पृष्ठभागापासून वरच्या दिशेने वातावरणाचे थर अनुक्रमे तपांबर (Troposphere) → स्थितांबर (Stratosphere) → मध्यांबर (Mesosphere) → उष्णांबर (Thermosphere) असे आहेत."
                       },
                       {
-                          "section":  "6: Space, Astronomy \u0026 Defence",
+                          "section":  "6: Space, Astronomy \u0026 Defence (4 Qs)",
                           "sectionMr":  "६: अवकाश, खगोलशास्त्र व संरक्षण",
                           "question":  "[MPSC PYQ 2020] Which method is used to determine the distance of different stars from the Earth ?",
                           "questionMr":  "[MPSC PYQ 2020] पृथ्वीवरून विविध ताऱ्यांची अंतरे निश्चित करण्यासाठी कोणती पद्धत वापरतात ?",

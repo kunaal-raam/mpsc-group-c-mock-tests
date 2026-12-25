@@ -12,210 +12,9 @@ window.MPSC_TESTS.push({
   marksPerQuestion: 1,
   negativeMarks: 0.25,
   questions: [
-    // Section A: Early Reformers & Bombay Liberal Stream (Q1 - Q18)
     {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Which of the following statements about Bal Shastri Jambhekar are correct?\n(a) He started Darpan on 6 January 1832, which is observed as Marathi Patrakar Din.\n(b) He started Digdarshan, the first Marathi monthly, in 1840.\n(c) He was the first Indian to be appointed Assistant Professor at Elphinstone College.\n(d) He opposed the readmission of Shripat Sheshadri into Hinduism.",
-      questionMr: "बाळशास्त्री जांभेकर यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी ६ जानेवारी १८३२ रोजी 'दर्पण' सुरू केले, जो दिवस मराठी पत्रकार दिन म्हणून साजरा केला जातो.\n(b) त्यांनी १८४० मध्ये 'दिग्दर्शन' हे पहिले मराठी मासिक सुरू केले.\n(c) एल्फिन्स्टन कॉलेजमध्ये सहाय्यक प्राध्यापक म्हणून नियुक्त होणारे ते पहिले भारतीय होते.\n(d) त्यांनी श्रीपाद शेषाद्री यांच्या हिंदू धर्मातील शुद्धीकरणास (पुनर्प्रवेशास) विरोध केला.",
-      options: ["(a) and (b) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a) आणि (b)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
-      answer: 1,
-      explanation: "Bal Shastri Jambhekar supported the readmission (purification) of Shripat Sheshadri into Hinduism.",
-      explanationMr: "बाळशास्त्री जांभेकरांनी श्रीपाद शेषाद्री यांच्या हिंदू धर्मातील पुनर्प्रवेशास (शुद्धीकरणास) पाठिंबा दिला होता."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Who among the following is known as the 'Panini of Marathi' for writing Maharashtra Bhashecha Vyakaran (1836)?",
-      questionMr: "'महाराष्ट्र भाषेचे व्याकरण' (१८३६) हा ग्रंथ लिहिल्यामुळे खालीलपैकी कोणाला 'मराठीचे पाणिनी' म्हणून ओळखले जाते?",
-      options: ["Bal Shastri Jambhekar", "Dadoba Pandurang Tarkhadkar", "Vishnushastri Chiplunkar", "Gopal Hari Deshmukh"],
-      optionsMr: ["बाळशास्त्री जांभेकर", "दादोबा पांडुरंग तर्खडकर", "विष्णुशास्त्री चिपळूणकर", "गोपाळ हरी देशमुख"],
-      answer: 1,
-      explanation: "Dadoba Pandurang Tarkhadkar wrote Maharashtra Bhashecha Vyakaran (1836) and is called the Panini of Marathi.",
-      explanationMr: "दादोबा पांडुरंग तर्खडकर यांनी १८३६ मध्ये 'महाराष्ट्र भाषेचे व्याकरण' लिहिले; त्यांना मराठीचे पाणिनी म्हणतात."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Match the following early organisations with their founders/key leaders:\n(a) Manav Dharma Sabha (1844, Surat) — (i) Nana Shankarshet & Bhau Daji Lad\n(b) Paramhansa Sabha (1849, Bombay) — (ii) Dadoba Pandurang & Durgaram Mehtaji\n(c) Bombay Association (1852) — (iii) Dr. Atmaram Pandurang\n(d) Prarthana Samaj (1867, Bombay) — (iv) Dadoba Pandurang & Ram Balkrishna Jaykar",
-      questionMr: "पुढील संस्था आणि त्यांचे संस्थापक/प्रमुख नेते यांच्या योग्य जोड्या जुळवा:\n(a) मानव धर्म सभा (१८४४, सुरत) — (i) नाना शंकरशेट आणि भाऊ दाजी लाड\n(b) परमहंस सभा (१८४९, मुंबई) — (ii) दादोबा पांडुरंग आणि दुर्गाराम मेहताजी\n(c) बॉम्बे असोसिएशन (१८५२) — (iii) डॉ. आत्माराम पांडुरंग\n(d) प्रार्थना समाज (१८६७, मुंबई) — (iv) दादोबा पांडुरंग आणि राम बाळकृष्ण जयकर",
-      options: ["a-ii, b-iv, c-i, d-iii", "a-iv, b-ii, c-i, d-iii", "a-ii, b-i, c-iv, d-iii", "a-iii, b-iv, c-i, d-ii"],
-      optionsMr: ["a-ii, b-iv, c-i, d-iii", "a-iv, b-ii, c-i, d-iii", "a-ii, b-i, c-iv, d-iii", "a-iii, b-iv, c-i, d-ii"],
-      answer: 0,
-      explanation: "Manav Dharma Sabha (Dadoba, Durgaram), Paramhansa Sabha (Dadoba, Jaykar), Bombay Association (Nana, Bhau Daji), Prarthana Samaj (Atmaram Pandurang).",
-      explanationMr: "मानव धर्म सभा (दादोबा, दुर्गाराम), परमहंस सभा (दादोबा, जयकर), बॉम्बे असोसिएशन (नाना, भाऊ दाजी), प्रार्थना समाज (आत्माराम पांडुरंग)."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Why did the Paramhansa Sabha (1849) collapse around 1860?",
-      questionMr: "१८४९ मध्ये स्थापन झालेली परमहंस सभा १८६० च्या सुमारास का विसर्जित झाली (संपुष्टात आली)?",
-      options: ["It was banned by the British government after the 1857 revolt.", "Its secret membership list was stolen and published.", "It merged into the Arya Samaj.", "Its president Ram Balkrishna Jaykar resigned."],
-      optionsMr: ["१८५७ च्या उठावानंतर ब्रिटिश सरकारने तिच्यावर बंदी घातली.", "तिची गुप्त सभासदांची यादी चोरीला गेली आणि प्रसिद्ध झाली.", "ती आर्य समाजात विलीन झाली.", "तिचे अध्यक्ष राम बाळकृष्ण जयकर यांनी राजीनामा दिला."],
-      answer: 1,
-      explanation: "Paramhansa Sabha was a secret society against caste; it collapsed around 1860 when its membership list was stolen and made public.",
-      explanationMr: "परमहंस सभा ही जातिभेदविरोधी गुप्त संघटना होती; तिच्या सदस्यांची यादी चोरीला जाऊन प्रसिद्ध झाल्यामुळे ती संपुष्टात आली."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Shatapatre (100 letters attacking caste, child marriage, and priestly dominance) by Lokhitwadi Gopal Hari Deshmukh were published between 1848 and 1850 in which weekly?",
-      questionMr: "लोकहितवादी गोपाळ हरी देशमुख यांची 'शतपत्रे' (१८४८ ते १८५०) कोणत्या साप्ताहिकात प्रसिद्ध झाली?",
-      options: ["Darpan", "Indu Prakash", "Prabhakar", "Subodh Patrika"],
-      optionsMr: ["दर्पण", "इंदुप्रकाश", "प्रभाकर", "सुबोध पत्रिका"],
-      answer: 2,
-      explanation: "Lokhitwadi's Shatapatre were published in Bhau Mahajan's Prabhakar weekly (1848–1850).",
-      explanationMr: "लोकहितवादींची शतपत्रे भाऊ महाजन यांच्या 'प्रभाकर' साप्ताहिकात प्रसिद्ध झाली."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Who started the Prabhakar weekly in 1841 in Bombay?",
-      questionMr: "१८४१ मध्ये मुंबईत 'प्रभाकर' साप्ताहिक कोणी सुरू केले?",
-      options: ["Bhau Mahajan (Govind Vitthal Kunte)", "Bal Shastri Jambhekar", "Vishnushastri Pandit", "Krishnarao Bhalekar"],
-      optionsMr: ["भाऊ महाजन (गोविंद विठ्ठल कुंटे)", "बाळशास्त्री जांभेकर", "विष्णुशास्त्री पंडित", "कृष्णराव भालेकर"],
-      answer: 0,
-      explanation: "Bhau Mahajan (Govind Vitthal Kunte) started Prabhakar in 1841.",
-      explanationMr: "भाऊ महाजन (गोविंद विठ्ठल कुंटे) यांनी १८४१ मध्ये 'प्रभाकर' सुरू केले."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Which of the following statements about Dr. Bhau Daji Lad is/are correct?\n(a) He was a physician and Sanskrit scholar from Goa who researched leprosy treatment.\n(b) He was the first Indian Sheriff of Bombay (1869).\n(c) He co-founded the Bombay Association (1852) and supported girls' education.",
-      questionMr: "डॉ. भाऊ दाजी लाड यांच्याबाबत खालीलपैकी कोणते/कोणती विधाने बरोबर आहेत?\n(a) ते मूळचे गोव्याचे वैद्यकीय तज्ज्ञ व संस्कृत अभ्यासक होते आणि त्यांनी कुष्ठरोगावरील औषधावर संशोधन केले.\n(b) ते मुंबईचे पहिले भारतीय शेरीफ (१८६९) होते.\n(c) ते बॉम्बे असोसिएशनचे (१८५२) सह-संस्थापक होते आणि त्यांनी मुलींच्या शिक्षणास पाठिंबा दिला.",
-      options: ["(a) and (b) only", "(b) and (c) only", "(a) and (c) only", "All of the above"],
-      optionsMr: ["फक्त (a) आणि (b)", "फक्त (b) आणि (c)", "फक्त (a) आणि (c)", "वरील सर्व"],
-      answer: 3,
-      explanation: "All three statements about Dr. Bhau Daji Lad are correct.",
-      explanationMr: "डॉ. भाऊ दाजी लाड यांच्याबाबत तिन्ही विधाने बरोबर आहेत."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Who was the first president of the Bombay Association (1852) and is called the 'Maker of Modern Bombay'?",
-      questionMr: "बॉम्बे असोसिएशनचे (१८५२) पहिले अध्यक्ष कोण होते आणि कोणाला 'आधुनिक मुंबईचे शिल्पकार' म्हटले जाते?",
-      options: ["Bhau Daji Lad", "Jagannath (Nana) Shankarshet", "Dadabhai Naoroji", "Pherozeshah Mehta"],
-      optionsMr: ["भाऊ दाजी लाड", "जगन्नाथ (नाना) शंकरशेट", "दादाभाई नौरोजी", "फिरोजशहा मेहता"],
-      answer: 1,
-      explanation: "Jagannath (Nana) Shankarshet was the first president of the Bombay Association (1852) and is called the Maker of Modern Bombay.",
-      explanationMr: "जगन्नाथ (नाना) शंकरशेट हे बॉम्बे असोसिएशनचे पहिले अध्यक्ष होते."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Which of the following statements about the Prarthana Samaj (1867) is NOT correct?",
-      questionMr: "प्रार्थना समाजाच्या (१८६७) तत्त्वांबाबत खालीलपैकी कोणते विधान अयोग्य आहे?",
-      options: ["It believed in one formless God and opposed caste and idolatry.", "It was inspired by Keshav Chandra Sen of the Brahmo Samaj.", "It formed a separate religious sect outside Hindu society.", "Its organ was Subodh Patrika and it ran an orphanage at Pandharpur."],
-      optionsMr: ["ईश्वर एक व निराकार असून जातिभेद आणि मूर्तिपूजेस विरोध केला.", "ब्राह्मो समाजाचे केशवचंद्र सेन यांच्या प्रेरणेतून स्थापना झाली.", "हिंदू समाजापासून वेगळा स्वतंत्र धर्मपंथ स्थापन केला.", "'सुबोध पत्रिका' हे मुखपत्र होते व पंढरपूर येथे अनाथालय चालवले."],
-      answer: 2,
-      explanation: "Prarthana Samaj stayed within Hindu society and did NOT form a separate sect outside Hinduism (classic MPSC PYQ trap).",
-      explanationMr: "प्रार्थना समाजाने हिंदू धर्मापासून वेगळा पंथ स्थापन केला नव्हता; तो हिंदू धर्माच्या चौकटीत राहून सुधारणा करत होता."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Who edited the Marathi section of Indu Prakash and founded the Vidhava Vivahottejak Mandal (1865/66)?",
-      questionMr: "'इंदुप्रकाश'च्या मराठी विभागाचे संपादन कोणी केले आणि 'विधवा विवाहोत्तेजक मंडळ' (१८६५/६६) कोणी स्थापन केले?",
-      options: ["Justice M. G. Ranade", "Vishnushastri Pandit", "D. K. Karve", "G. G. Agarkar"],
-      optionsMr: ["न्यायमूर्ती म. गो. रानडे", "विष्णुशास्त्री पंडित", "धोंडो केशव कर्वे", "गोपाळ गणेश आगरकर"],
-      answer: 1,
-      explanation: "Vishnushastri Pandit edited the Marathi section of Indu Prakash, founded Vidhava Vivahottejak Mandal, and married a widow in 1875.",
-      explanationMr: "विष्णुशास्त्री पंडित यांनी इंदुप्रकाशचे संपादन केले व १८७५ मध्ये स्वतः विधवा विवाह केला."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Who wrote Sukhdayak Rajyaprakarni Nibandh (1867), an early socialist-style tract, and Vedokta Dharmaprakash?",
-      questionMr: "'सुखदायक राज्यप्रकरणी निबंध' (१८६७) आणि 'वेदोक्त धर्मप्रकाश' हे ग्रंथ कोणी लिहिले?",
-      options: ["Vishnubuva Brahmachari", "Vishnushastri Pandit", "Dadoba Pandurang", "Lokhitwadi"],
-      optionsMr: ["विष्णुबुवा ब्रह्मचारी", "विष्णुशास्त्री पंडित", "दादोबा पांडुरंग", "लोकहितवादी"],
-      answer: 0,
-      explanation: "Vishnubuva Brahmachari (Vishnu Bhikaji Gokhale) wrote both works.",
-      explanationMr: "विष्णुबुवा ब्रह्मचारी (विष्णू भिकाजी गोखले) यांनी हे ग्रंथ लिहिले."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Which of the following organisations were founded or co-founded by Justice Mahadev Govind Ranade?\n(a) Poona Sarvajanik Sabha (1870)\n(b) Indian National Social Conference (1887)\n(c) Deccan Sabha (1896)\n(d) Satyashodhak Samaj (1873)",
-      questionMr: "न्यायमूर्ती महादेव गोविंद रानडे यांनी खालीलपैकी कोणत्या संस्थांची स्थापना/सह-स्थापना केली?\n(a) पुणे सार्वजनिक सभा (१८७०)\n(b) इंडियन नॅशनल सोशल कॉन्फरन्स (१८८७)\n(c) डेक्कन सभा (१८९६)\n(d) सत्यशोधक समाज (१८७३)",
-      options: ["(a), (b) and (c) only", "(a) and (b) only", "(b), (c) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (a) आणि (b)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
-      answer: 0,
-      explanation: "Satyashodhak Samaj (1873) was founded by Mahatma Jotiba Phule, not Ranade.",
-      explanationMr: "सत्यशोधक समाजाची (१८७३) स्थापना महात्मा जोतीराव फुले यांनी केली होती."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Identify the reformer:\n• Born at Niphad (Nashik).\n• Among the first graduates of Bombay University; Judge of Bombay High Court.\n• Wrote Rise of the Maratha Power (1900) and Essays on Indian Economics.\n• Political guru of Gopal Krishna Gokhale.",
-      questionMr: "व्यक्ती ओळखा:\n• जन्म निफाड (नाशिक).\n• मुंबई विद्यापीठाच्या पहिल्या पदवीधरांपैकी एक; मुंबई उच्च न्यायालयाचे न्यायाधीश.\n• 'राईज ऑफ द मराठा पॉवर' (१९००) आणि 'एसेज ऑन इंडियन इकॉनॉमिक्स' हे ग्रंथ लिहिले.\n• गोपाळ कृष्ण गोखले यांचे राजकीय गुरू.",
-      options: ["K. T. Telang", "M. G. Ranade", "R. G. Bhandarkar", "G. V. Joshi"],
-      optionsMr: ["का. त्र्यं. तेलंग", "म. गो. रानडे", "रा. गो. भांडारकर", "ग. वा. जोशी"],
-      answer: 1,
-      explanation: "Justice Mahadev Govind Ranade (1842–1901).",
-      explanationMr: "न्यायमूर्ती महादेव गोविंद रानडे (१८४२–१९०१)."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "The Bhandarkar Oriental Research Institute, Pune (1917) is named after which Prarthana Samaj leader?",
-      questionMr: "पुण्यातील भांडारकर प्राच्यविद्या संशोधन मंदिर (१९१७) हे कोणत्या प्रार्थना समाजाच्या नेत्याच्या नावावर आहे?",
-      options: ["Ramkrishna Gopal Bhandarkar", "Narayan Ganesh Chandavarkar", "Atmaram Pandurang", "Vaman Abaji Modak"],
-      optionsMr: ["रामकृष्ण गोपाळ भांडारकर", "नारायण गणेश चंदावरकर", "आत्माराम पांडुरंग", "वामन आबाजी मोडक"],
-      answer: 0,
-      explanation: "Ramkrishna Gopal Bhandarkar (1837–1925).",
-      explanationMr: "डॉ. रामकृष्ण गोपाळ भांडारकर (१८३७–१९२५)."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Arrange the following newspapers/periodicals in chronological order:\n(a) Prabhakar\n(b) Darpan\n(c) Nibandhmala\n(d) Digdarshan",
-      questionMr: "पुढील वृत्तपत्रे/नियतकालिके कालानुक्रमे लावा:\n(a) प्रभाकर\n(b) दर्पण\n(c) निबंधमाला\n(d) दिग्दर्शन",
-      options: ["b, d, a, c", "b, a, d, c", "d, b, a, c", "a, b, d, c"],
-      optionsMr: ["b, d, a, c", "b, a, d, c", "d, b, a, c", "a, b, d, c"],
-      answer: 0,
-      explanation: "Darpan (1832), Digdarshan (1840), Prabhakar (1841), Nibandhmala (1874).",
-      explanationMr: "दर्पण (१८३२), दिग्दर्शन (१८४०), प्रभाकर (१८४१), निबंधमाला (१८७४)."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Who among the following wrote Dharma Vivechan?",
-      questionMr: "'धर्मविवेचन' हा ग्रंथ खालीलपैकी कोणी लिहिला?",
-      options: ["Atmaram Pandurang", "Dadoba Pandurang", "Bhau Mahajan", "Lokhitwadi"],
-      optionsMr: ["आत्माराम पांडुरंग", "दादोबा पांडुरंग", "भाऊ महाजन", "लोकहितवादी"],
-      answer: 1,
-      explanation: "Dadoba Pandurang Tarkhadkar wrote Dharma Vivechan.",
-      explanationMr: "दादोबा पांडुरंग तर्खडकर यांनी 'धर्मविवेचन' लिहिले."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "Which social reformer was criticised for marrying a child bride (Ramabai) after his first wife's death instead of a widow?",
-      questionMr: "पहिल्या पत्नीच्या निधनानंतर विधवेशी विवाह न करता बालवधूशी (रमाबाई) विवाह केल्याबद्दल कोणत्या समाजसुधारकावर टीका झाली होती?",
-      options: ["D. K. Karve", "Vishnushastri Pandit", "Justice M. G. Ranade", "G. G. Agarkar"],
-      optionsMr: ["धोंडो केशव कर्वे", "विष्णुशास्त्री पंडित", "न्यायमूर्ती म. गो. रानडे", "गोपाळ गणेश आगरकर"],
-      answer: 2,
-      explanation: "Justice M. G. Ranade married child bride Ramabai; D. K. Karve and Vishnushastri Pandit married widows.",
-      explanationMr: "न्यायमूर्ती म. गो. रानडे यांनी बालवधूशी विवाह केला; तर कर्वे व विष्णुशास्त्री पंडित यांनी विधवा विवाह केला होता."
-    },
-    {
-      section: "A: Early Reformers",
-      sectionMr: "अ: प्रारंभिक समाजसुधारक",
-      question: "In Bombay, who supported Governor John Malcolm in his efforts to abolish the practice of Sati?",
-      questionMr: "मुंबईत सतीची प्रथा बंद करण्याच्या गव्हर्नर जॉन माल्कम यांच्या प्रयत्नांना कोणी पाठिंबा दिला होता?",
-      options: ["Bal Shastri Jambhekar", "Jagannath (Nana) Shankarshet", "Bhau Daji Lad", "Bhau Mahajan"],
-      optionsMr: ["बाळशास्त्री जांभेकर", "जगन्नाथ (नाना) शंकरशेट", "भाऊ दाजी लाड", "भाऊ महाजन"],
-      answer: 1,
-      explanation: "MPSC PYQ (2019): Nana Shankarshet supported John Malcolm's efforts to end Sati in Bombay.",
-      explanationMr: "MPSC PYQ (२०१९): नाना शंकरशेट यांनी सती प्रथा बंद करण्याच्या प्रयत्नांना पाठिंबा दिला."
-    },
-
-    // Section B: Mahatma Phule, Satyashodhak & Non-Brahmin Stream (Q19 - Q42)
-    {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following statements about Mahatma Jotiba Phule are correct?\n(a) He was inspired by Thomas Paine's Rights of Man.\n(b) He started the first girls' school in Pune at Bhide Wada on 1 January 1848.\n(c) He founded Balhatya Pratibandhak Griha in 1863 and adopted Yashwant, a widow's son.\n(d) He gave evidence before the Hunter Commission (1882) demanding free and compulsory primary education.",
       questionMr: "महात्मा जोतीराव फुले यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) ते थॉमस पेन यांच्या 'राईट्स ऑफ मॅन' या ग्रंथाने प्रभावित झाले होते.\n(b) त्यांनी १ जानेवारी १८४८ रोजी पुण्यातील भिडे वाड्यात पहिली मुलींची शाळा सुरू केली.\n(c) त्यांनी १८६३ मध्ये बालहत्या प्रतिबंधक गृह स्थापन केले आणि यशवंत या विधवेच्या मुलाला दत्तक घेतले.\n(d) हंटर कमिशनपुढे (१८८२) साक्ष देताना त्यांनी मोफत व सक्तीच्या प्राथमिक शिक्षणाची मागणी केली.",
       options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
@@ -225,8 +24,8 @@ window.MPSC_TESTS.push({
       explanationMr: "महात्मा जोतीराव फुले यांच्याबाबत चारही विधाने बरोबर आहेत."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Match Mahatma Phule's books with their years of publication:\n(a) Tritiya Ratna (play) — (i) 1873\n(b) Gulamgiri — (ii) 1855\n(c) Shetkaryacha Asud — (iii) 1891\n(d) Sarvajanik Satyadharma Pustak — (iv) 1883",
       questionMr: "महात्मा फुले यांच्या ग्रंथांच्या प्रकाशन वर्षाशी योग्य जोड्या जुळवा:\n(a) तृतीय रत्न (नाटक) — (i) १८७३\n(b) गुलामगिरी — (ii) १८५५\n(c) शेतकऱ्याचा आसूड — (iii) १८९१\n(d) सार्वजनिक सत्यधर्म पुस्तक — (iv) १८८३",
       options: ["a-ii, b-i, c-iv, d-iii", "a-i, b-ii, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-iii, b-i, c-iv, d-ii"],
@@ -236,8 +35,8 @@ window.MPSC_TESTS.push({
       explanationMr: "तृतीय रत्न (१८५५), गुलामगिरी (१८७३), शेतकऱ्याचा आसूड (१८८३), सार्वजनिक सत्यधर्म पुस्तक (१८९१)."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who was the first treasurer of the Satyashodhak Samaj (founded on 24 September 1873)?",
       questionMr: "सत्यशोधक समाजाचे (स्थापना: २४ सप्टेंबर १८७३) पहिले खजिनदार (कोषाध्यक्ष) कोण होते?",
       options: ["Krishnarao Bhalekar", "Narayan Govindrao Kadlak", "Narayan Meghaji Lokhande", "Vishnushastri Pandit"],
@@ -247,8 +46,8 @@ window.MPSC_TESTS.push({
       explanationMr: "जोतीराव फुले पहिले अध्यक्ष तर नारायण गोविंदराव कडलक हे पहिले खजिनदार होते."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "On 11 May 1888, Mahatma Phule was conferred the title 'Mahatma' at Mandvi Koliwada, Bombay. Who proposed this title?",
       questionMr: "११ मे १८८८ रोजी मुंबईतील मांडवी कोळीवाडा येथे जोतीराव फुले यांना 'महात्मा' ही पदवी देण्याचा प्रस्ताव कोणी मांडला?",
       options: ["Sayajirao Gaekwad III", "Vitthalrao Krishnaji Wandekar", "Narayan Meghaji Lokhande", "Rajarshi Shahu Maharaj"],
@@ -258,8 +57,8 @@ window.MPSC_TESTS.push({
       explanationMr: "विठ्ठलराव कृष्णाजी वंडेकर यांनी ११ मे १८८८ रोजी मुंबईत 'महात्मा' पदवीचा प्रस्ताव मांडला."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "To whom did Mahatma Phule dedicate his book Gulamgiri (1873)?",
       questionMr: "महात्मा फुले यांनी 'गुलामगिरी' (१८७३) हा ग्रंथ कोणाला अर्पण केला?",
       options: ["The Shudras and Ati-shudras of India", "Chhatrapati Shivaji Maharaj", "The people of America who fought to free Negro slaves", "Thomas Paine"],
@@ -269,8 +68,8 @@ window.MPSC_TESTS.push({
       explanationMr: "निग्रो गुलामांच्या मुक्तीसाठी लढलेल्या अमेरिकन सद्गृहस्थांना हा ग्रंथ अर्पण केला होता."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following statements about Savitribai Phule are correct?\n(a) She was born at Naigaon (Satara) on 3 January 1831, celebrated as Balika Din in Maharashtra.\n(b) Fatima Sheikh was her co-teacher.\n(c) She founded the Mahila Seva Mandal in 1852 and led a barbers' strike against shaving widows' heads.\n(d) She wrote Kavya Phule (1854) and Bavankashi Subodh Ratnakar (1892).",
       questionMr: "सावित्रीबाई फुले यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचा जन्म ३ जानेवारी १८३१ रोजी नायगाव (सातारा) येथे झाला; हा दिवस महाराष्ट्रात 'बालिका दिन' म्हणून साजरा केला जातो.\n(b) फातिमा शेख त्यांच्या सहकारी शिक्षिका होत्या.\n(c) त्यांनी १८५२ मध्ये महिला सेवा मंडळ स्थापन केले आणि विधवांच्या केशवपनाविरुद्ध न्हाव्यांचा संप घडवून आणला.\n(d) त्यांनी 'काव्यफुले' (१८५४) आणि 'बावनकशी सुबोध रत्नाकर' (१८९२) हे ग्रंथ लिहिले.",
       options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
@@ -280,8 +79,8 @@ window.MPSC_TESTS.push({
       explanationMr: "सावित्रीबाई फुले यांच्याबाबत चारही विधाने बरोबर आहेत."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Stri Purush Tulana (1882), regarded as the first modern Indian feminist text, was written by Tarabai Shinde. What triggered her to write this book?",
       questionMr: "ताराबाई शिंदे यांनी लिहिलेला 'स्त्री पुरुष तुलना' (१८८२) हा पहिला आधुनिक भारतीय स्त्रीवादी ग्रंथ कोणत्या घटनेमुळे लिहिला गेला?",
       options: ["The Dadaji vs Rakhmabai case", "The case of Vijayalakshmi, a Brahmin widow sentenced for infanticide", "The Age of Consent Bill controversy", "The Sati abolition debate"],
@@ -291,8 +90,8 @@ window.MPSC_TESTS.push({
       explanationMr: "सुरतमधील विजयालक्ष्मी या ब्राह्मण विधवेला झालेल्या शिक्षेच्या निषेधार्थ ताराबाईंनी हा ग्रंथ लिहिला."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who wrote the essay Mang Maharanchya Dukhavishayi (1855, published in Dnyanodaya), the first known writing by a Dalit woman?",
       questionMr: "दलित स्त्रीचे पहिले ज्ञात लेखन मानला जाणारा 'मांग महारांच्या दुःखाविषयी' (१८५५, ज्ञानोदय) हा निबंध कोणी लिहिला?",
       options: ["Savitribai Phule", "Muktabai Salve", "Tarabai Shinde", "Tanubai Birje"],
@@ -302,8 +101,8 @@ window.MPSC_TESTS.push({
       explanationMr: "फुले यांच्या शाळेतील विद्यार्थिनी मुक्ताबाई साळवे यांनी १८५५ मध्ये हा निबंध लिहिला."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following statements about Narayan Meghaji Lokhande are correct?\n(a) He edited Deenbandhu from 1880.\n(b) He founded the Bombay Millhands Association in 1890, India's first organised labour association.\n(c) He won the weekly Sunday holiday for mill workers on 10 June 1890.\n(d) He is called the 'Father of the Trade Union Movement in India'.",
       questionMr: "नारायण मेघाजी लोखंडे यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी १८८० पासून 'दीनबंधू' वृत्तपत्राचे संपादन केले.\n(b) त्यांनी १८९० मध्ये 'बॉम्बे मिलहँड्स असोसिएशन' ही भारतातील पहिली कामगार संघटना स्थापन केली.\n(c) त्यांच्या प्रयत्नांमुळे १० जून १८९० पासून कामगारांना रविवारची साप्ताहिक सुट्टी मिळाली.\n(d) त्यांना 'भारतीय कामगार चळवळीचे जनक' म्हटले जाते.",
       options: ["(a) and (b) only", "(b), (c) and (d) only", "(a), (c) and (d) only", "All of the above"],
@@ -313,8 +112,8 @@ window.MPSC_TESTS.push({
       explanationMr: "नारायण मेघाजी लोखंडे यांच्याबाबत चारही विधाने बरोबर आहेत."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who started Deenbandhu (1877), the first newspaper of the Satyashodhak movement?",
       questionMr: "सत्यशोधक चळवळीचे पहिले मुखपत्र 'दीनबंधू' (१८७७) कोणी सुरू केले?",
       options: ["Narayan Meghaji Lokhande", "Krishnarao Bhalekar", "Mukundrao Patil", "Shripatrao Shinde"],
@@ -324,8 +123,8 @@ window.MPSC_TESTS.push({
       explanationMr: "कृष्णराव भालेकर यांनी १ जानेवारी १८७७ रोजी 'दीनबंधू' सुरू केले; पुढे लोखंडे यांनी त्याचे संपादन केले."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following statements about Rajarshi Shahu Maharaj is/are correct?\n(a) His birth name was Yashwantrao Ghatge (born at Kagal); 26 June is observed as Samajik Nyay Din in Maharashtra.\n(b) On 26 July 1902, he reserved 50% of state posts for backward classes.\n(c) He abolished the Balutedari and Kulkarni Watans in 1918.\n(d) He founded the Satyashodhak Samaj in 1873.",
       questionMr: "राजर्षी शाहू महाराज यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचे मूळ नाव यशवंतराव घाटगे (जन्म: कागल) होते; २६ जून हा दिवस महाराष्ट्रात 'सामाजिक न्याय दिन' म्हणून पाळला जातो.\n(b) २६ जुलै १९०२ रोजी त्यांनी संस्थानातील ५०% जागा मागासवर्गीयांसाठी राखीव ठेवल्या.\n(c) त्यांनी १९१८ मध्ये बलुतेदारी व कुलकर्णी वतने रद्द केली.\n(d) त्यांनी १८७३ मध्ये सत्यशोधक समाजाची स्थापना केली.",
       options: ["(a), (b) and (c) only", "(a) and (b) only", "(b), (c) and (d) only", "All of the above"],
@@ -335,8 +134,8 @@ window.MPSC_TESTS.push({
       explanationMr: "सत्यशोधक समाजाची स्थापना महात्मा फुले यांनी केली; शाहू महाराजांनी १९११ मध्ये कोल्हापूर शाखा सुरू करून आश्रय दिला."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "During the Vedokta controversy (1899–1902), whom did Shahu Maharaj appoint as the Maratha Kshatra Jagadguru (new Shankaracharya) in 1920?",
       questionMr: "वेदोक्त प्रकरणानंतर शाहू महाराजांनी १९२० मध्ये कोणाची 'क्षत्रजगद्गुरू' (नवीन शंकराचार्य) म्हणून नियुक्ती केली?",
       options: ["Bhaskarrao Jadhav", "Sadashivrao Benadikar", "Annasaheb Latthe", "M. G. Dongare"],
@@ -346,8 +145,8 @@ window.MPSC_TESTS.push({
       explanationMr: "शाहू महाराजांनी १९२० मध्ये सदाशिवराव बेनाडीकर यांची क्षत्रजगद्गुरू पदी नियुक्ती केली."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who conferred the title 'Rajarshi' upon Shahu Maharaj in 1919?",
       questionMr: "१९१९ मध्ये शाहू महाराजांना 'राजर्षी' ही पदवी कोणी दिली?",
       options: ["Satyashodhak Samaj, Pune", "Kurmi Kshatriya Mahasabha, Kanpur", "Deccan Education Society", "Bombay University"],
@@ -357,8 +156,8 @@ window.MPSC_TESTS.push({
       explanationMr: "१९१९ मध्ये कानपूर येथील कुर्मी क्षत्रिय महासभेने शाहू महाराजांना 'राजर्षी' पदवी दिली."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "At which conference in March 1920 did Shahu Maharaj declare Dr. B. R. Ambedkar as the true leader of the depressed classes?",
       questionMr: "मार्च १९२० मधील कोणत्या परिषदेत शाहू महाराजांनी डॉ. बाबासाहेब आंबेडकर यांना दलितांचे खरे नेते म्हणून घोषित केले?",
       options: ["Mahad Conference", "Mangaon Conference", "Nagpur Conference", "Nashik Conference"],
@@ -368,8 +167,8 @@ window.MPSC_TESTS.push({
       explanationMr: "मार्च १९२० च्या माणगाव परिषदेत शाहू महाराजांनी आंबेडकरांना दलितांचे पुढारी घोषित केले."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who was appointed as the president of the Kolhapur branch of the Satyashodhak Samaj established by Shahu Maharaj in 1911?",
       questionMr: "१९११ मध्ये शाहू महाराजांनी कोल्हापुरात स्थापन केलेल्या सत्यशोधक समाजाच्या शाखेचे अध्यक्ष म्हणून कोणाची नियुक्ती केली होती?",
       options: ["Bhaskarrao Jadhav", "Annasaheb Latthe", "Haribhau Chavan", "Keshavrao Jedhe"],
@@ -379,8 +178,8 @@ window.MPSC_TESTS.push({
       explanationMr: "MPSC PYQ (२०१९): भास्करराव जाधव यांची कोल्हापूर शाखेच्या अध्यक्षपदी नियुक्ती करण्यात आली होती."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Deshache Dushman (1925), which led to a defamation case where Dr. B. R. Ambedkar defended the accused, was written by:",
       questionMr: "१९२५ मध्ये प्रसिद्ध झालेली 'देशाचे दुश्मन' ही पुस्तिका कोणी लिहिली होती (ज्याच्या खटल्यात डॉ. आंबेडकरांनी वकीलपत्र घेतले)?",
       options: ["Keshavrao Jedhe", "Dinkarrao Jawalkar", "Shripatrao Shinde", "Mukundrao Patil"],
@@ -390,8 +189,8 @@ window.MPSC_TESTS.push({
       explanationMr: "दिनकरराव जवळकर यांनी 'देशाचे दुश्मन' लिहिले; जेधे व जवळकर यांचे वकीलपत्र डॉ. आंबेडकरांनी घेतले होते."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Match the following non-Brahmin / Dalit newspapers with their editors/founders:\n(a) Deenmitra (1910) — (i) Gopal Baba Walangkar\n(b) Vijayi Maratha (1919) — (ii) Shivram Janba Kamble\n(c) Vital Vidhwansak (1888) — (iii) Mukundrao Patil\n(d) Somvanshi Mitra (1908) — (iv) Shripatrao Shinde",
       questionMr: "पुढील ब्राह्मणेतर / दलित वृत्तपत्रे आणि त्यांचे संपादक/संस्थापक यांच्या जोड्या जुळवा:\n(a) दीनमित्र (१९१०) — (i) गोपाळबाबा वलंगकर\n(b) विजयी मराठा (१९१९) — (ii) शिवराम जानबा कांबळे\n(c) विटाळ विध्वंसक (१८८८) — (iii) मुकुंदराव पाटील\n(d) सोमवंशीय मित्र (१९०८) — (iv) श्रीपतराव शिंदे",
       options: ["a-iii, b-iv, c-i, d-ii", "a-iv, b-iii, c-i, d-ii", "a-iii, b-i, c-iv, d-ii", "a-ii, b-iv, c-i, d-iii"],
@@ -401,8 +200,8 @@ window.MPSC_TESTS.push({
       explanationMr: "दीनमित्र (मुकुंदराव पाटील), विजयी मराठा (श्रीपतराव शिंदे), विटाळ विध्वंसक (गोपाळबाबा वलंगकर), सोमवंशीय मित्र (शिवराम जानबा कांबळे)."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which Dalit journalist from Nagpur published Nirashrit Hind Nagarik, Majur Patrika, and Chokhamela?",
       questionMr: "नागपूरमधून 'निराश्रित हिंद नागरिक', 'मजूर पत्रिका' आणि 'चोखामेळा' ही वृत्तपत्रे कोणी चालवली?",
       options: ["Gopal Baba Walangkar", "Shivram Janba Kamble", "Kisan Phagoji Bansod", "Tanubai Birje"],
@@ -412,8 +211,8 @@ window.MPSC_TESTS.push({
       explanationMr: "नागपूरचे दलित पत्रकार किसन फागोजी बनसोड."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who brought the non-Brahmin movement into the Indian National Congress in 1930 and later co-founded the Peasants and Workers Party (1948)?",
       questionMr: "१९३० मध्ये ब्राह्मणेतर चळवळ काँग्रेसमध्ये कोणी आणली आणि पुढे १९४८ मध्ये शेतकरी कामगार पक्षाच्या (शेकाप) स्थापनेत सहभाग घेतला?",
       options: ["Bhaskarrao Jadhav", "Keshavrao Jedhe", "Dinkarrao Jawalkar", "V. R. Shinde"],
@@ -423,8 +222,8 @@ window.MPSC_TESTS.push({
       explanationMr: "केशवराव जेधे यांनी बहुजन समाजाला काँग्रेसमध्ये आणले आणि शेकापच्या स्थापनेत सहभाग घेतला."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following pairs is/are correctly matched?\n(a) Chhatrapati Shivaji Raje Bhosale Yancha Powada — Mahatma Phule\n(b) Brahmananche Kasab — Mahatma Phule\n(c) Anarya Dosh Pariharak Mandali — Gopal Baba Walangkar",
       questionMr: "खालीलपैकी कोणत्या जोड्या योग्य आहेत?\n(a) छत्रपती शिवाजी राजे भोसले यांचा पोवाडा — महात्मा फुले\n(b) ब्राह्मणांचे कसब — महात्मा फुले\n(c) अनार्य दोष परिहारक मंडळी — गोपाळबाबा वलंगकर",
       options: ["(a) and (b) only", "(b) and (c) only", "(a) and (c) only", "All of the above"],
@@ -434,8 +233,8 @@ window.MPSC_TESTS.push({
       explanationMr: "तिन्ही जोड्या अचूक आहेत."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who among the following helped Mahatma Phule run his girls' schools in Pune?\n(a) Sakharam Yashwant Paranjape\n(b) Sadashiv Govind Hate\n(c) Sadashivrao Ballal Govande\n(d) Moro Vitthal Walvekar",
       questionMr: "महात्मा फुले यांना पुण्यातील मुलींच्या शाळा चालवण्यास खालीलपैकी कोणी मदत केली?\n(a) सखाराम यशवंत परांजपे\n(b) सदाशिव गोविंद हाटे\n(c) सदाशिवराव बल्लाळ गोवंडे\n(d) मोरो विठ्ठल वाळवेकर",
       options: ["(a) and (b) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
@@ -445,8 +244,8 @@ window.MPSC_TESTS.push({
       explanationMr: "MPSC गट ब आणि क PYQ: या सर्व सहकाऱ्यांनी महात्मा फुले यांना मुलींच्या शाळांसाठी मदत केली."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following is NOT a work of Mahatma Jotiba Phule?",
       questionMr: "खालीलपैकी कोणता ग्रंथ महात्मा जोतीराव फुले यांचा नाही?",
       options: ["Ishara", "Satsar", "Bavankashi Subodh Ratnakar", "Shetkaryacha Asud"],
@@ -456,8 +255,8 @@ window.MPSC_TESTS.push({
       explanationMr: "'बावनकशी सुबोध रत्नाकर' (१८९२) हा काव्यसंग्रह सावित्रीबाई फुले यांनी लिहिला आहे."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Which of the following social reforms were carried out by Shahu Maharaj in Kolhapur?\n(a) Free and compulsory primary education (1917)\n(b) Widow remarriage law (1917)\n(c) Inter-caste marriage law (1919)\n(d) Built the Radhanagari dam and Shahupuri market",
       questionMr: "राजर्षी शाहू महाराजांनी कोल्हापूर संस्थानात खालीलपैकी कोणत्या सुधारणा केल्या?\n(a) मोफत व सक्तीचे प्राथमिक शिक्षण (१९१७)\n(b) विधवा पुनर्विवाह कायदा (१९१७)\n(c) आंतरजातीय विवाह कायदा (१९१९)\n(d) राधानगरी धरण आणि शाहूपुरी बाजारपेठेची उभारणी",
       options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
@@ -467,8 +266,8 @@ window.MPSC_TESTS.push({
       explanationMr: "MPSC पूर्व परीक्षा २०२५ PYQ: शाहू महाराजांबाबत चारही विधाने सत्य आहेत."
     },
     {
-      section: "B: Satyashodhak & Non-Brahmin",
-      sectionMr: "ब: सत्यशोधक व ब्राह्मणेतर चळवळ",
+      section: "1: Satyashodhak & Non-Brahmin (24 Qs)",
+      sectionMr: "१: सत्यशोधक व ब्राह्मणेतर चळवळ",
       question: "Who was India's first woman editor, who edited Deenbandhu after the death of her husband Vasudev Birje?",
       questionMr: "भारतातील पहिल्या महिला संपादिका कोण होत्या, ज्यांनी पती वासुदेव बिर्जे यांच्या निधनानंतर 'दीनबंधू'चे संपादन केले?",
       options: ["Savitribai Phule", "Tanubai Birje", "Kashibai Kanitkar", "Tarabai Shinde"],
@@ -477,323 +276,207 @@ window.MPSC_TESTS.push({
       explanation: "MPSC Group C PYQ (2019): Tanubai Birje edited Deenbandhu after Vasudev Birje's death.",
       explanationMr: "MPSC गट क PYQ (२०१९): तनुबाई बिर्जे यांनी पतीच्या निधनानंतर दीनबंधूचे संपादन केले."
     },
-
-    // Section C: Women's Education & Upliftment (Q43 - Q56)
     {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Match the following reformers with their women's institutions/works:\n(a) Pandita Ramabai — (i) Seva Sadan (1909)\n(b) Ramabai Ranade — (ii) Sharada Sadan (1889) & Mukti Mission (1896/98)\n(c) D. K. Karve — (iii) Anath Balikashram (1896)\n(d) Savitribai Phule — (iv) Mahila Seva Mandal (1852)",
-      questionMr: "पुढील समाजसुधारक आणि त्यांनी स्त्रियांसाठी स्थापन केलेल्या संस्था यांच्या योग्य जोड्या जुळवा:\n(a) पंडिता रमाबाई — (i) सेवा सदन (१९०९)\n(b) रमाबाई रानडे — (ii) शारदा सदन (१८८९) व मुक्ती मिशन (१८९६/९८)\n(c) धोंडो केशव कर्वे — (iii) अनाथ बालिकाश्रम (१८९६)\n(d) सावित्रीबाई फुले — (iv) महिला सेवा मंडळ (१८५२)",
-      options: ["a-ii, b-i, c-iii, d-iv", "a-i, b-ii, c-iii, d-iv", "a-ii, b-iii, c-i, d-iv", "a-iv, b-i, c-iii, d-ii"],
-      optionsMr: ["a-ii, b-i, c-iii, d-iv", "a-i, b-ii, c-iii, d-iv", "a-ii, b-iii, c-i, d-iv", "a-iv, b-i, c-iii, d-ii"],
-      answer: 0,
-      explanation: "Pandita Ramabai (Sharada Sadan/Mukti Mission), Ramabai Ranade (Seva Sadan), D. K. Karve (Anath Balikashram), Savitribai Phule (Mahila Seva Mandal).",
-      explanationMr: "पंडिता रमाबाई (शारदा सदन/मुक्ती मिशन), रमाबाई रानडे (सेवा सदन), धों. के. कर्वे (अनाथ बालिकाश्रम), सावित्रीबाई फुले (महिला सेवा मंडळ)."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Which of the following statements about Maharshi Dhondo Keshav Karve are correct?\n(a) He married a widow, Godubai (renamed Anandibai), in 1893 and founded Vidhava Vivahottejak Mandali.\n(b) He founded Nishkam Karma Math in 1910 to train selfless workers.\n(c) He founded the Indian Women's University (1916) in Pune, inspired by Japan Women's University.\n(d) He was awarded the Bharat Ratna in 1958 on his 100th birthday.",
-      questionMr: "महर्षी धोंडो केशव कर्वे यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी १८९३ मध्ये गोदूबाई (आनंदीबाई) या विधवेशी विवाह केला व विधवा विवाहोत्तेजक मंडळी स्थापन केली.\n(b) निःस्वार्थी कार्यकर्ते घडवण्यासाठी त्यांनी १९१० मध्ये 'निष्काम कर्ममठ' स्थापन केला.\n(c) जपान महिला विद्यापीठाच्या प्रेरणेतून त्यांनी १९१६ मध्ये पुण्यात भारतातील पहिले महिला विद्यापीठ स्थापन केले.\n(d) १९५८ मध्ये त्यांच्या शंभराव्या वाढदिवशी त्यांना 'भारतरत्न' पुरस्कार प्रदान करण्यात आला.",
-      options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "फक्त (a) आणि (d)", "वरील सर्व"],
-      answer: 3,
-      explanation: "All four statements about Maharshi D. K. Karve are correct.",
-      explanationMr: "महर्षी धोंडो केशव कर्वे यांच्याबाबत चारही विधाने बरोबर आहेत."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Who was the first female student of Pandita Ramabai's Sharada Sadan, who later married Maharshi D. K. Karve?",
-      questionMr: "पंडिता रमाबाईंच्या 'शारदा सदन'ची पहिली विद्यार्थिनी कोण होती, जिने पुढे महर्षी धों. के. कर्वे यांच्याशी विवाह केला?",
-      options: ["Ramabai Ranade", "Anandibai (Baya) Karve", "Kashibai Kanitkar", "Rakhmabai"],
-      optionsMr: ["रमाबाई रानडे", "आनंदीबाई ऊर्फ बाया कर्वे", "काशीबाई कानिटकर", "रखमाबाई"],
-      answer: 1,
-      explanation: "MPSC PYQ (2019): Anandibai alias Baya Karve (formerly Godubai) was the first female student of Sharada Sadan.",
-      explanationMr: "MPSC PYQ (२०१९): आनंदीबाई ऊर्फ बाया कर्वे (पूर्वीच्या गोदूबाई) या शारदा सदनच्या पहिल्या विद्यार्थिनी होत्या."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Which of the following statements about Pandita Ramabai are correct?\n(a) She was born in Karnataka to Anant Shastri Dongre and was given the titles Pandita and Saraswati by Calcutta University scholars (1878).\n(b) She founded Arya Mahila Samaj in Pune (1882) and wrote Stree Dharma Neeti.\n(c) She wrote The High Caste Hindu Woman (1887, published in USA).\n(d) She received the Kaisar-i-Hind medal from the British government in 1919.",
-      questionMr: "पंडिता रमाबाई यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचा जन्म कर्नाटकात अनंतशास्त्री डोंगरे यांच्या पोटी झाला व १८७८ मध्ये कलकत्ता विद्यापीठातील विद्वानांनी त्यांना 'पंडिता' व 'सरस्वती' या पदव्या दिल्या.\n(b) त्यांनी १८८२ मध्ये पुण्यात 'आर्य महिला समाज' स्थापन केला व 'स्त्री धर्मनीती' हा ग्रंथ लिहिला.\n(c) त्यांनी 'द हाय कास्ट हिंदू वुमन' (१८८७) हा ग्रंथ अमेरिकेत प्रसिद्ध केला.\n(d) ब्रिटिश सरकारने त्यांना १९१९ मध्ये 'कैसर-ए-हिंद' पदक दिले.",
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Which of the following statements about Bal Shastri Jambhekar are correct?\n(a) He started Darpan on 6 January 1832, which is observed as Marathi Patrakar Din.\n(b) He started Digdarshan, the first Marathi monthly, in 1840.\n(c) He was the first Indian to be appointed Assistant Professor at Elphinstone College.\n(d) He opposed the readmission of Shripat Sheshadri into Hinduism.",
+      questionMr: "बाळशास्त्री जांभेकर यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी ६ जानेवारी १८३२ रोजी 'दर्पण' सुरू केले, जो दिवस मराठी पत्रकार दिन म्हणून साजरा केला जातो.\n(b) त्यांनी १८४० मध्ये 'दिग्दर्शन' हे पहिले मराठी मासिक सुरू केले.\n(c) एल्फिन्स्टन कॉलेजमध्ये सहाय्यक प्राध्यापक म्हणून नियुक्त होणारे ते पहिले भारतीय होते.\n(d) त्यांनी श्रीपाद शेषाद्री यांच्या हिंदू धर्मातील शुद्धीकरणास (पुनर्प्रवेशास) विरोध केला.",
       options: ["(a) and (b) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
       optionsMr: ["फक्त (a) आणि (b)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
-      answer: 3,
-      explanation: "All four statements about Pandita Ramabai are correct.",
-      explanationMr: "पंडिता रमाबाई यांच्याबाबत चारही विधाने बरोबर आहेत."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Who co-founded Seva Sadan, Pune (1909) along with Ramabai Ranade?",
-      questionMr: "रमाबाई रानडे यांच्यासोबत १९०९ मध्ये पुण्यात 'सेवा सदन'ची सह-स्थापना कोणी केली?",
-      options: ["G. K. Gokhale", "G. K. Devdhar", "D. K. Karve", "Behramji Malabari"],
-      optionsMr: ["गोपाळ कृष्ण गोखले", "गोपाळ कृष्ण देवधर", "धोंडो केशव कर्वे", "बेहरामजी मलबारी"],
       answer: 1,
-      explanation: "Ramabai Ranade and G. K. Devdhar co-founded Seva Sadan in Pune (1909).",
-      explanationMr: "रमाबाई रानडे आणि गोपाळ कृष्ण देवधर यांनी १९०९ मध्ये पुण्यात सेवा सदनची स्थापना केली."
+      explanation: "Bal Shastri Jambhekar supported the readmission (purification) of Shripat Sheshadri into Hinduism.",
+      explanationMr: "बाळशास्त्री जांभेकरांनी श्रीपाद शेषाद्री यांच्या हिंदू धर्मातील पुनर्प्रवेशास (शुद्धीकरणास) पाठिंबा दिला होता."
     },
     {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Match the following autobiographies with their authors:\n(a) Atmavritta (Looking Back) — (i) Ramabai Ranade\n(b) Amachya Ayushyatil Kahi Athavani — (ii) D. K. Karve\n(c) Majhya Athavani va Anubhav — (iii) Anandibai Karve\n(d) Maze Puran — (iv) V. R. Shinde",
-      questionMr: "पुढील आत्मचरित्रे आणि त्यांचे लेखक यांच्या योग्य जोड्या जुळवा:\n(a) आत्मवृत्त (लुकिंग बॅक) — (i) रमाबाई रानडे\n(b) आमच्या आयुष्यातील काही आठवणी — (ii) धोंडो केशव कर्वे\n(c) माझ्या आठवणी व अनुभव — (iii) आनंदीबाई कर्वे\n(d) माझे पुराण — (iv) विठ्ठल रामजी शिंदे",
-      options: ["a-ii, b-i, c-iv, d-iii", "a-i, b-ii, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-iii, b-i, c-iv, d-ii"],
-      optionsMr: ["a-ii, b-i, c-iv, d-iii", "a-i, b-ii, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-iii, b-i, c-iv, d-ii"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Who among the following is known as the 'Panini of Marathi' for writing Maharashtra Bhashecha Vyakaran (1836)?",
+      questionMr: "'महाराष्ट्र भाषेचे व्याकरण' (१८३६) हा ग्रंथ लिहिल्यामुळे खालीलपैकी कोणाला 'मराठीचे पाणिनी' म्हणून ओळखले जाते?",
+      options: ["Bal Shastri Jambhekar", "Dadoba Pandurang Tarkhadkar", "Vishnushastri Chiplunkar", "Gopal Hari Deshmukh"],
+      optionsMr: ["बाळशास्त्री जांभेकर", "दादोबा पांडुरंग तर्खडकर", "विष्णुशास्त्री चिपळूणकर", "गोपाळ हरी देशमुख"],
+      answer: 1,
+      explanation: "Dadoba Pandurang Tarkhadkar wrote Maharashtra Bhashecha Vyakaran (1836) and is called the Panini of Marathi.",
+      explanationMr: "दादोबा पांडुरंग तर्खडकर यांनी १८३६ मध्ये 'महाराष्ट्र भाषेचे व्याकरण' लिहिले; त्यांना मराठीचे पाणिनी म्हणतात."
+    },
+    {
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Match the following early organisations with their founders/key leaders:\n(a) Manav Dharma Sabha (1844, Surat) — (i) Nana Shankarshet & Bhau Daji Lad\n(b) Paramhansa Sabha (1849, Bombay) — (ii) Dadoba Pandurang & Durgaram Mehtaji\n(c) Bombay Association (1852) — (iii) Dr. Atmaram Pandurang\n(d) Prarthana Samaj (1867, Bombay) — (iv) Dadoba Pandurang & Ram Balkrishna Jaykar",
+      questionMr: "पुढील संस्था आणि त्यांचे संस्थापक/प्रमुख नेते यांच्या योग्य जोड्या जुळवा:\n(a) मानव धर्म सभा (१८४४, सुरत) — (i) नाना शंकरशेट आणि भाऊ दाजी लाड\n(b) परमहंस सभा (१८४९, मुंबई) — (ii) दादोबा पांडुरंग आणि दुर्गाराम मेहताजी\n(c) बॉम्बे असोसिएशन (१८५२) — (iii) डॉ. आत्माराम पांडुरंग\n(d) प्रार्थना समाज (१८६७, मुंबई) — (iv) दादोबा पांडुरंग आणि राम बाळकृष्ण जयकर",
+      options: ["a-ii, b-iv, c-i, d-iii", "a-iv, b-ii, c-i, d-iii", "a-ii, b-i, c-iv, d-iii", "a-iii, b-iv, c-i, d-ii"],
+      optionsMr: ["a-ii, b-iv, c-i, d-iii", "a-iv, b-ii, c-i, d-iii", "a-ii, b-i, c-iv, d-iii", "a-iii, b-iv, c-i, d-ii"],
       answer: 0,
-      explanation: "Atmavritta (D. K. Karve), Amachya Ayushyatil... (Ramabai Ranade), Majhya Athavani... (V. R. Shinde), Maze Puran (Anandibai Karve).",
-      explanationMr: "आत्मवृत्त (कर्वे), आमच्या आयुष्यातील... (रमाबाई रानडे), माझ्या आठवणी... (वि. रा. शिंदे), माझे पुराण (आनंदीबाई कर्वे)."
+      explanation: "Manav Dharma Sabha (Dadoba, Durgaram), Paramhansa Sabha (Dadoba, Jaykar), Bombay Association (Nana, Bhau Daji), Prarthana Samaj (Atmaram Pandurang).",
+      explanationMr: "मानव धर्म सभा (दादोबा, दुर्गाराम), परमहंस सभा (दादोबा, जयकर), बॉम्बे असोसिएशन (नाना, भाऊ दाजी), प्रार्थना समाज (आत्माराम पांडुरंग)."
     },
     {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Who was the first Indian woman to obtain a medical degree (from Women's Medical College of Pennsylvania, 1886)?",
-      questionMr: "वैद्यकीय पदवी (१८८६, पेनसिल्व्हेनिया) मिळवणाऱ्या पहिल्या भारतीय महिला कोण होत्या?",
-      options: ["Dr. Rakhmabai", "Dr. Anandibai Joshi", "Kashibai Kanitkar", "Annapurna Turkhud"],
-      optionsMr: ["डॉ. रखमाबाई", "डॉ. आनंदीबाई जोशी", "काशीबाई कानिटकर", "अन्नपूर्णा तर्खड"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Why did the Paramhansa Sabha (1849) collapse around 1860?",
+      questionMr: "१८४९ मध्ये स्थापन झालेली परमहंस सभा १८६० च्या सुमारास का विसर्जित झाली (संपुष्टात आली)?",
+      options: ["It was banned by the British government after the 1857 revolt.", "Its secret membership list was stolen and published.", "It merged into the Arya Samaj.", "Its president Ram Balkrishna Jaykar resigned."],
+      optionsMr: ["१८५७ च्या उठावानंतर ब्रिटिश सरकारने तिच्यावर बंदी घातली.", "तिची गुप्त सभासदांची यादी चोरीला गेली आणि प्रसिद्ध झाली.", "ती आर्य समाजात विलीन झाली.", "तिचे अध्यक्ष राम बाळकृष्ण जयकर यांनी राजीनामा दिला."],
       answer: 1,
-      explanation: "Anandibai Joshi graduated in 1886 from Women's Medical College of Pennsylvania.",
-      explanationMr: "डॉ. आनंदीबाई जोशी यांनी १८८६ मध्ये अमेरिकेतून वैद्यकीय पदवी प्राप्त केली."
+      explanation: "Paramhansa Sabha was a secret society against caste; it collapsed around 1860 when its membership list was stolen and made public.",
+      explanationMr: "परमहंस सभा ही जातिभेदविरोधी गुप्त संघटना होती; तिच्या सदस्यांची यादी चोरीला जाऊन प्रसिद्ध झाल्यामुळे ती संपुष्टात आली."
     },
     {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "The famous Dadaji vs Rakhmabai case, where Rakhmabai refused to accept child marriage, led to which legislation?",
-      questionMr: "रखमाबाईंनी बालविवाह नाकारल्यामुळे गाजलेल्या 'दादाजी विरुद्ध रखमाबाई' खटल्यामुळे कोणता कायदा संमत होण्यास मदत झाली?",
-      options: ["Widow Remarriage Act, 1856", "Age of Consent Act, 1891", "Sarda Act, 1929", "Hindu Code Bill"],
-      optionsMr: ["विधवा पुनर्विवाह कायदा, १८५६", "संमती वय कायदा, १८९१", "शारदा कायदा, १९२९", "हिंदू कोड बिल"],
-      answer: 1,
-      explanation: "The Rakhmabai case contributed directly to the Age of Consent Act, 1891.",
-      explanationMr: "दादाजी विरुद्ध रखमाबाई खटल्यामुळे १८९१ चा संमती वय कायदा अस्तित्वात आला."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Who was Dr. Atmaram Pandurang Tarkhadkar's daughter, among the first Maharashtrian women to go to England for education?",
-      questionMr: "उच्च शिक्षणासाठी इंग्लंडला जाणाऱ्या पहिल्या महाराष्ट्रीय महिलांपैकी एक असलेल्या डॉ. आत्माराम पांडुरंग तर्खडकर यांच्या कन्या कोण होत्या?",
-      options: ["Cornelia Sorabji", "Annapurna Turkhud", "Maneckbai", "Rakhmabai"],
-      optionsMr: ["कॉर्नेलिया सोराबजी", "अन्नपूर्णा तर्खड", "माणेकबाई", "रखमाबाई"],
-      answer: 1,
-      explanation: "MPSC PYQ (2022): Annapurna Turkhud, daughter of Dr. Atmaram Pandurang Tarkhadkar.",
-      explanationMr: "MPSC PYQ (२०२२): डॉ. आत्माराम पांडुरंग तर्खडकर यांच्या कन्या अन्नपूर्णा तर्खड."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Who was the sister of Maharshi Vitthal Ramji Shinde who worked in the Depressed Classes Mission (Nirashrit Sevasadan)?",
-      questionMr: "डिप्रेस्ड क्लासेस मिशनमध्ये (निराश्रित सेवासदन) कार्य करणाऱ्या महर्षी विठ्ठल रामजी शिंदे यांच्या भगिनी कोण होत्या?",
-      options: ["Janakka (Janabai) Shinde", "Tarabai Shinde", "Kashibai Kanitkar", "Ramabai Ranade"],
-      optionsMr: ["जनाक्का (जनाबाई) शिंदे", "ताराबाई शिंदे", "काशीबाई कानिटकर", "रमाबाई रानडे"],
-      answer: 0,
-      explanation: "Janakka (Janabai) Shinde, sister of V. R. Shinde.",
-      explanationMr: "वि. रा. शिंदे यांच्या भगिनी जनाक्का (जनाबाई) शिंदे."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Who wrote the early Marathi novel Rangarao?",
-      questionMr: "'रंगराव' ही सुरुवातीच्या काळातील मराठी कादंबरी कोणी लिहिली?",
-      options: ["Tarabai Shinde", "Kashibai Kanitkar", "Pandita Ramabai", "Savitribai Phule"],
-      optionsMr: ["ताराबाई शिंदे", "काशीबाई कानिटकर", "पंडिता रमाबाई", "सावित्रीबाई फुले"],
-      answer: 1,
-      explanation: "Kashibai Kanitkar wrote Rangarao.",
-      explanationMr: "मराठीतील आद्य स्त्री कादंबरीकार काशीबाई कानिटकर यांनी 'रंगराव' लिहिली."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "The Indian Women's University (1916) was renamed SNDT (Shreemati Nathibai Damodar Thackersey) Women's University in 1920 after a donation from:",
-      questionMr: "१९२० मध्ये कोणाच्या देणगीनंतर भारतीय महिला विद्यापीठाचे (१९१६) नामकरण 'श्रीमती नाथीबाई दामोदर ठाकरसी (SNDT) महिला विद्यापीठ' असे करण्यात आले?",
-      options: ["Sir Vitthaldas Thackersey", "Sir Jamsetjee Jejeebhoy", "Sayajirao Gaekwad III", "Nana Shankarshet"],
-      optionsMr: ["सर विठ्ठलदास ठाकरसी", "सर जमशेटजी जिजीभॉय", "सयाजीराव गायकवाड तिसरे", "नाना शंकरशेट"],
-      answer: 0,
-      explanation: "Sir Vitthaldas Thackersey donated in 1920, after which it was renamed SNDT Women's University.",
-      explanationMr: "सर विठ्ठलदास ठाकरसी यांच्या १९२० मधील देणगीमुळे या विद्यापीठास SNDT हे नाव मिळाले."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "Which anti-caste organisation was founded by Maharshi D. K. Karve in 1944?",
-      questionMr: "जातिभेद निर्मूलनासाठी महर्षी धों. के. कर्वे यांनी १९४४ मध्ये कोणती संस्था स्थापन केली?",
-      options: ["Samata Sangh", "Samaj Samata Sangh", "Nishkam Karma Math", "Arya Mahila Samaj"],
-      optionsMr: ["समता संघ", "समाज समता संघ", "निष्काम कर्ममठ", "आर्य महिला समाज"],
-      answer: 0,
-      explanation: "D. K. Karve founded Samata Sangh (1944) against caste. (Samaj Samata Sangh was founded by Ambedkar in 1927).",
-      explanationMr: "धों. के. कर्वे यांनी १९४४ मध्ये 'समता संघ' स्थापन केला. ('समाज समता संघ' १९२७ मध्ये डॉ. आंबेडकरांनी स्थापन केला होता)."
-    },
-    {
-      section: "C: Women's Reform",
-      sectionMr: "क: स्त्री सुधारणा व शिक्षण",
-      question: "What was Maharshi Karve's purpose in founding the women's university in 1916?\n(a) Higher education for women\n(b) Teaching singing to women\n(c) Making women self-reliant",
-      questionMr: "महर्षी कर्वे यांनी १९१६ मध्ये महिला विद्यापीठ स्थापन करण्यामागे कोणता उद्देश होता?\n(a) महिलांना उच्च शिक्षण देणे\n(b) महिलांना गायन शिकवणे\n(c) महिलांना स्वावलंबी बनवणे",
-      options: ["Only (a)", "Only (b)", "Only (a) and (c)", "(a), (b) and (c)"],
-      optionsMr: ["फक्त (a)", "फक्त (b)", "फक्त (a) आणि (c)", "(a), (b) आणि (c)"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Shatapatre (100 letters attacking caste, child marriage, and priestly dominance) by Lokhitwadi Gopal Hari Deshmukh were published between 1848 and 1850 in which weekly?",
+      questionMr: "लोकहितवादी गोपाळ हरी देशमुख यांची 'शतपत्रे' (१८४८ ते १८५०) कोणत्या साप्ताहिकात प्रसिद्ध झाली?",
+      options: ["Darpan", "Indu Prakash", "Prabhakar", "Subodh Patrika"],
+      optionsMr: ["दर्पण", "इंदुप्रकाश", "प्रभाकर", "सुबोध पत्रिका"],
       answer: 2,
-      explanation: "MPSC June 2026 Prelims PYQ: MPSC's final key gives (a) and (c).",
-      explanationMr: "MPSC जून २०२६ पूर्व परीक्षा PYQ: अंतिम उत्तरतालिकेनुसार (a) आणि (c) बरोबर."
+      explanation: "Lokhitwadi's Shatapatre were published in Bhau Mahajan's Prabhakar weekly (1848–1850).",
+      explanationMr: "लोकहितवादींची शतपत्रे भाऊ महाजन यांच्या 'प्रभाकर' साप्ताहिकात प्रसिद्ध झाली."
     },
-
-    // Section D: Agarkar, Tilak, Gokhale & The Pune Circle (Q57 - Q70)
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Which of the following statements about Gopal Ganesh Agarkar are correct?\n(a) He was born at Tembhu (Karad taluka, Satara).\n(b) He was the first editor of Kesari (1881) and left it in 1887 to start Sudharak (1888).\n(c) He wrote Dongrichya Turungatil Ekshe Ek Divas after being jailed for 101 days in the Kolhapur (Barve) defamation case.\n(d) He translated Shakespeare's Hamlet into Marathi as Vikarvilasit.",
-      questionMr: "गोपाळ गणेश आगरकर यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचा जन्म टेंभू (ता. कराड, जि. सातारा) येथे झाला.\n(b) ते 'केसरी'चे (१८८१) पहिले संपादक होते व १८८७ मध्ये केसरी सोडून त्यांनी 'सुधारक' (१८८८) सुरू केले.\n(c) कोल्हापूर (बर्वे) अब्रूनुकसानीच्या खटल्यात १०१ दिवस डोंगरीच्या तुरुंगात असताना त्यांनी 'डोंगरीच्या तुरुंगातील आमचे १०१ दिवस' हे पुस्तक लिहिले.\n(d) त्यांनी शेक्सपियरच्या 'हॅम्लेट' नाटकाचा मराठी अनुवाद 'विकारविलसित' या नावाने केला.",
-      options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "फक्त (a) आणि (d)", "वरील सर्व"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Who started the Prabhakar weekly in 1841 in Bombay?",
+      questionMr: "१८४१ मध्ये मुंबईत 'प्रभाकर' साप्ताहिक कोणी सुरू केले?",
+      options: ["Bhau Mahajan (Govind Vitthal Kunte)", "Bal Shastri Jambhekar", "Vishnushastri Pandit", "Krishnarao Bhalekar"],
+      optionsMr: ["भाऊ महाजन (गोविंद विठ्ठल कुंटे)", "बाळशास्त्री जांभेकर", "विष्णुशास्त्री पंडित", "कृष्णराव भालेकर"],
+      answer: 0,
+      explanation: "Bhau Mahajan (Govind Vitthal Kunte) started Prabhakar in 1841.",
+      explanationMr: "भाऊ महाजन (गोविंद विठ्ठल कुंटे) यांनी १८४१ मध्ये 'प्रभाकर' सुरू केले."
+    },
+    {
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Which of the following statements about Dr. Bhau Daji Lad is/are correct?\n(a) He was a physician and Sanskrit scholar from Goa who researched leprosy treatment.\n(b) He was the first Indian Sheriff of Bombay (1869).\n(c) He co-founded the Bombay Association (1852) and supported girls' education.",
+      questionMr: "डॉ. भाऊ दाजी लाड यांच्याबाबत खालीलपैकी कोणते/कोणती विधाने बरोबर आहेत?\n(a) ते मूळचे गोव्याचे वैद्यकीय तज्ज्ञ व संस्कृत अभ्यासक होते आणि त्यांनी कुष्ठरोगावरील औषधावर संशोधन केले.\n(b) ते मुंबईचे पहिले भारतीय शेरीफ (१८६९) होते.\n(c) ते बॉम्बे असोसिएशनचे (१८५२) सह-संस्थापक होते आणि त्यांनी मुलींच्या शिक्षणास पाठिंबा दिला.",
+      options: ["(a) and (b) only", "(b) and (c) only", "(a) and (c) only", "All of the above"],
+      optionsMr: ["फक्त (a) आणि (b)", "फक्त (b) आणि (c)", "फक्त (a) आणि (c)", "वरील सर्व"],
       answer: 3,
-      explanation: "All four statements about G. G. Agarkar are correct.",
-      explanationMr: "गोपाळ गणेश आगरकर यांच्याबाबत चारही विधाने बरोबर आहेत."
+      explanation: "All three statements about Dr. Bhau Daji Lad are correct.",
+      explanationMr: "डॉ. भाऊ दाजी लाड यांच्याबाबत तिन्ही विधाने बरोबर आहेत."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who edited the English section of Agarkar's Sudharak (1888)?",
-      questionMr: "आगरकरांच्या 'सुधारक' (१८८८) या वृत्तपत्राच्या इंग्रजी विभागाचे संपादन कोणी केले?",
-      options: ["Lokmanya Tilak", "Gopal Krishna Gokhale", "Justice M. G. Ranade", "Vishnushastri Chiplunkar"],
-      optionsMr: ["लोकमान्य टिळक", "गोपाळ कृष्ण गोखले", "न्यायमूर्ती म. गो. रानडे", "विष्णुशास्त्री चिपळूणकर"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Who was the first president of the Bombay Association (1852) and is called the 'Maker of Modern Bombay'?",
+      questionMr: "बॉम्बे असोसिएशनचे (१८५२) पहिले अध्यक्ष कोण होते आणि कोणाला 'आधुनिक मुंबईचे शिल्पकार' म्हटले जाते?",
+      options: ["Bhau Daji Lad", "Jagannath (Nana) Shankarshet", "Dadabhai Naoroji", "Pherozeshah Mehta"],
+      optionsMr: ["भाऊ दाजी लाड", "जगन्नाथ (नाना) शंकरशेट", "दादाभाई नौरोजी", "फिरोजशहा मेहता"],
       answer: 1,
-      explanation: "Gopal Krishna Gokhale edited the English section of Sudharak.",
-      explanationMr: "गोपाळ कृष्ण गोखले यांनी सुधारकच्या इंग्रजी विभागाचे संपादन केले."
+      explanation: "Jagannath (Nana) Shankarshet was the first president of the Bombay Association (1852) and is called the Maker of Modern Bombay.",
+      explanationMr: "जगन्नाथ (नाना) शंकरशेट हे बॉम्बे असोसिएशनचे पहिले अध्यक्ष होते."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who is known as the 'Shivaji of Marathi Language' and started Nibandhmala (1874)?",
-      questionMr: "'मराठी भाषेचे शिवाजी' म्हणून कोणाला ओळखले जाते, ज्यांनी १८७४ मध्ये 'निबंधमाला' सुरू केली?",
-      options: ["Gopal Ganesh Agarkar", "Vishnushastri Chiplunkar", "Bal Gangadhar Tilak", "Bal Shastri Jambhekar"],
-      optionsMr: ["गोपाळ गणेश आगरकर", "विष्णुशास्त्री चिपळूणकर", "बाळ गंगाधर टिळक", "बाळशास्त्री जांभेकर"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Which of the following statements about the Prarthana Samaj (1867) is NOT correct?",
+      questionMr: "प्रार्थना समाजाच्या (१८६७) तत्त्वांबाबत खालीलपैकी कोणते विधान अयोग्य आहे?",
+      options: ["It believed in one formless God and opposed caste and idolatry.", "It was inspired by Keshav Chandra Sen of the Brahmo Samaj.", "It formed a separate religious sect outside Hindu society.", "Its organ was Subodh Patrika and it ran an orphanage at Pandharpur."],
+      optionsMr: ["ईश्वर एक व निराकार असून जातिभेद आणि मूर्तिपूजेस विरोध केला.", "ब्राह्मो समाजाचे केशवचंद्र सेन यांच्या प्रेरणेतून स्थापना झाली.", "हिंदू समाजापासून वेगळा स्वतंत्र धर्मपंथ स्थापन केला.", "'सुबोध पत्रिका' हे मुखपत्र होते व पंढरपूर येथे अनाथालय चालवले."],
+      answer: 2,
+      explanation: "Prarthana Samaj stayed within Hindu society and did NOT form a separate sect outside Hinduism (classic MPSC PYQ trap).",
+      explanationMr: "प्रार्थना समाजाने हिंदू धर्मापासून वेगळा पंथ स्थापन केला नव्हता; तो हिंदू धर्माच्या चौकटीत राहून सुधारणा करत होता."
+    },
+    {
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Who edited the Marathi section of Indu Prakash and founded the Vidhava Vivahottejak Mandal (1865/66)?",
+      questionMr: "'इंदुप्रकाश'च्या मराठी विभागाचे संपादन कोणी केले आणि 'विधवा विवाहोत्तेजक मंडळ' (१८६५/६६) कोणी स्थापन केले?",
+      options: ["Justice M. G. Ranade", "Vishnushastri Pandit", "D. K. Karve", "G. G. Agarkar"],
+      optionsMr: ["न्यायमूर्ती म. गो. रानडे", "विष्णुशास्त्री पंडित", "धोंडो केशव कर्वे", "गोपाळ गणेश आगरकर"],
       answer: 1,
-      explanation: "Vishnushastri Chiplunkar (1850–1882) started Nibandhmala (1874) and is called the Shivaji of Marathi language.",
-      explanationMr: "विष्णुशास्त्री चिपळूणकर यांना 'मराठी भाषेचे शिवाजी' म्हणतात; त्यांनी १८७४ मध्ये निबंधमाला सुरू केली."
+      explanation: "Vishnushastri Pandit edited the Marathi section of Indu Prakash, founded Vidhava Vivahottejak Mandal, and married a widow in 1875.",
+      explanationMr: "विष्णुशास्त्री पंडित यांनी इंदुप्रकाशचे संपादन केले व १८७५ मध्ये स्वतः विधवा विवाह केला."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Arrange the following institutions founded by the Pune circle in chronological order:\n(a) New English School, Pune\n(b) Fergusson College, Pune\n(c) Deccan Education Society\n(d) Kesari and Mahratta",
-      questionMr: "पुण्यातील सुधारक/राष्ट्रवादी गटाने स्थापन केलेल्या संस्था कालानुक्रमे लावा:\n(a) न्यू इंग्लिश स्कूल, पुणे\n(b) फर्ग्युसन कॉलेज, पुणे\n(c) डेक्कन एज्युकेशन सोसायटी\n(d) केसरी आणि मराठा",
-      options: ["a, d, c, b", "a, c, d, b", "d, a, c, b", "a, b, c, d"],
-      optionsMr: ["a, d, c, b", "a, c, d, b", "d, a, c, b", "a, b, c, d"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Who wrote Sukhdayak Rajyaprakarni Nibandh (1867), an early socialist-style tract, and Vedokta Dharmaprakash?",
+      questionMr: "'सुखदायक राज्यप्रकरणी निबंध' (१८६७) आणि 'वेदोक्त धर्मप्रकाश' हे ग्रंथ कोणी लिहिले?",
+      options: ["Vishnubuva Brahmachari", "Vishnushastri Pandit", "Dadoba Pandurang", "Lokhitwadi"],
+      optionsMr: ["विष्णुबुवा ब्रह्मचारी", "विष्णुशास्त्री पंडित", "दादोबा पांडुरंग", "लोकहितवादी"],
       answer: 0,
-      explanation: "New English School (1880), Kesari/Mahratta (1881), Deccan Education Society (1884), Fergusson College (1885).",
-      explanationMr: "न्यू इंग्लिश स्कूल (१८८०), केसरी/मराठा (१८८१), डेक्कन एज्युकेशन सोसायटी (१८८४), फर्ग्युसन कॉलेज (१८८५)."
+      explanation: "Vishnubuva Brahmachari (Vishnu Bhikaji Gokhale) wrote both works.",
+      explanationMr: "विष्णुबुवा ब्रह्मचारी (विष्णू भिकाजी गोखले) यांनी हे ग्रंथ लिहिले."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Which of the following statements about Lokmanya Bal Gangadhar Tilak are correct?\n(a) He started Kesari (Marathi) and Mahratta (English) in 1881.\n(b) He started public Ganeshotsav (1893) and Shivjayanti (1895/96).\n(c) He supported the Age of Consent Bill (1891).\n(d) He wrote Gita Rahasya in Mandalay jail (1908–1914).",
-      questionMr: "लोकमान्य बाळ गंगाधर टिळक यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी १८८१ मध्ये 'केसरी' (मराठी) आणि 'मराठा' (इंग्रजी) सुरू केले.\n(b) त्यांनी सार्वजनिक गणेशोत्सव (१८९३) आणि शिवजयंती उत्सव (१८९५/९६) सुरू केले.\n(c) त्यांनी १८९१ च्या संमती वय विधेयकास पाठिंबा दिला.\n(d) त्यांनी मंडालेच्या तुरुंगात (१९०८–१९१४) 'गीतारहस्य' हा ग्रंथ लिहिला.",
-      options: ["(a), (b) and (d) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a), (b) आणि (d)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
-      answer: 0,
-      explanation: "Tilak opposed the Age of Consent Bill (1891).",
-      explanationMr: "टिळकांनी १८९१ च्या संमती वय विधेयकास विरोध केला होता."
-    },
-    {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who called Lokmanya Tilak the 'Father of Indian Unrest'?",
-      questionMr: "लोकमान्य टिळक यांना 'भारतीय असंतोषाचे जनक' असे कोणी संबोधले?",
-      options: ["Mahatma Gandhi", "Valentine Chirol", "Lord Curzon", "Gopal Krishna Gokhale"],
-      optionsMr: ["महात्मा गांधी", "व्हॅलेंटाईन चिरोल", "लॉर्ड कर्झन", "गोपाळ कृष्ण गोखले"],
-      answer: 1,
-      explanation: "British journalist Valentine Chirol called Tilak the Father of Indian Unrest.",
-      explanationMr: "ब्रिटिश पत्रकार व्हॅलेंटाईन चिरोल याने टिळकांना 'भारतीय असंतोषाचे जनक' म्हटले."
-    },
-    {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Select the correct statements about Gopal Krishna Gokhale:\n(a) He founded the Servants of India Society on 12 June 1905 in Pune; its paper was Hitavada (1911).\n(b) He was President of the INC Benares session (1905).\n(c) He was the political guru of Mahatma Gandhi.\n(d) He became a member of the Imperial (Central) Legislative Council in 1900.",
-      questionMr: "गोपाळ कृष्ण गोखले यांच्याबाबत योग्य विधाने निवडा:\n(a) त्यांनी १२ जून १९०५ रोजी पुण्यात 'भारत सेवक समाज' (Servants of India Society) स्थापन केला; 'हितवाद' (१९११) हे त्यांचे वृत्तपत्र होते.\n(b) ते १९०५ च्या बनारस काँग्रेस अधिवेशनाचे अध्यक्ष होते.\n(c) ते महात्मा गांधींचे राजकीय गुरू होते.\n(d) ते १९०० मध्ये केंद्रीय कायदेमंडळाचे सदस्य झाले.",
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Which of the following organisations were founded or co-founded by Justice Mahadev Govind Ranade?\n(a) Poona Sarvajanik Sabha (1870)\n(b) Indian National Social Conference (1887)\n(c) Deccan Sabha (1896)\n(d) Satyashodhak Samaj (1873)",
+      questionMr: "न्यायमूर्ती महादेव गोविंद रानडे यांनी खालीलपैकी कोणत्या संस्थांची स्थापना/सह-स्थापना केली?\n(a) पुणे सार्वजनिक सभा (१८७०)\n(b) इंडियन नॅशनल सोशल कॉन्फरन्स (१८८७)\n(c) डेक्कन सभा (१८९६)\n(d) सत्यशोधक समाज (१८७३)",
       options: ["(a), (b) and (c) only", "(a) and (b) only", "(b), (c) and (d) only", "All of the above"],
       optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (a) आणि (b)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
       answer: 0,
-      explanation: "MPSC June 2026 PYQ trap: Gokhale entered the Imperial (Central) Legislative Council in 1902, not 1900.",
-      explanationMr: "MPSC जून २०२६ PYQ: गोखले १९०२ मध्ये केंद्रीय कायदेमंडळाचे सदस्य झाले, १९०० मध्ये नाही."
+      explanation: "Satyashodhak Samaj (1873) was founded by Mahatma Jotiba Phule, not Ranade.",
+      explanationMr: "सत्यशोधक समाजाची (१८७३) स्थापना महात्मा जोतीराव फुले यांनी केली होती."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who attended the Delhi Durbar of 1877 dressed in khadi, marking an early start to the Swadeshi movement, and co-founded the Poona Sarvajanik Sabha (1870)?",
-      questionMr: "१८७७ च्या दिल्ली दरबारात खादीचा पोशाख परिधान करून स्वदेशी चळवळीची मुहूर्तमेढ कोणी रोवली व पुणे सार्वजनिक सभेची (१८७०) सह-स्थापना केली?",
-      options: ["Ganesh Vasudev Joshi (Sarvajanik Kaka)", "Sitaram Hari Chiplunkar", "Justice K. T. Telang", "Gopal Krishna Gokhale"],
-      optionsMr: ["गणेश वासुदेव जोशी (सार्वजनिक काका)", "सीताराम हरी चिपळूणकर", "न्यायमूर्ती का. त्र्यं. तेलंग", "गोपाळ कृष्ण गोखले"],
-      answer: 0,
-      explanation: "MPSC 2023 PYQ: Ganesh Vasudev Joshi (Sarvajanik Kaka) attended the 1877 Delhi Durbar in khadi.",
-      explanationMr: "MPSC २०२३ PYQ: गणेश वासुदेव जोशी (सार्वजनिक काका) खादीचे कपडे घालून दिल्ली दरबारास उपस्थित होते."
-    },
-    {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who started the Samaj Swasthya magazine (1927) and was a pioneer of family planning and sex education in India?",
-      questionMr: "'समाजस्वास्थ्य' हे मासिक (१९२७) कोणी सुरू केले, ज्यांना भारतातील संततीनियमन व लैंगिक शिक्षणाचे प्रणेते मानले जाते?",
-      options: ["Maharshi D. K. Karve", "Raghunath Dhondo Karve", "Gopal Ganesh Agarkar", "N. G. Chandavarkar"],
-      optionsMr: ["महर्षी धों. के. कर्वे", "रघुनाथ धोंडो कर्वे", "गोपाळ गणेश आगरकर", "ना. ग. चंदावरकर"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Identify the reformer:\n• Born at Niphad (Nashik).\n• Among the first graduates of Bombay University; Judge of Bombay High Court.\n• Wrote Rise of the Maratha Power (1900) and Essays on Indian Economics.\n• Political guru of Gopal Krishna Gokhale.",
+      questionMr: "व्यक्ती ओळखा:\n• जन्म निफाड (नाशिक).\n• मुंबई विद्यापीठाच्या पहिल्या पदवीधरांपैकी एक; मुंबई उच्च न्यायालयाचे न्यायाधीश.\n• 'राईज ऑफ द मराठा पॉवर' (१९००) आणि 'एसेज ऑन इंडियन इकॉनॉमिक्स' हे ग्रंथ लिहिले.\n• गोपाळ कृष्ण गोखले यांचे राजकीय गुरू.",
+      options: ["K. T. Telang", "M. G. Ranade", "R. G. Bhandarkar", "G. V. Joshi"],
+      optionsMr: ["का. त्र्यं. तेलंग", "म. गो. रानडे", "रा. गो. भांडारकर", "ग. वा. जोशी"],
       answer: 1,
-      explanation: "Raghunath Dhondo Karve (son of Maharshi Karve) started Samaj Swasthya in 1927.",
-      explanationMr: "महर्षी कर्वे यांचे पुत्र रघुनाथ धोंडो कर्वे यांनी १९२७ मध्ये 'समाजस्वास्थ्य' सुरू केले."
+      explanation: "Justice Mahadev Govind Ranade (1842–1901).",
+      explanationMr: "न्यायमूर्ती महादेव गोविंद रानडे (१८४२–१९०१)."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Where did Lokmanya Tilak establish the Home Rule League in April 1916?",
-      questionMr: "एप्रिल १९१६ मध्ये लोकमान्य टिळकांनी होमरूल लीगची स्थापना कोठे केली?",
-      options: ["Pune", "Bombay", "Belgaum", "Satara"],
-      optionsMr: ["पुणे", "मुंबई", "बेळगाव", "सातारा"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "The Bhandarkar Oriental Research Institute, Pune (1917) is named after which Prarthana Samaj leader?",
+      questionMr: "पुण्यातील भांडारकर प्राच्यविद्या संशोधन मंदिर (१९१७) हे कोणत्या प्रार्थना समाजाच्या नेत्याच्या नावावर आहे?",
+      options: ["Ramkrishna Gopal Bhandarkar", "Narayan Ganesh Chandavarkar", "Atmaram Pandurang", "Vaman Abaji Modak"],
+      optionsMr: ["रामकृष्ण गोपाळ भांडारकर", "नारायण गणेश चंदावरकर", "आत्माराम पांडुरंग", "वामन आबाजी मोडक"],
+      answer: 0,
+      explanation: "Ramkrishna Gopal Bhandarkar (1837–1925).",
+      explanationMr: "डॉ. रामकृष्ण गोपाळ भांडारकर (१८३७–१९२५)."
+    },
+    {
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Arrange the following newspapers/periodicals in chronological order:\n(a) Prabhakar\n(b) Darpan\n(c) Nibandhmala\n(d) Digdarshan",
+      questionMr: "पुढील वृत्तपत्रे/नियतकालिके कालानुक्रमे लावा:\n(a) प्रभाकर\n(b) दर्पण\n(c) निबंधमाला\n(d) दिग्दर्शन",
+      options: ["b, d, a, c", "b, a, d, c", "d, b, a, c", "a, b, d, c"],
+      optionsMr: ["b, d, a, c", "b, a, d, c", "d, b, a, c", "a, b, d, c"],
+      answer: 0,
+      explanation: "Darpan (1832), Digdarshan (1840), Prabhakar (1841), Nibandhmala (1874).",
+      explanationMr: "दर्पण (१८३२), दिग्दर्शन (१८४०), प्रभाकर (१८४१), निबंधमाला (१८७४)."
+    },
+    {
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Who among the following wrote Dharma Vivechan?",
+      questionMr: "'धर्मविवेचन' हा ग्रंथ खालीलपैकी कोणी लिहिला?",
+      options: ["Atmaram Pandurang", "Dadoba Pandurang", "Bhau Mahajan", "Lokhitwadi"],
+      optionsMr: ["आत्माराम पांडुरंग", "दादोबा पांडुरंग", "भाऊ महाजन", "लोकहितवादी"],
+      answer: 1,
+      explanation: "Dadoba Pandurang Tarkhadkar wrote Dharma Vivechan.",
+      explanationMr: "दादोबा पांडुरंग तर्खडकर यांनी 'धर्मविवेचन' लिहिले."
+    },
+    {
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "Which social reformer was criticised for marrying a child bride (Ramabai) after his first wife's death instead of a widow?",
+      questionMr: "पहिल्या पत्नीच्या निधनानंतर विधवेशी विवाह न करता बालवधूशी (रमाबाई) विवाह केल्याबद्दल कोणत्या समाजसुधारकावर टीका झाली होती?",
+      options: ["D. K. Karve", "Vishnushastri Pandit", "Justice M. G. Ranade", "G. G. Agarkar"],
+      optionsMr: ["धोंडो केशव कर्वे", "विष्णुशास्त्री पंडित", "न्यायमूर्ती म. गो. रानडे", "गोपाळ गणेश आगरकर"],
       answer: 2,
-      explanation: "Tilak established his Home Rule League in April 1916 at Belgaum.",
-      explanationMr: "एप्रिल १९१६ मध्ये बेळगाव येथे टिळकांनी होमरूल लीगची स्थापना केली."
+      explanation: "Justice M. G. Ranade married child bride Ramabai; D. K. Karve and Vishnushastri Pandit married widows.",
+      explanationMr: "न्यायमूर्ती म. गो. रानडे यांनी बालवधूशी विवाह केला; तर कर्वे व विष्णुशास्त्री पंडित यांनी विधवा विवाह केला होता."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Which of the following personalities were produced/trained by the Servants of India Society (Bharat Sevak Samaj)?\n(a) Srinivasa Shastri\n(b) Pandit Hridaynath Kunzru & Thakkar Bappa\n(c) N. M. Joshi & Kakasaheb Limaye\n(d) Vishnushastri Chiplunkar",
-      questionMr: "भारत सेवक समाजाने (Servants of India Society) खालीलपैकी कोणती थोर व्यक्तिमत्त्वे घडवली?\n(a) श्रीनिवास शास्त्री\n(b) पं. हृदयनाथ कुंझरू व ठक्कर बाप्पा\n(c) ना. म. जोशी व काकासाहेब लिमये\n(d) विष्णुशास्त्री चिपळूणकर",
-      options: ["(a) and (b) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a) आणि (b)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
+      section: "2: Early Reformers (18 Qs)",
+      sectionMr: "२: प्रारंभिक समाजसुधारक",
+      question: "In Bombay, who supported Governor John Malcolm in his efforts to abolish the practice of Sati?",
+      questionMr: "मुंबईत सतीची प्रथा बंद करण्याच्या गव्हर्नर जॉन माल्कम यांच्या प्रयत्नांना कोणी पाठिंबा दिला होता?",
+      options: ["Bal Shastri Jambhekar", "Jagannath (Nana) Shankarshet", "Bhau Daji Lad", "Bhau Mahajan"],
+      optionsMr: ["बाळशास्त्री जांभेकर", "जगन्नाथ (नाना) शंकरशेट", "भाऊ दाजी लाड", "भाऊ महाजन"],
       answer: 1,
-      explanation: "MPSC Group C 2022 PYQ: Chiplunkar died in 1882, long before the Society was founded (1905).",
-      explanationMr: "MPSC गट क २०२२ PYQ: चिपळूणकर यांचे निधन १८८२ मध्ये झाले होते (संस्था १९०५ मध्ये स्थापन झाली)."
+      explanation: "MPSC PYQ (2019): Nana Shankarshet supported John Malcolm's efforts to end Sati in Bombay.",
+      explanationMr: "MPSC PYQ (२०१९): नाना शंकरशेट यांनी सती प्रथा बंद करण्याच्या प्रयत्नांना पाठिंबा दिला."
     },
     {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who served as principal of Fergusson College from 1892 to 1895?",
-      questionMr: "१८९२ ते १८९५ या काळात फर्ग्युसन कॉलेजचे प्राचार्य म्हणून कोणी काम पाहिले?",
-      options: ["Vaman Shivram Apte", "Gopal Ganesh Agarkar", "Gopal Krishna Gokhale", "R. P. Paranjpye"],
-      optionsMr: ["वामन शिवराम आपटे", "गोपाळ गणेश आगरकर", "गोपाळ कृष्ण गोखले", "र. पु. परांजपे"],
-      answer: 1,
-      explanation: "Gopal Ganesh Agarkar served as principal of Fergusson College from 1892 until his death in 1895.",
-      explanationMr: "गोपाळ गणेश आगरकर १८९२ ते १८९५ या काळात फर्ग्युसन कॉलेजचे प्राचार्य होते."
-    },
-    {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Which of the following books were written by Lokmanya Tilak?\n(a) The Orion (1893)\n(b) The Arctic Home in the Vedas (1903)\n(c) Gita Rahasya\n(d) Rise of the Maratha Power",
-      questionMr: "खालीलपैकी कोणते ग्रंथ लोकमान्य टिळकांनी लिहिले आहेत?\n(a) द ओरायन (१८९३)\n(b) द आर्क्टिक होम इन द वेदाज (१९०३)\n(c) गीतारहस्य\n(d) राईज ऑफ द मराठा पॉवर",
-      options: ["(a), (b) and (c) only", "(a) and (c) only", "(b), (c) and (d) only", "All of the above"],
-      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (a) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
-      answer: 0,
-      explanation: "Rise of the Maratha Power (1900) was written by Justice M. G. Ranade.",
-      explanationMr: "'राईज ऑफ द मराठा पॉवर' हा ग्रंथ न्यायमूर्ती म. गो. रानडे यांनी लिहिला आहे."
-    },
-    {
-      section: "D: Pune Circle",
-      sectionMr: "ड: आगरकर, टिळक, गोखले व पुणे गट",
-      question: "Who among the following was a Prarthana Samaj leader, President of the INC Lahore session (1900), and President of the Depressed Classes Mission?",
-      questionMr: "खालीलपैकी कोण प्रार्थना समाजाचे नेते, लाहोर काँग्रेस अधिवेशनाचे (१९००) अध्यक्ष आणि डिप्रेस्ड क्लासेस मिशनचे अध्यक्ष होते?",
-      options: ["N. G. Chandavarkar", "R. G. Bhandarkar", "M. G. Ranade", "K. T. Telang"],
-      optionsMr: ["नारायण गणेश चंदावरकर", "रामकृष्ण गोपाळ भांडारकर", "महादेव गोविंद रानडे", "काशिनाथ त्र्यंबक तेलंग"],
-      answer: 0,
-      explanation: "N. G. Chandavarkar was a Prarthana Samaj leader, INC Lahore (1900) president, and president of the Depressed Classes Mission.",
-      explanationMr: "न्या. नारायण गणेश चंदावरकर हे प्रार्थना समाजाचे नेते व डिप्रेस्ड क्लासेस मिशनचे अध्यक्ष होते."
-    },
-
-    // Section E: Dr. B. R. Ambedkar & Maharshi V. R. Shinde (Q71 - Q85)
-    {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Match Dr. B. R. Ambedkar's newspapers with their starting years:\n(a) Mooknayak — (i) 1956\n(b) Bahishkrit Bharat — (ii) 1920\n(c) Janata — (iii) 1927\n(d) Prabuddha Bharat — (iv) 1930",
       questionMr: "डॉ. बाबासाहेब आंबेडकर यांची वृत्तपत्रे आणि त्यांच्या सुरुवातीचे वर्ष यांच्या जोड्या जुळवा:\n(a) मूकनायक — (i) १९५६\n(b) बहिष्कृत भारत — (ii) १९२०\n(c) जनता — (iii) १९२७\n(d) प्रबुद्ध भारत — (iv) १९३०",
       options: ["a-ii, b-iii, c-iv, d-i", "a-ii, b-iv, c-iii, d-i", "a-iii, b-ii, c-iv, d-i", "a-i, b-iii, c-iv, d-ii"],
@@ -803,8 +486,8 @@ window.MPSC_TESTS.push({
       explanationMr: "मूकनायक (१९२०), बहिष्कृत भारत (१९२७), जनता (१९३०), प्रबुद्ध भारत (१९५६)."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Match Dr. B. R. Ambedkar's organisations with their founding years:\n(a) Bahishkrit Hitakarini Sabha — (i) 1936\n(b) Independent Labour Party — (ii) 1924\n(c) Scheduled Castes Federation — (iii) 1945\n(d) People's Education Society — (iv) 1942",
       questionMr: "डॉ. आंबेडकर यांनी स्थापन केलेल्या संस्था आणि त्यांची स्थापना वर्षे यांच्या जोड्या जुळवा:\n(a) बहिष्कृत हितकारिणी सभा — (i) १९३६\n(b) स्वतंत्र मजूर पक्ष — (ii) १९२४\n(c) शेड्युल्ड कास्ट्स फेडरेशन — (iii) १९४५\n(d) पीपल्स एज्युकेशन सोसायटी — (iv) १९४२",
       options: ["a-ii, b-i, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-i, b-ii, c-iv, d-iii", "a-iii, b-i, c-iv, d-ii"],
@@ -814,8 +497,8 @@ window.MPSC_TESTS.push({
       explanationMr: "बहिष्कृत हितकारिणी सभा (१९२४), स्वतंत्र मजूर पक्ष (१९३६), शेड्युल्ड कास्ट्स फेडरेशन (१९४२), पीपल्स एज्युकेशन सोसायटी (१९४५)."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Arrange the following events in Dr. B. R. Ambedkar's life in chronological order:\n(a) Mahad Chavdar Tale Satyagraha\n(b) Manusmriti Dahan at Mahad\n(c) Kalaram Temple Entry Satyagraha, Nashik\n(d) Poona Pact with Mahatma Gandhi",
       questionMr: "डॉ. बाबासाहेब आंबेडकर यांच्या जीवनातील पुढील घटना कालानुक्रमे लावा:\n(a) महाड चवदार तळे सत्याग्रह\n(b) महाड येथे मनुस्मृती दहन\n(c) काळाराम मंदिर प्रवेश सत्याग्रह, नाशिक\n(d) महात्मा गांधींसोबत पुणे करार",
       options: ["a, b, c, d", "b, a, c, d", "a, c, b, d", "a, b, d, c"],
@@ -825,8 +508,8 @@ window.MPSC_TESTS.push({
       explanationMr: "चवदार तळे (२० मार्च १९२७), मनुस्मृती दहन (२५ डिसेंबर १९२७), काळाराम मंदिर (२ मार्च १९३०), पुणे करार (२४ सप्टेंबर १९३२)."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Which organisation had the motto 'Educate, Agitate, Organise'?",
       questionMr: "'शिका, संघटित व्हा आणि संघर्ष करा' (Educate, Agitate, Organise) हे ब्रीदवाक्य कोणत्या संस्थेचे होते?",
       options: ["Samaj Samata Sangh", "Bahishkrit Hitakarini Sabha", "Independent Labour Party", "People's Education Society"],
@@ -836,8 +519,8 @@ window.MPSC_TESTS.push({
       explanationMr: "बहिष्कृत हितकारिणी सभा (स्थापना: २० जुलै १९२४)."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "When and where did Dr. B. R. Ambedkar make the declaration to leave Hinduism ('I was born a Hindu, but I will not die a Hindu')?",
       questionMr: "डॉ. आंबेडकरांनी 'मी हिंदू म्हणून जन्मलो असलो तरी हिंदू म्हणून मरणार नाही' ही धर्मांतराची घोषणा केव्हा व कोठे केली?",
       options: ["13 October 1935, Yeola (Nashik)", "14 October 1956, Nagpur", "25 December 1927, Mahad", "24 September 1932, Pune"],
@@ -847,8 +530,8 @@ window.MPSC_TESTS.push({
       explanationMr: "१३ ऑक्टोबर १९३५ रोजी येवला (जि. नाशिक) येथे ही ऐतिहासिक घोषणा करण्यात आली."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Which of the following books were written by Dr. B. R. Ambedkar?\n(a) The Problem of the Rupee (1923)\n(b) Annihilation of Caste (1936)\n(c) Who Were the Shudras (1946)\n(d) Thoughts on Linguistic States (1955)",
       questionMr: "डॉ. बाबासाहेब आंबेडकर यांनी खालीलपैकी कोणते ग्रंथ लिहिले आहेत?\n(a) द प्रॉब्लेम ऑफ द रुपी (१९२३)\n(b) अॅनिहिलेशन ऑफ कास्ट (१९३६)\n(c) हू वेअर द शूद्राज (१९४६)\n(d) थॉट्स ऑन लिंग्विस्टिक स्टेट्स (१९५५)",
       options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (b) only", "All of the above"],
@@ -858,8 +541,8 @@ window.MPSC_TESTS.push({
       explanationMr: "वरील चारही ग्रंथ डॉ. बाबासाहेब आंबेडकर यांनी लिहिले आहेत."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "In 1937, Dr. B. R. Ambedkar introduced a bill in the Bombay Legislative Assembly for the abolition of which agrarian system?",
       questionMr: "१९३७ मध्ये डॉ. बाबासाहेब आंबेडकर यांनी मुंबई विधिमंडळात कोणती पद्धत नष्ट करण्यासाठी विधेयक मांडले?",
       options: ["Ryotwari system", "Khoti system", "Mahalwari system", "Balutedari system"],
@@ -869,8 +552,8 @@ window.MPSC_TESTS.push({
       explanationMr: "कोकणातील अन्यायकारक खोती पद्धत नष्ट करण्यासाठी त्यांनी १९३७ मध्ये विधेयक मांडले."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Over which bill did Dr. B. R. Ambedkar resign as India's first Law Minister in 1951?",
       questionMr: "१९५१ मध्ये डॉ. आंबेडकर यांनी भारताच्या पहिल्या कायदामंत्री पदाचा राजीनामा कोणत्या विधेयकाच्या वादातून दिला?",
       options: ["Preventive Detention Bill", "Hindu Code Bill", "Zamindari Abolition Bill", "Linguistic States Bill"],
@@ -880,8 +563,8 @@ window.MPSC_TESTS.push({
       explanationMr: "हिंदू कोड बिलावरून झालेल्या मतभेदांमुळे त्यांनी १९५१ मध्ये मंत्रिपदाचा राजीनामा दिला."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Which of the following statements about Maharshi Vitthal Ramji Shinde are correct?\n(a) He was born at Jamkhandi (now Karnataka) and studied comparative religion at Oxford.\n(b) He founded the Depressed Classes Mission (Bharatiya Nirashrit Sahayakari Mandali) on 18 October 1906 in Bombay.\n(c) He wrote Bharatiya Asprushyatecha Prashna (1933).\n(d) He founded the Bahujan Paksha in 1920.",
       questionMr: "महर्षी विठ्ठल रामजी शिंदे यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचा जन्म जमखंडी (सध्या कर्नाटक) येथे झाला व त्यांनी ऑक्सफर्ड येथे तौलनिक धर्मशास्त्राचा अभ्यास केला.\n(b) त्यांनी १८ ऑक्टोबर १९०६ रोजी मुंबईत 'डिप्रेस्ड क्लासेस मिशन' (भारतीय निराश्रित सहाय्यकारी मंडळी) स्थापन केले.\n(c) त्यांनी 'भारतीय अस्पृश्यतेचा प्रश्न' (१९३३) हा ग्रंथ लिहिला.\n(d) त्यांनी १९२० मध्ये बहुजन पक्षाची स्थापना केली.",
       options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
@@ -891,8 +574,8 @@ window.MPSC_TESTS.push({
       explanationMr: "महर्षी वि. रा. शिंदे यांच्याबाबत चारही विधाने बरोबर आहेत."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "In which of the following temple entry satyagrahas did Maharshi V. R. Shinde participate?\n(a) Parvati temple satyagraha\n(b) Wai Ganapati temple satyagraha\n(c) Vaikom temple satyagraha",
       questionMr: "महर्षी विठ्ठल रामजी शिंदे यांनी खालीलपैकी कोणत्या मंदिर प्रवेश सत्याग्रहांमध्ये सहभाग घेतला होता?\n(a) पर्वती मंदिर सत्याग्रह\n(b) वाई गणपती मंदिर सत्याग्रह\n(c) वायकोम मंदिर सत्याग्रह",
       options: ["(a) and (b) only", "(b) and (c) only", "(a) and (c) only", "All of the above"],
@@ -902,8 +585,8 @@ window.MPSC_TESTS.push({
       explanationMr: "MPSC गट क PYQ (२०१९): वि. रा. शिंदे यांनी पर्वती, वाई गणपती व वायकोम या तिन्ही सत्याग्रहांत सहभाग घेतला होता."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Which newspaper was the organ of the Samaj Samata Sangh (1927)?",
       questionMr: "समाज समता संघाचे (१९२७) मुखपत्र कोणते वृत्तपत्र होते?",
       options: ["Mooknayak", "Samata", "Janata", "Prabuddha Bharat"],
@@ -913,8 +596,8 @@ window.MPSC_TESTS.push({
       explanationMr: "'समता' (१९२८) हे समाज समता संघाचे मुखपत्र होते."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Which colleges were established by Dr. B. R. Ambedkar's People's Education Society (1945)?",
       questionMr: "डॉ. आंबेडकर यांच्या पीपल्स एज्युकेशन सोसायटीने (१९४५) कोणती महाविद्यालये सुरू केली?",
       options: ["Siddharth College (1946) and Milind College, Aurangabad (1950)", "Fergusson College and Willingdon College", "Elphinstone College and Wilson College", "Chhatrapati Shahu College and Rajaram College"],
@@ -924,8 +607,8 @@ window.MPSC_TESTS.push({
       explanationMr: "मुंबईत सिद्धार्थ कॉलेज (१९४६) व औरंगाबाद येथे मिलिंद कॉलेज (१९५०) स्थापन केले."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "Who financially supported Dr. B. R. Ambedkar's Mooknayak (1920)?",
       questionMr: "डॉ. आंबेडकरांच्या 'मूकनायक' (१९२०) या पाक्षिकाला कोणी आर्थिक मदत केली होती?",
       options: ["Sayajirao Gaekwad III", "Rajarshi Shahu Maharaj", "Maharshi V. R. Shinde", "Karmaveer Bhaurao Patil"],
@@ -935,8 +618,8 @@ window.MPSC_TESTS.push({
       explanationMr: "राजर्षी शाहू महाराजांनी मूकनायकसाठी २५०० रुपयांची आर्थिक मदत केली होती."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "When did Dr. B. R. Ambedkar embrace Buddhism (Dhamma Diksha) at Deekshabhoomi, Nagpur?",
       questionMr: "डॉ. बाबासाहेब आंबेडकर यांनी नागपूर येथील दीक्षाभूमीवर बौद्ध धम्माची दीक्षा केव्हा घेतली?",
       options: ["14 October 1956", "6 December 1956", "14 April 1956", "25 December 1955"],
@@ -946,8 +629,8 @@ window.MPSC_TESTS.push({
       explanationMr: "१४ ऑक्टोबर १९५६ रोजी नागपूरच्या दीक्षाभूमीवर धम्मदीक्षा घेतली."
     },
     {
-      section: "E: Ambedkar & V. R. Shinde",
-      sectionMr: "इ: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
+      section: "3: Ambedkar & V. R. Shinde (15 Qs)",
+      sectionMr: "३: डॉ. आंबेडकर व महर्षी वि. रा. शिंदे",
       question: "In which year was Dr. B. R. Ambedkar posthumously awarded the Bharat Ratna?",
       questionMr: "डॉ. बाबासाहेब आंबेडकर यांना मरणोत्तर 'भारतरत्न' पुरस्कार कोणत्या वर्षी देण्यात आला?",
       options: ["1958", "1988", "1990", "1992"],
@@ -956,11 +639,9 @@ window.MPSC_TESTS.push({
       explanation: "Dr. B. R. Ambedkar was awarded the Bharat Ratna posthumously in 1990.",
       explanationMr: "१९९० मध्ये डॉ. बाबासाहेब आंबेडकरांना मरणोत्तर भारतरत्न प्रदान करण्यात आला."
     },
-
-    // Section F: 20th-Century Education Pioneers & Saint-Reformers (Q86 - Q100)
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Match the following reformers with their birthplaces:\n(a) Karmaveer Bhaurao Patil — (i) Shendgaon (Amravati)\n(b) Sant Gadge Baba — (ii) Yawali (Amravati)\n(c) Rashtrasant Tukdoji Maharaj — (iii) Kumbhoj (Kolhapur)\n(d) Dr. Panjabrao Deshmukh — (iv) Papal (Amravati)",
       questionMr: "पुढील समाजसुधारक आणि त्यांची जन्मस्थळे यांच्या योग्य जोड्या जुळवा:\n(a) कर्मवीर भाऊराव पाटील — (i) शेंडगाव (अमरावती)\n(b) संत गाडगेबाबा — (ii) यावली (अमरावती)\n(c) राष्ट्रसंत तुकडोजी महाराज — (iii) कुंभोज (कोल्हापूर)\n(d) डॉ. पंजाबराव देशमुख — (iv) पापळ (अमरावती)",
       options: ["a-iii, b-i, c-ii, d-iv", "a-i, b-iii, c-ii, d-iv", "a-iii, b-ii, c-i, d-iv", "a-iv, b-i, c-ii, d-iii"],
@@ -970,8 +651,8 @@ window.MPSC_TESTS.push({
       explanationMr: "भाऊराव पाटील (कुंभोज), गाडगेबाबा (शेंडगाव), तुकडोजी महाराज (यावली), पंजाबराव देशमुख (पापळ)."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Where and when did Karmaveer Bhaurao Patil establish the Rayat Shikshan Sanstha?",
       questionMr: "कर्मवीर भाऊराव पाटील यांनी 'रयत शिक्षण संस्थे'ची स्थापना केव्हा व कोठे केली?",
       options: ["4 October 1919, Kale (Karad taluka, Satara)", "1924, Satara", "1919, Kolhapur", "1932, Amravati"],
@@ -981,8 +662,8 @@ window.MPSC_TESTS.push({
       explanationMr: "४ ऑक्टोबर १९१९ रोजी काले (ता. कराड, जि. सातारा) येथे स्थापना झाली; नंतर मुख्यालय साताऱ्यास हलवले."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Whose motto was 'Kamva ani Shika' (Earn and Learn)?",
       questionMr: "'कमवा आणि शिका' ही स्वावलंबी शिक्षणाची योजना कोणी सुरू केली?",
       options: ["Dr. Panjabrao Deshmukh", "Karmaveer Bhaurao Patil", "Maharshi D. K. Karve", "Sane Guruji"],
@@ -992,8 +673,8 @@ window.MPSC_TESTS.push({
       explanationMr: "कर्मवीर भाऊराव पाटील (MPSC गट क २०२२ PYQ)."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which of the following statements about Sant Gadge Baba are correct?\n(a) His real name was Debuji Zingraji Janorkar.\n(b) He taught cleanliness, anti-superstition, and anti-untouchability through kirtans with a broom and an earthen pot (gadga).\n(c) He founded the Gadge Maharaj Mission (1952).\n(d) Maharashtra's Sant Gadge Baba Gram Swachhata Abhiyan (2000–01) and Amravati University are named after him.",
       questionMr: "संत गाडगेबाबा यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचे मूळ नाव डेबूजी झिंगराजी जानोरकर होते.\n(b) हातात झाडू व डोक्यावर गाडगे घेऊन कीर्तनातून त्यांनी स्वच्छता, अंधश्रद्धा निर्मूलन व अस्पृश्यता निवारणाचा उपदेश केला.\n(c) त्यांनी १९५२ मध्ये गाडगे महाराज मिशनची स्थापना केली.\n(d) 'संत गाडगेबाबा ग्रामस्वच्छता अभियान' (२०००–०१) आणि अमरावती विद्यापीठास त्यांचे नाव दिले आहे.",
       options: ["(a) and (b) only", "(b), (c) and (d) only", "(a), (c) and (d) only", "All of the above"],
@@ -1003,8 +684,8 @@ window.MPSC_TESTS.push({
       explanationMr: "संत गाडगेबाबा यांच्याबाबत चारही विधाने बरोबर आहेत."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Who wrote Gramgita, advocating ideal village development through self-help, and founded the Gurukunj Ashram at Mozari (Amravati)?",
       questionMr: "स्वावलंबनातून आदर्श ग्रामविकासाचा संदेश देणारी 'ग्रामगीता' कोणी लिहिली आणि मोझरी (अमरावती) येथे गुरुकुंज आश्रम कोणी स्थापन केला?",
       options: ["Sant Gadge Baba", "Rashtrasant Tukdoji Maharaj", "Sane Guruji", "Acharya Vinoba Bhave"],
@@ -1014,8 +695,8 @@ window.MPSC_TESTS.push({
       explanationMr: "राष्ट्रसंत तुकडोजी महाराज (माणिक बंडोजी इंगळे) यांनी ग्रामगीता लिहिली व मोझरी येथे गुरुकुंज आश्रम स्थापला."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Who conferred the title 'Rashtrasant' upon Tukdoji Maharaj?",
       questionMr: "तुकडोजी महाराजांना 'राष्ट्रसंत' ही पदवी कोणी दिली?",
       options: ["Mahatma Gandhi", "President Dr. Rajendra Prasad", "Pandit Jawaharlal Nehru", "Rajarshi Shahu Maharaj"],
@@ -1025,8 +706,8 @@ window.MPSC_TESTS.push({
       explanationMr: "भारताचे पहिले राष्ट्रपती डॉ. राजेंद्र प्रसाद यांनी तुकडोजी महाराजांना 'राष्ट्रसंत' ही पदवी दिली."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which of the following statements about Dr. Panjabrao (Bhausaheb) Deshmukh are correct?\n(a) He founded the Shri Shivaji Education Society, Amravati (1932).\n(b) He led the Ambadevi temple entry satyagraha at Amravati (1927) for untouchables.\n(c) He was the first Union Agriculture Minister of India and founded Bharat Krishak Samaj (1955).",
       questionMr: "डॉ. पंजाबराव (भाऊसाहेब) देशमुख यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी १९३२ मध्ये अमरावती येथे 'श्री शिवाजी शिक्षण संस्था' स्थापन केली.\n(b) त्यांनी १९२७ मध्ये अमरावती येथील अंबादेवी मंदिर प्रवेश सत्याग्रहाचे नेतृत्व केले.\n(c) ते भारताचे पहिले केंद्रीय कृषिमंत्री होते व त्यांनी भारत कृषक समाजाची (१९५५) स्थापना केली.",
       options: ["(a) and (b) only", "(b) and (c) only", "(a) and (c) only", "All of the above"],
@@ -1036,8 +717,8 @@ window.MPSC_TESTS.push({
       explanationMr: "डॉ. पंजाबराव देशमुख यांच्याबाबत तिन्ही विधाने बरोबर आहेत."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Who led the Pandharpur Vitthal temple entry satyagraha for untouchables in May 1947?",
       questionMr: "मे १९४७ मध्ये अस्पृश्यांसाठी पंढरपूर विठ्ठल मंदिर प्रवेश सत्याग्रहाचे (उपोषणाचे) नेतृत्व कोणी केले?",
       options: ["Dr. B. R. Ambedkar", "Sane Guruji (Pandurang Sadashiv Sane)", "Maharshi V. R. Shinde", "Dr. Panjabrao Deshmukh"],
@@ -1047,8 +728,8 @@ window.MPSC_TESTS.push({
       explanationMr: "मे १९४७ मध्ये साने गुरुजींनी पंढरपूर विठ्ठल मंदिर प्रवेशासाठी उपोषण केले होते."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which periodicals/works are associated with Sane Guruji?\n(a) Shyamchi Aai\n(b) Weekly Sadhana (1948)\n(c) Song 'Khara to ekachi dharma'",
       questionMr: "साने गुरुजी यांच्याशी संबंधित साहित्य/नियतकालिके कोणती आहेत?\n(a) श्यामची आई\n(b) साधना साप्ताहिक (१९४८)\n(c) 'खरा तो एकची धर्म' हे गीत",
       options: ["(a) and (b) only", "(b) and (c) only", "(a) and (c) only", "All of the above"],
@@ -1058,8 +739,8 @@ window.MPSC_TESTS.push({
       explanationMr: "तिन्ही साहित्यकृती/उपक्रम साने गुरुजींशी संबंधित आहेत."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Who wrote the famous novel Fakira and was a Lokshahir of the Samyukta Maharashtra movement?",
       questionMr: "'फकिरा' ही प्रसिद्ध कादंबरी कोणी लिहिली आणि जे संयुक्त महाराष्ट्र चळवळीतील लोकशाहीर होते?",
       options: ["Annabhau Sathe", "Shahir Amar Shaikh", "Sane Guruji", "Keshavrao Jedhe"],
@@ -1069,8 +750,8 @@ window.MPSC_TESTS.push({
       explanationMr: "लोकशाहीर अण्णाभाऊ साठे यांनी 'फकिरा' कादंबरी लिहिली."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which ruler introduced free and compulsory primary education in Baroda state in 1906 and provided a scholarship to Dr. B. R. Ambedkar?",
       questionMr: "१९०६ मध्ये बडोदा संस्थानात मोफत व सक्तीचे प्राथमिक शिक्षण कोणी सुरू केले आणि डॉ. आंबेडकरांना शिष्यवृत्ती दिली?",
       options: ["Rajarshi Shahu Maharaj", "Sayajirao Gaekwad III", "Chhatrapati Pratapsinh", "Tukojirao Holkar"],
@@ -1080,8 +761,8 @@ window.MPSC_TESTS.push({
       explanationMr: "बडोद्याचे महाराज सयाजीराव गायकवाड तिसरे."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which of the following universities is NOT correctly matched with the reformer it is named after?",
       questionMr: "खालीलपैकी कोणत्या विद्यापीठाची आणि समाजसुधारकाच्या नावाची जोडी चुकीची आहे?",
       options: ["Amravati University — Sant Gadge Baba", "Nagpur University — Rashtrasant Tukdoji Maharaj", "Akola Krishi Vidyapeeth — Dr. Panjabrao Deshmukh", "Pune University — Maharshi D. K. Karve"],
@@ -1091,8 +772,8 @@ window.MPSC_TESTS.push({
       explanationMr: "पुणे विद्यापीठाला २०१४ मध्ये 'सावित्रीबाई फुले पुणे विद्यापीठ' असे नाव देण्यात आले आहे."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which social reformer's wife, Laxmibai, pawned her mangalsutra to feed hostel boys of all castes?",
       questionMr: "सर्व जातींच्या वसतिगृहातील विद्यार्थ्यांच्या जेवणासाठी कोणाच्या पत्नी लक्ष्मीबाई यांनी आपले मंगळसूत्र गहाण ठेवले होते?",
       options: ["Karmaveer Bhaurao Patil", "Mahatma Jotiba Phule", "Maharshi D. K. Karve", "Dr. Panjabrao Deshmukh"],
@@ -1102,8 +783,8 @@ window.MPSC_TESTS.push({
       explanationMr: "कर्मवीर भाऊराव पाटील यांच्या पत्नी लक्ष्मीबाई पाटील."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Match the following 'Firsts' with the correct person/institution:\n(a) First caste-based reservation order (1902) — (i) Darpan (1832)\n(b) First Marathi newspaper — (ii) Shahu Maharaj, Kolhapur\n(c) First Union Agriculture Minister of India — (iii) Dr. B. R. Ambedkar\n(d) First Law Minister of India — (iv) Dr. Panjabrao Deshmukh",
       questionMr: "पुढील 'पहिले' मानकरी यांच्या योग्य जोड्या जुळवा:\n(a) पहिला मागासवर्गीय आरक्षण आदेश (१९०२) — (i) दर्पण (१८३२)\n(b) पहिले मराठी वृत्तपत्र — (ii) शाहू महाराज, कोल्हापूर\n(c) भारताचे पहिले केंद्रीय कृषिमंत्री — (iii) डॉ. बाबासाहेब आंबेडकर\n(d) भारताचे पहिले कायदामंत्री — (iv) डॉ. पंजाबराव देशमुख",
       options: ["a-ii, b-i, c-iv, d-iii", "a-i, b-ii, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-iii, b-i, c-iv, d-ii"],
@@ -1113,8 +794,8 @@ window.MPSC_TESTS.push({
       explanationMr: "आरक्षण (शाहू महाराज), पहिले मराठी वृत्तपत्र (दर्पण), पहिले कृषिमंत्री (पंजाबराव देशमुख), पहिले कायदामंत्री (आंबेडकर)."
     },
     {
-      section: "F: Education & Saint-Reformers",
-      sectionMr: "फ: शिक्षणप्रसारक व संत-सुधारक",
+      section: "4: Education & Saint-Reformers (15 Qs)",
+      sectionMr: "४: शिक्षणप्रसारक व संत-सुधारक",
       question: "Which of the following pairs of Reformer and Title is INCORRECT?",
       questionMr: "समाजसुधारक आणि त्यांना मिळालेली उपाधी यांची खालीलपैकी कोणती जोडी चुकीची आहे?",
       options: ["Bal Shastri Jambhekar — Father of Marathi Journalism", "N. M. Lokhande — Father of Trade Union Movement in India", "Gopal Hari Deshmukh — Sarvajanik Kaka", "Vishnushastri Chiplunkar — Shivaji of Marathi Language"],
@@ -1122,6 +803,314 @@ window.MPSC_TESTS.push({
       answer: 2,
       explanation: "Gopal Hari Deshmukh is Lokhitwadi; Ganesh Vasudev Joshi is Sarvajanik Kaka.",
       explanationMr: "गोपाळ हरी देशमुख यांना 'लोकहितवादी' तर गणेश वासुदेव जोशी यांना 'सार्वजनिक काका' म्हणतात."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Match the following reformers with their women's institutions/works:\n(a) Pandita Ramabai — (i) Seva Sadan (1909)\n(b) Ramabai Ranade — (ii) Sharada Sadan (1889) & Mukti Mission (1896/98)\n(c) D. K. Karve — (iii) Anath Balikashram (1896)\n(d) Savitribai Phule — (iv) Mahila Seva Mandal (1852)",
+      questionMr: "पुढील समाजसुधारक आणि त्यांनी स्त्रियांसाठी स्थापन केलेल्या संस्था यांच्या योग्य जोड्या जुळवा:\n(a) पंडिता रमाबाई — (i) सेवा सदन (१९०९)\n(b) रमाबाई रानडे — (ii) शारदा सदन (१८८९) व मुक्ती मिशन (१८९६/९८)\n(c) धोंडो केशव कर्वे — (iii) अनाथ बालिकाश्रम (१८९६)\n(d) सावित्रीबाई फुले — (iv) महिला सेवा मंडळ (१८५२)",
+      options: ["a-ii, b-i, c-iii, d-iv", "a-i, b-ii, c-iii, d-iv", "a-ii, b-iii, c-i, d-iv", "a-iv, b-i, c-iii, d-ii"],
+      optionsMr: ["a-ii, b-i, c-iii, d-iv", "a-i, b-ii, c-iii, d-iv", "a-ii, b-iii, c-i, d-iv", "a-iv, b-i, c-iii, d-ii"],
+      answer: 0,
+      explanation: "Pandita Ramabai (Sharada Sadan/Mukti Mission), Ramabai Ranade (Seva Sadan), D. K. Karve (Anath Balikashram), Savitribai Phule (Mahila Seva Mandal).",
+      explanationMr: "पंडिता रमाबाई (शारदा सदन/मुक्ती मिशन), रमाबाई रानडे (सेवा सदन), धों. के. कर्वे (अनाथ बालिकाश्रम), सावित्रीबाई फुले (महिला सेवा मंडळ)."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Which of the following statements about Maharshi Dhondo Keshav Karve are correct?\n(a) He married a widow, Godubai (renamed Anandibai), in 1893 and founded Vidhava Vivahottejak Mandali.\n(b) He founded Nishkam Karma Math in 1910 to train selfless workers.\n(c) He founded the Indian Women's University (1916) in Pune, inspired by Japan Women's University.\n(d) He was awarded the Bharat Ratna in 1958 on his 100th birthday.",
+      questionMr: "महर्षी धोंडो केशव कर्वे यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी १८९३ मध्ये गोदूबाई (आनंदीबाई) या विधवेशी विवाह केला व विधवा विवाहोत्तेजक मंडळी स्थापन केली.\n(b) निःस्वार्थी कार्यकर्ते घडवण्यासाठी त्यांनी १९१० मध्ये 'निष्काम कर्ममठ' स्थापन केला.\n(c) जपान महिला विद्यापीठाच्या प्रेरणेतून त्यांनी १९१६ मध्ये पुण्यात भारतातील पहिले महिला विद्यापीठ स्थापन केले.\n(d) १९५८ मध्ये त्यांच्या शंभराव्या वाढदिवशी त्यांना 'भारतरत्न' पुरस्कार प्रदान करण्यात आला.",
+      options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "फक्त (a) आणि (d)", "वरील सर्व"],
+      answer: 3,
+      explanation: "All four statements about Maharshi D. K. Karve are correct.",
+      explanationMr: "महर्षी धोंडो केशव कर्वे यांच्याबाबत चारही विधाने बरोबर आहेत."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Who was the first female student of Pandita Ramabai's Sharada Sadan, who later married Maharshi D. K. Karve?",
+      questionMr: "पंडिता रमाबाईंच्या 'शारदा सदन'ची पहिली विद्यार्थिनी कोण होती, जिने पुढे महर्षी धों. के. कर्वे यांच्याशी विवाह केला?",
+      options: ["Ramabai Ranade", "Anandibai (Baya) Karve", "Kashibai Kanitkar", "Rakhmabai"],
+      optionsMr: ["रमाबाई रानडे", "आनंदीबाई ऊर्फ बाया कर्वे", "काशीबाई कानिटकर", "रखमाबाई"],
+      answer: 1,
+      explanation: "MPSC PYQ (2019): Anandibai alias Baya Karve (formerly Godubai) was the first female student of Sharada Sadan.",
+      explanationMr: "MPSC PYQ (२०१९): आनंदीबाई ऊर्फ बाया कर्वे (पूर्वीच्या गोदूबाई) या शारदा सदनच्या पहिल्या विद्यार्थिनी होत्या."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Which of the following statements about Pandita Ramabai are correct?\n(a) She was born in Karnataka to Anant Shastri Dongre and was given the titles Pandita and Saraswati by Calcutta University scholars (1878).\n(b) She founded Arya Mahila Samaj in Pune (1882) and wrote Stree Dharma Neeti.\n(c) She wrote The High Caste Hindu Woman (1887, published in USA).\n(d) She received the Kaisar-i-Hind medal from the British government in 1919.",
+      questionMr: "पंडिता रमाबाई यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचा जन्म कर्नाटकात अनंतशास्त्री डोंगरे यांच्या पोटी झाला व १८७८ मध्ये कलकत्ता विद्यापीठातील विद्वानांनी त्यांना 'पंडिता' व 'सरस्वती' या पदव्या दिल्या.\n(b) त्यांनी १८८२ मध्ये पुण्यात 'आर्य महिला समाज' स्थापन केला व 'स्त्री धर्मनीती' हा ग्रंथ लिहिला.\n(c) त्यांनी 'द हाय कास्ट हिंदू वुमन' (१८८७) हा ग्रंथ अमेरिकेत प्रसिद्ध केला.\n(d) ब्रिटिश सरकारने त्यांना १९१९ मध्ये 'कैसर-ए-हिंद' पदक दिले.",
+      options: ["(a) and (b) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a) आणि (b)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
+      answer: 3,
+      explanation: "All four statements about Pandita Ramabai are correct.",
+      explanationMr: "पंडिता रमाबाई यांच्याबाबत चारही विधाने बरोबर आहेत."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Who co-founded Seva Sadan, Pune (1909) along with Ramabai Ranade?",
+      questionMr: "रमाबाई रानडे यांच्यासोबत १९०९ मध्ये पुण्यात 'सेवा सदन'ची सह-स्थापना कोणी केली?",
+      options: ["G. K. Gokhale", "G. K. Devdhar", "D. K. Karve", "Behramji Malabari"],
+      optionsMr: ["गोपाळ कृष्ण गोखले", "गोपाळ कृष्ण देवधर", "धोंडो केशव कर्वे", "बेहरामजी मलबारी"],
+      answer: 1,
+      explanation: "Ramabai Ranade and G. K. Devdhar co-founded Seva Sadan in Pune (1909).",
+      explanationMr: "रमाबाई रानडे आणि गोपाळ कृष्ण देवधर यांनी १९०९ मध्ये पुण्यात सेवा सदनची स्थापना केली."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Match the following autobiographies with their authors:\n(a) Atmavritta (Looking Back) — (i) Ramabai Ranade\n(b) Amachya Ayushyatil Kahi Athavani — (ii) D. K. Karve\n(c) Majhya Athavani va Anubhav — (iii) Anandibai Karve\n(d) Maze Puran — (iv) V. R. Shinde",
+      questionMr: "पुढील आत्मचरित्रे आणि त्यांचे लेखक यांच्या योग्य जोड्या जुळवा:\n(a) आत्मवृत्त (लुकिंग बॅक) — (i) रमाबाई रानडे\n(b) आमच्या आयुष्यातील काही आठवणी — (ii) धोंडो केशव कर्वे\n(c) माझ्या आठवणी व अनुभव — (iii) आनंदीबाई कर्वे\n(d) माझे पुराण — (iv) विठ्ठल रामजी शिंदे",
+      options: ["a-ii, b-i, c-iv, d-iii", "a-i, b-ii, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-iii, b-i, c-iv, d-ii"],
+      optionsMr: ["a-ii, b-i, c-iv, d-iii", "a-i, b-ii, c-iv, d-iii", "a-ii, b-iv, c-i, d-iii", "a-iii, b-i, c-iv, d-ii"],
+      answer: 0,
+      explanation: "Atmavritta (D. K. Karve), Amachya Ayushyatil... (Ramabai Ranade), Majhya Athavani... (V. R. Shinde), Maze Puran (Anandibai Karve).",
+      explanationMr: "आत्मवृत्त (कर्वे), आमच्या आयुष्यातील... (रमाबाई रानडे), माझ्या आठवणी... (वि. रा. शिंदे), माझे पुराण (आनंदीबाई कर्वे)."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Who was the first Indian woman to obtain a medical degree (from Women's Medical College of Pennsylvania, 1886)?",
+      questionMr: "वैद्यकीय पदवी (१८८६, पेनसिल्व्हेनिया) मिळवणाऱ्या पहिल्या भारतीय महिला कोण होत्या?",
+      options: ["Dr. Rakhmabai", "Dr. Anandibai Joshi", "Kashibai Kanitkar", "Annapurna Turkhud"],
+      optionsMr: ["डॉ. रखमाबाई", "डॉ. आनंदीबाई जोशी", "काशीबाई कानिटकर", "अन्नपूर्णा तर्खड"],
+      answer: 1,
+      explanation: "Anandibai Joshi graduated in 1886 from Women's Medical College of Pennsylvania.",
+      explanationMr: "डॉ. आनंदीबाई जोशी यांनी १८८६ मध्ये अमेरिकेतून वैद्यकीय पदवी प्राप्त केली."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "The famous Dadaji vs Rakhmabai case, where Rakhmabai refused to accept child marriage, led to which legislation?",
+      questionMr: "रखमाबाईंनी बालविवाह नाकारल्यामुळे गाजलेल्या 'दादाजी विरुद्ध रखमाबाई' खटल्यामुळे कोणता कायदा संमत होण्यास मदत झाली?",
+      options: ["Widow Remarriage Act, 1856", "Age of Consent Act, 1891", "Sarda Act, 1929", "Hindu Code Bill"],
+      optionsMr: ["विधवा पुनर्विवाह कायदा, १८५६", "संमती वय कायदा, १८९१", "शारदा कायदा, १९२९", "हिंदू कोड बिल"],
+      answer: 1,
+      explanation: "The Rakhmabai case contributed directly to the Age of Consent Act, 1891.",
+      explanationMr: "दादाजी विरुद्ध रखमाबाई खटल्यामुळे १८९१ चा संमती वय कायदा अस्तित्वात आला."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Who was Dr. Atmaram Pandurang Tarkhadkar's daughter, among the first Maharashtrian women to go to England for education?",
+      questionMr: "उच्च शिक्षणासाठी इंग्लंडला जाणाऱ्या पहिल्या महाराष्ट्रीय महिलांपैकी एक असलेल्या डॉ. आत्माराम पांडुरंग तर्खडकर यांच्या कन्या कोण होत्या?",
+      options: ["Cornelia Sorabji", "Annapurna Turkhud", "Maneckbai", "Rakhmabai"],
+      optionsMr: ["कॉर्नेलिया सोराबजी", "अन्नपूर्णा तर्खड", "माणेकबाई", "रखमाबाई"],
+      answer: 1,
+      explanation: "MPSC PYQ (2022): Annapurna Turkhud, daughter of Dr. Atmaram Pandurang Tarkhadkar.",
+      explanationMr: "MPSC PYQ (२०२२): डॉ. आत्माराम पांडुरंग तर्खडकर यांच्या कन्या अन्नपूर्णा तर्खड."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Who was the sister of Maharshi Vitthal Ramji Shinde who worked in the Depressed Classes Mission (Nirashrit Sevasadan)?",
+      questionMr: "डिप्रेस्ड क्लासेस मिशनमध्ये (निराश्रित सेवासदन) कार्य करणाऱ्या महर्षी विठ्ठल रामजी शिंदे यांच्या भगिनी कोण होत्या?",
+      options: ["Janakka (Janabai) Shinde", "Tarabai Shinde", "Kashibai Kanitkar", "Ramabai Ranade"],
+      optionsMr: ["जनाक्का (जनाबाई) शिंदे", "ताराबाई शिंदे", "काशीबाई कानिटकर", "रमाबाई रानडे"],
+      answer: 0,
+      explanation: "Janakka (Janabai) Shinde, sister of V. R. Shinde.",
+      explanationMr: "वि. रा. शिंदे यांच्या भगिनी जनाक्का (जनाबाई) शिंदे."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Who wrote the early Marathi novel Rangarao?",
+      questionMr: "'रंगराव' ही सुरुवातीच्या काळातील मराठी कादंबरी कोणी लिहिली?",
+      options: ["Tarabai Shinde", "Kashibai Kanitkar", "Pandita Ramabai", "Savitribai Phule"],
+      optionsMr: ["ताराबाई शिंदे", "काशीबाई कानिटकर", "पंडिता रमाबाई", "सावित्रीबाई फुले"],
+      answer: 1,
+      explanation: "Kashibai Kanitkar wrote Rangarao.",
+      explanationMr: "मराठीतील आद्य स्त्री कादंबरीकार काशीबाई कानिटकर यांनी 'रंगराव' लिहिली."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "The Indian Women's University (1916) was renamed SNDT (Shreemati Nathibai Damodar Thackersey) Women's University in 1920 after a donation from:",
+      questionMr: "१९२० मध्ये कोणाच्या देणगीनंतर भारतीय महिला विद्यापीठाचे (१९१६) नामकरण 'श्रीमती नाथीबाई दामोदर ठाकरसी (SNDT) महिला विद्यापीठ' असे करण्यात आले?",
+      options: ["Sir Vitthaldas Thackersey", "Sir Jamsetjee Jejeebhoy", "Sayajirao Gaekwad III", "Nana Shankarshet"],
+      optionsMr: ["सर विठ्ठलदास ठाकरसी", "सर जमशेटजी जिजीभॉय", "सयाजीराव गायकवाड तिसरे", "नाना शंकरशेट"],
+      answer: 0,
+      explanation: "Sir Vitthaldas Thackersey donated in 1920, after which it was renamed SNDT Women's University.",
+      explanationMr: "सर विठ्ठलदास ठाकरसी यांच्या १९२० मधील देणगीमुळे या विद्यापीठास SNDT हे नाव मिळाले."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "Which anti-caste organisation was founded by Maharshi D. K. Karve in 1944?",
+      questionMr: "जातिभेद निर्मूलनासाठी महर्षी धों. के. कर्वे यांनी १९४४ मध्ये कोणती संस्था स्थापन केली?",
+      options: ["Samata Sangh", "Samaj Samata Sangh", "Nishkam Karma Math", "Arya Mahila Samaj"],
+      optionsMr: ["समता संघ", "समाज समता संघ", "निष्काम कर्ममठ", "आर्य महिला समाज"],
+      answer: 0,
+      explanation: "D. K. Karve founded Samata Sangh (1944) against caste. (Samaj Samata Sangh was founded by Ambedkar in 1927).",
+      explanationMr: "धों. के. कर्वे यांनी १९४४ मध्ये 'समता संघ' स्थापन केला. ('समाज समता संघ' १९२७ मध्ये डॉ. आंबेडकरांनी स्थापन केला होता)."
+    },
+    {
+      section: "5: Women's Reform (14 Qs)",
+      sectionMr: "५: स्त्री सुधारणा व शिक्षण",
+      question: "What was Maharshi Karve's purpose in founding the women's university in 1916?\n(a) Higher education for women\n(b) Teaching singing to women\n(c) Making women self-reliant",
+      questionMr: "महर्षी कर्वे यांनी १९१६ मध्ये महिला विद्यापीठ स्थापन करण्यामागे कोणता उद्देश होता?\n(a) महिलांना उच्च शिक्षण देणे\n(b) महिलांना गायन शिकवणे\n(c) महिलांना स्वावलंबी बनवणे",
+      options: ["Only (a)", "Only (b)", "Only (a) and (c)", "(a), (b) and (c)"],
+      optionsMr: ["फक्त (a)", "फक्त (b)", "फक्त (a) आणि (c)", "(a), (b) आणि (c)"],
+      answer: 2,
+      explanation: "MPSC June 2026 Prelims PYQ: MPSC's final key gives (a) and (c).",
+      explanationMr: "MPSC जून २०२६ पूर्व परीक्षा PYQ: अंतिम उत्तरतालिकेनुसार (a) आणि (c) बरोबर."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Which of the following statements about Gopal Ganesh Agarkar are correct?\n(a) He was born at Tembhu (Karad taluka, Satara).\n(b) He was the first editor of Kesari (1881) and left it in 1887 to start Sudharak (1888).\n(c) He wrote Dongrichya Turungatil Ekshe Ek Divas after being jailed for 101 days in the Kolhapur (Barve) defamation case.\n(d) He translated Shakespeare's Hamlet into Marathi as Vikarvilasit.",
+      questionMr: "गोपाळ गणेश आगरकर यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांचा जन्म टेंभू (ता. कराड, जि. सातारा) येथे झाला.\n(b) ते 'केसरी'चे (१८८१) पहिले संपादक होते व १८८७ मध्ये केसरी सोडून त्यांनी 'सुधारक' (१८८८) सुरू केले.\n(c) कोल्हापूर (बर्वे) अब्रूनुकसानीच्या खटल्यात १०१ दिवस डोंगरीच्या तुरुंगात असताना त्यांनी 'डोंगरीच्या तुरुंगातील आमचे १०१ दिवस' हे पुस्तक लिहिले.\n(d) त्यांनी शेक्सपियरच्या 'हॅम्लेट' नाटकाचा मराठी अनुवाद 'विकारविलसित' या नावाने केला.",
+      options: ["(a), (b) and (c) only", "(b), (c) and (d) only", "(a) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "फक्त (a) आणि (d)", "वरील सर्व"],
+      answer: 3,
+      explanation: "All four statements about G. G. Agarkar are correct.",
+      explanationMr: "गोपाळ गणेश आगरकर यांच्याबाबत चारही विधाने बरोबर आहेत."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who edited the English section of Agarkar's Sudharak (1888)?",
+      questionMr: "आगरकरांच्या 'सुधारक' (१८८८) या वृत्तपत्राच्या इंग्रजी विभागाचे संपादन कोणी केले?",
+      options: ["Lokmanya Tilak", "Gopal Krishna Gokhale", "Justice M. G. Ranade", "Vishnushastri Chiplunkar"],
+      optionsMr: ["लोकमान्य टिळक", "गोपाळ कृष्ण गोखले", "न्यायमूर्ती म. गो. रानडे", "विष्णुशास्त्री चिपळूणकर"],
+      answer: 1,
+      explanation: "Gopal Krishna Gokhale edited the English section of Sudharak.",
+      explanationMr: "गोपाळ कृष्ण गोखले यांनी सुधारकच्या इंग्रजी विभागाचे संपादन केले."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who is known as the 'Shivaji of Marathi Language' and started Nibandhmala (1874)?",
+      questionMr: "'मराठी भाषेचे शिवाजी' म्हणून कोणाला ओळखले जाते, ज्यांनी १८७४ मध्ये 'निबंधमाला' सुरू केली?",
+      options: ["Gopal Ganesh Agarkar", "Vishnushastri Chiplunkar", "Bal Gangadhar Tilak", "Bal Shastri Jambhekar"],
+      optionsMr: ["गोपाळ गणेश आगरकर", "विष्णुशास्त्री चिपळूणकर", "बाळ गंगाधर टिळक", "बाळशास्त्री जांभेकर"],
+      answer: 1,
+      explanation: "Vishnushastri Chiplunkar (1850–1882) started Nibandhmala (1874) and is called the Shivaji of Marathi language.",
+      explanationMr: "विष्णुशास्त्री चिपळूणकर यांना 'मराठी भाषेचे शिवाजी' म्हणतात; त्यांनी १८७४ मध्ये निबंधमाला सुरू केली."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Arrange the following institutions founded by the Pune circle in chronological order:\n(a) New English School, Pune\n(b) Fergusson College, Pune\n(c) Deccan Education Society\n(d) Kesari and Mahratta",
+      questionMr: "पुण्यातील सुधारक/राष्ट्रवादी गटाने स्थापन केलेल्या संस्था कालानुक्रमे लावा:\n(a) न्यू इंग्लिश स्कूल, पुणे\n(b) फर्ग्युसन कॉलेज, पुणे\n(c) डेक्कन एज्युकेशन सोसायटी\n(d) केसरी आणि मराठा",
+      options: ["a, d, c, b", "a, c, d, b", "d, a, c, b", "a, b, c, d"],
+      optionsMr: ["a, d, c, b", "a, c, d, b", "d, a, c, b", "a, b, c, d"],
+      answer: 0,
+      explanation: "New English School (1880), Kesari/Mahratta (1881), Deccan Education Society (1884), Fergusson College (1885).",
+      explanationMr: "न्यू इंग्लिश स्कूल (१८८०), केसरी/मराठा (१८८१), डेक्कन एज्युकेशन सोसायटी (१८८४), फर्ग्युसन कॉलेज (१८८५)."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Which of the following statements about Lokmanya Bal Gangadhar Tilak are correct?\n(a) He started Kesari (Marathi) and Mahratta (English) in 1881.\n(b) He started public Ganeshotsav (1893) and Shivjayanti (1895/96).\n(c) He supported the Age of Consent Bill (1891).\n(d) He wrote Gita Rahasya in Mandalay jail (1908–1914).",
+      questionMr: "लोकमान्य बाळ गंगाधर टिळक यांच्याबाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n(a) त्यांनी १८८१ मध्ये 'केसरी' (मराठी) आणि 'मराठा' (इंग्रजी) सुरू केले.\n(b) त्यांनी सार्वजनिक गणेशोत्सव (१८९३) आणि शिवजयंती उत्सव (१८९५/९६) सुरू केले.\n(c) त्यांनी १८९१ च्या संमती वय विधेयकास पाठिंबा दिला.\n(d) त्यांनी मंडालेच्या तुरुंगात (१९०८–१९१४) 'गीतारहस्य' हा ग्रंथ लिहिला.",
+      options: ["(a), (b) and (d) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a), (b) आणि (d)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
+      answer: 0,
+      explanation: "Tilak opposed the Age of Consent Bill (1891).",
+      explanationMr: "टिळकांनी १८९१ च्या संमती वय विधेयकास विरोध केला होता."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who called Lokmanya Tilak the 'Father of Indian Unrest'?",
+      questionMr: "लोकमान्य टिळक यांना 'भारतीय असंतोषाचे जनक' असे कोणी संबोधले?",
+      options: ["Mahatma Gandhi", "Valentine Chirol", "Lord Curzon", "Gopal Krishna Gokhale"],
+      optionsMr: ["महात्मा गांधी", "व्हॅलेंटाईन चिरोल", "लॉर्ड कर्झन", "गोपाळ कृष्ण गोखले"],
+      answer: 1,
+      explanation: "British journalist Valentine Chirol called Tilak the Father of Indian Unrest.",
+      explanationMr: "ब्रिटिश पत्रकार व्हॅलेंटाईन चिरोल याने टिळकांना 'भारतीय असंतोषाचे जनक' म्हटले."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Select the correct statements about Gopal Krishna Gokhale:\n(a) He founded the Servants of India Society on 12 June 1905 in Pune; its paper was Hitavada (1911).\n(b) He was President of the INC Benares session (1905).\n(c) He was the political guru of Mahatma Gandhi.\n(d) He became a member of the Imperial (Central) Legislative Council in 1900.",
+      questionMr: "गोपाळ कृष्ण गोखले यांच्याबाबत योग्य विधाने निवडा:\n(a) त्यांनी १२ जून १९०५ रोजी पुण्यात 'भारत सेवक समाज' (Servants of India Society) स्थापन केला; 'हितवाद' (१९११) हे त्यांचे वृत्तपत्र होते.\n(b) ते १९०५ च्या बनारस काँग्रेस अधिवेशनाचे अध्यक्ष होते.\n(c) ते महात्मा गांधींचे राजकीय गुरू होते.\n(d) ते १९०० मध्ये केंद्रीय कायदेमंडळाचे सदस्य झाले.",
+      options: ["(a), (b) and (c) only", "(a) and (b) only", "(b), (c) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (a) आणि (b)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
+      answer: 0,
+      explanation: "MPSC June 2026 PYQ trap: Gokhale entered the Imperial (Central) Legislative Council in 1902, not 1900.",
+      explanationMr: "MPSC जून २०२६ PYQ: गोखले १९०२ मध्ये केंद्रीय कायदेमंडळाचे सदस्य झाले, १९०० मध्ये नाही."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who attended the Delhi Durbar of 1877 dressed in khadi, marking an early start to the Swadeshi movement, and co-founded the Poona Sarvajanik Sabha (1870)?",
+      questionMr: "१८७७ च्या दिल्ली दरबारात खादीचा पोशाख परिधान करून स्वदेशी चळवळीची मुहूर्तमेढ कोणी रोवली व पुणे सार्वजनिक सभेची (१८७०) सह-स्थापना केली?",
+      options: ["Ganesh Vasudev Joshi (Sarvajanik Kaka)", "Sitaram Hari Chiplunkar", "Justice K. T. Telang", "Gopal Krishna Gokhale"],
+      optionsMr: ["गणेश वासुदेव जोशी (सार्वजनिक काका)", "सीताराम हरी चिपळूणकर", "न्यायमूर्ती का. त्र्यं. तेलंग", "गोपाळ कृष्ण गोखले"],
+      answer: 0,
+      explanation: "MPSC 2023 PYQ: Ganesh Vasudev Joshi (Sarvajanik Kaka) attended the 1877 Delhi Durbar in khadi.",
+      explanationMr: "MPSC २०२३ PYQ: गणेश वासुदेव जोशी (सार्वजनिक काका) खादीचे कपडे घालून दिल्ली दरबारास उपस्थित होते."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who started the Samaj Swasthya magazine (1927) and was a pioneer of family planning and sex education in India?",
+      questionMr: "'समाजस्वास्थ्य' हे मासिक (१९२७) कोणी सुरू केले, ज्यांना भारतातील संततीनियमन व लैंगिक शिक्षणाचे प्रणेते मानले जाते?",
+      options: ["Maharshi D. K. Karve", "Raghunath Dhondo Karve", "Gopal Ganesh Agarkar", "N. G. Chandavarkar"],
+      optionsMr: ["महर्षी धों. के. कर्वे", "रघुनाथ धोंडो कर्वे", "गोपाळ गणेश आगरकर", "ना. ग. चंदावरकर"],
+      answer: 1,
+      explanation: "Raghunath Dhondo Karve (son of Maharshi Karve) started Samaj Swasthya in 1927.",
+      explanationMr: "महर्षी कर्वे यांचे पुत्र रघुनाथ धोंडो कर्वे यांनी १९२७ मध्ये 'समाजस्वास्थ्य' सुरू केले."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Where did Lokmanya Tilak establish the Home Rule League in April 1916?",
+      questionMr: "एप्रिल १९१६ मध्ये लोकमान्य टिळकांनी होमरूल लीगची स्थापना कोठे केली?",
+      options: ["Pune", "Bombay", "Belgaum", "Satara"],
+      optionsMr: ["पुणे", "मुंबई", "बेळगाव", "सातारा"],
+      answer: 2,
+      explanation: "Tilak established his Home Rule League in April 1916 at Belgaum.",
+      explanationMr: "एप्रिल १९१६ मध्ये बेळगाव येथे टिळकांनी होमरूल लीगची स्थापना केली."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Which of the following personalities were produced/trained by the Servants of India Society (Bharat Sevak Samaj)?\n(a) Srinivasa Shastri\n(b) Pandit Hridaynath Kunzru & Thakkar Bappa\n(c) N. M. Joshi & Kakasaheb Limaye\n(d) Vishnushastri Chiplunkar",
+      questionMr: "भारत सेवक समाजाने (Servants of India Society) खालीलपैकी कोणती थोर व्यक्तिमत्त्वे घडवली?\n(a) श्रीनिवास शास्त्री\n(b) पं. हृदयनाथ कुंझरू व ठक्कर बाप्पा\n(c) ना. म. जोशी व काकासाहेब लिमये\n(d) विष्णुशास्त्री चिपळूणकर",
+      options: ["(a) and (b) only", "(a), (b) and (c) only", "(b), (c) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a) आणि (b)", "फक्त (a), (b) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
+      answer: 1,
+      explanation: "MPSC Group C 2022 PYQ: Chiplunkar died in 1882, long before the Society was founded (1905).",
+      explanationMr: "MPSC गट क २०२२ PYQ: चिपळूणकर यांचे निधन १८८२ मध्ये झाले होते (संस्था १९०५ मध्ये स्थापन झाली)."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who served as principal of Fergusson College from 1892 to 1895?",
+      questionMr: "१८९२ ते १८९५ या काळात फर्ग्युसन कॉलेजचे प्राचार्य म्हणून कोणी काम पाहिले?",
+      options: ["Vaman Shivram Apte", "Gopal Ganesh Agarkar", "Gopal Krishna Gokhale", "R. P. Paranjpye"],
+      optionsMr: ["वामन शिवराम आपटे", "गोपाळ गणेश आगरकर", "गोपाळ कृष्ण गोखले", "र. पु. परांजपे"],
+      answer: 1,
+      explanation: "Gopal Ganesh Agarkar served as principal of Fergusson College from 1892 until his death in 1895.",
+      explanationMr: "गोपाळ गणेश आगरकर १८९२ ते १८९५ या काळात फर्ग्युसन कॉलेजचे प्राचार्य होते."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Which of the following books were written by Lokmanya Tilak?\n(a) The Orion (1893)\n(b) The Arctic Home in the Vedas (1903)\n(c) Gita Rahasya\n(d) Rise of the Maratha Power",
+      questionMr: "खालीलपैकी कोणते ग्रंथ लोकमान्य टिळकांनी लिहिले आहेत?\n(a) द ओरायन (१८९३)\n(b) द आर्क्टिक होम इन द वेदाज (१९०३)\n(c) गीतारहस्य\n(d) राईज ऑफ द मराठा पॉवर",
+      options: ["(a), (b) and (c) only", "(a) and (c) only", "(b), (c) and (d) only", "All of the above"],
+      optionsMr: ["फक्त (a), (b) आणि (c)", "फक्त (a) आणि (c)", "फक्त (b), (c) आणि (d)", "वरील सर्व"],
+      answer: 0,
+      explanation: "Rise of the Maratha Power (1900) was written by Justice M. G. Ranade.",
+      explanationMr: "'राईज ऑफ द मराठा पॉवर' हा ग्रंथ न्यायमूर्ती म. गो. रानडे यांनी लिहिला आहे."
+    },
+    {
+      section: "6: Pune Circle (14 Qs)",
+      sectionMr: "६: आगरकर, टिळक, गोखले व पुणे गट",
+      question: "Who among the following was a Prarthana Samaj leader, President of the INC Lahore session (1900), and President of the Depressed Classes Mission?",
+      questionMr: "खालीलपैकी कोण प्रार्थना समाजाचे नेते, लाहोर काँग्रेस अधिवेशनाचे (१९००) अध्यक्ष आणि डिप्रेस्ड क्लासेस मिशनचे अध्यक्ष होते?",
+      options: ["N. G. Chandavarkar", "R. G. Bhandarkar", "M. G. Ranade", "K. T. Telang"],
+      optionsMr: ["नारायण गणेश चंदावरकर", "रामकृष्ण गोपाळ भांडारकर", "महादेव गोविंद रानडे", "काशिनाथ त्र्यंबक तेलंग"],
+      answer: 0,
+      explanation: "N. G. Chandavarkar was a Prarthana Samaj leader, INC Lahore (1900) president, and president of the Depressed Classes Mission.",
+      explanationMr: "न्या. नारायण गणेश चंदावरकर हे प्रार्थना समाजाचे नेते व डिप्रेस्ड क्लासेस मिशनचे अध्यक्ष होते."
     }
   ]
 });
