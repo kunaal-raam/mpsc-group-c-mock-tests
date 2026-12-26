@@ -362,7 +362,8 @@
     document.getElementById("q-current-num").textContent = idx + 1;
     document.getElementById("exam-section-pill").textContent =
       langMode === "mr" && q.sectionMr ? q.sectionMr : q.section;
-    document.getElementById("question-text").innerHTML = renderBilingualBlock(q.question, q.questionMr, false);
+    const diagHtml = q.diagram ? `<div class="q-diagram">${q.diagram}</div>` : "";
+    document.getElementById("question-text").innerHTML = renderBilingualBlock(q.question, q.questionMr, false) + diagHtml;
 
     const optsEl = document.getElementById("options-list");
     optsEl.innerHTML = "";
@@ -638,6 +639,7 @@
         })
         .join("");
 
+      const diagHtml = q.diagram ? `<div class="q-diagram">${q.diagram}</div>` : "";
       const expHtml = renderBilingualBlock(q.explanation, q.explanationMr, false);
       card.innerHTML = `
         <div class="sol-top">
@@ -645,6 +647,7 @@
           <div class="sol-top-badges">${timeBadgeHtml}<span class="status-pill ${status}">${statusLabel}</span></div>
         </div>
         <div class="sol-q">${renderBilingualBlock(q.question, q.questionMr, false)}</div>
+        ${diagHtml}
         <div class="sol-options">${optsHtml}</div>
         <div class="sol-exp"><strong>Explanation / स्पष्टीकरण:</strong> ${expHtml}</div>
       `;
