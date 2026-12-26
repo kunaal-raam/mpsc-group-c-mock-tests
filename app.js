@@ -7,6 +7,7 @@
   let langMode = localStorage.getItem(STORAGE_PREFIX + "lang") || "both";
   let currentResultObj = null;
   let currentSolFilter = "all";
+  let sortByTimeDesc = false;
 
   function escapeHtml(str) {
     return String(str)
@@ -213,6 +214,40 @@
     showView("instructions");
   }
 
+  function formatShortTime(totalSeconds) {
+    if (totalSeconds === null || totalSeconds === undefined || isNaN(totalSeconds)) return "—";
+    const s = Math.max(0, Math.round(totalSeconds));
+    if (s < 60) return `${s}s`;
+    const mins = Math.floor(s / 60);
+    const secs = s % 60;
+    return `${mins}m ${secs}s`;
+  }
+
+  function getTimeSpeedClass(sec) {
+    if (sec === null || sec === undefined || isNaN(sec)) return "";
+    if (sec > 90) return "slow";
+    if (sec > 45) return "medium";
+    return "fast";
+  }
+
+  function ensureQuestionTimes(total) {
+    if (!state) return;
+    if (!Array.isArray(state.questionTimes) || state.questionTimes.length !== total) {
+      const prev = Array.isArray(state.questionTimes) ? state.questionTimes : [];
+      state.questionTimes = Array(total).fill(0).map((_, i) => (typeof prev[i] === "number" ? prev[i] : 0));
+    }
+  }
+
+  function updateQTimerDisplay() {
+    const el = document.getElementById("q-timer");
+    if (!el || !state || !Array.isArray(state.questionTimes)) return;
+    const sec = state.questionTimes[state.currentIndex] || 0;
+    el.textContent = "⏱ " + formatTime(sec);
+    el.classList.remove("warning", "danger");
+    if (sec > 90) el.classList.add("danger");
+    else if (sec > 60) el.classList.add("warning");
+  }
+
   /* ================= EXAM ENGINE ================= */
   function startNewExam(test) {
     activeTest = test;
@@ -224,6 +259,7 @@
       answers: Array(total).fill(null),
       marked: Array(total).fill(false),
       visited: Array(total).fill(false),
+      questionTimes: Array(total).fill(0),
       startedAt: Date.now(),
     };
     state.visited[0] = true;
@@ -239,6 +275,7 @@
       return;
     }
     state = draft;
+    ensureQuestionTimes(test.questions.length);
     initExamUI();
   }
 
@@ -275,18 +312,23 @@
 
   function startTimer() {
     if (timerInterval) clearInterval(timerInterval);
+    ensureQuestionTimes(activeTest.questions.length);
     updateTimerDisplay();
+    updateQTimerDisplay();
     timerInterval = setInterval(() => {
       state.remainingSeconds--;
+      state.questionTimes[state.currentIndex] = (state.questionTimes[state.currentIndex] || 0) + 1;
       if (state.remainingSeconds <= 0) {
         state.remainingSeconds = 0;
         updateTimerDisplay();
+        updateQTimerDisplay();
         clearInterval(timerInterval);
         submitExam();
         return;
       }
       if (state.remainingSeconds % 5 === 0) saveDraft();
       updateTimerDisplay();
+      updateQTimerDisplay();
     }, 1000);
   }
 
@@ -345,6 +387,7 @@
     document.getElementById("btn-prev-q").disabled = idx === 0;
     const saveNextBtn = document.getElementById("btn-save-next");
     saveNextBtn.textContent = idx === activeTest.questions.length - 1 ? "Save & Review" : "Save & Next →";
+    updateQTimerDisplay();
   }
 
   function renderPalette() {
@@ -410,6 +453,7 @@
     closeDrawer();
 
     const total = activeTest.questions.length;
+    ensureQuestionTimes(total);
     const totalSeconds = activeTest.durationMinutes * 60;
     const timeTaken = Math.max(1, totalSeconds - state.remainingSeconds);
 
@@ -420,10 +464,11 @@
 
     activeTest.questions.forEach((q, idx) => {
       if (!sectionMap.has(q.section)) {
-        sectionMap.set(q.section, { name: q.section, total: 0, correct: 0, wrong: 0, skipped: 0 });
+        sectionMap.set(q.section, { name: q.section, total: 0, correct: 0, wrong: 0, skipped: 0, timeSeconds: 0 });
       }
       const sec = sectionMap.get(q.section);
       sec.total++;
+      sec.timeSeconds += state.questionTimes[idx] || 0;
 
       const userAns = state.answers[idx];
       if (userAns === null) {
@@ -453,6 +498,7 @@
       accuracy,
       timeTaken,
       answers: state.answers,
+      questionTimes: state.questionTimes.slice(),
       sections: Array.from(sectionMap.values()),
       submittedAt: Date.now(),
     };
@@ -467,6 +513,10 @@
   function renderResults(res) {
     currentResultObj = res;
     currentSolFilter = "all";
+    sortByTimeDesc = false;
+    const sortBtn = document.getElementById("btn-sort-time");
+    if (sortBtn) sortBtn.classList.remove("active");
+
     document.getElementById("res-score").textContent = res.score.toFixed(2);
     document.getElementById("res-max").textContent = activeTest.totalMarks;
     document.getElementById("res-correct").textContent = res.correct;
@@ -479,10 +529,42 @@
     const secs = res.timeTaken % 60;
     document.getElementById("res-time-taken").textContent = `Time Taken: ${mins}m ${secs}s`;
 
+    // Render overall per-question time analytics strip
+    const qTimes = Array.isArray(res.questionTimes) ? res.questionTimes : null;
+    const stripEl = document.getElementById("time-analytics-strip");
+    if (stripEl) {
+      if (qTimes) {
+        let attSum = 0, attCnt = 0, corSum = 0, corCnt = 0, wrSum = 0, wrCnt = 0;
+        let slowIdx = -1, slowSec = -1, fastIdx = -1, fastSec = Infinity;
+        activeTest.questions.forEach((q, idx) => {
+          const t = qTimes[idx] || 0;
+          const u = res.answers[idx];
+          if (t > slowSec) { slowSec = t; slowIdx = idx; }
+          if (u !== null) {
+            attSum += t; attCnt++;
+            if (t > 0 && t < fastSec) { fastSec = t; fastIdx = idx; }
+            if (u === q.answer) { corSum += t; corCnt++; }
+            else { wrSum += t; wrCnt++; }
+          }
+        });
+        stripEl.innerHTML = `
+          <div class="ta-chip"><span>Avg / Attempted</span><strong>${attCnt ? formatShortTime(attSum / attCnt) : "—"}</strong></div>
+          <div class="ta-chip green"><span>Avg Correct</span><strong>${corCnt ? formatShortTime(corSum / corCnt) : "—"}</strong></div>
+          <div class="ta-chip red"><span>Avg Wrong</span><strong>${wrCnt ? formatShortTime(wrSum / wrCnt) : "—"}</strong></div>
+          <div class="ta-chip amber"><span>Slowest Q</span><strong>${slowIdx >= 0 && slowSec > 0 ? `Q${slowIdx + 1} (${formatShortTime(slowSec)})` : "—"}</strong></div>
+          <div class="ta-chip blue"><span>Fastest Attempted</span><strong>${fastIdx >= 0 && fastSec < Infinity ? `Q${fastIdx + 1} (${formatShortTime(fastSec)})` : "—"}</strong></div>
+        `;
+      } else {
+        stripEl.innerHTML = `<div class="ta-chip"><span>Per-Question Timing</span><strong>Available for new attempts</strong></div>`;
+      }
+    }
+
     const tbody = document.getElementById("section-breakdown-body");
     tbody.innerHTML = "";
     res.sections.forEach((sec) => {
       const net = sec.correct * activeTest.marksPerQuestion - sec.wrong * activeTest.negativeMarks;
+      const hasSecTime = typeof sec.timeSeconds === "number";
+      const avgSecTime = hasSecTime && sec.total > 0 ? sec.timeSeconds / sec.total : null;
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td>${sec.name}</td>
@@ -491,6 +573,8 @@
         <td class="text-red">${sec.wrong}</td>
         <td>${sec.skipped}</td>
         <td><strong>${net.toFixed(2)}</strong></td>
+        <td>${hasSecTime ? formatShortTime(sec.timeSeconds) : "—"}</td>
+        <td>${avgSecTime !== null ? formatShortTime(avgSecTime) : "—"}</td>
       `;
       tbody.appendChild(tr);
     });
@@ -507,18 +591,39 @@
         renderSolutions(res.answers, currentSolFilter);
       };
     });
+
+    if (sortBtn) {
+      sortBtn.onclick = () => {
+        sortByTimeDesc = !sortByTimeDesc;
+        sortBtn.classList.toggle("active", sortByTimeDesc);
+        renderSolutions(res.answers, currentSolFilter);
+      };
+    }
   }
 
   function renderSolutions(userAnswers, filter) {
     const listEl = document.getElementById("solutions-list");
     listEl.innerHTML = "";
+    const qTimes = currentResultObj && Array.isArray(currentResultObj.questionTimes)
+      ? currentResultObj.questionTimes
+      : null;
 
-    activeTest.questions.forEach((q, idx) => {
+    let indices = activeTest.questions.map((_, idx) => idx);
+    if (sortByTimeDesc && qTimes) {
+      indices.sort((a, b) => (qTimes[b] || 0) - (qTimes[a] || 0));
+    }
+
+    indices.forEach((idx) => {
+      const q = activeTest.questions[idx];
       const u = userAnswers[idx];
       const status = u === null ? "skipped" : u === q.answer ? "correct" : "wrong";
       if (filter !== "all" && filter !== status) return;
 
       const statusLabel = status === "correct" ? "Correct (+1)" : status === "wrong" ? "Wrong (-0.25)" : "Skipped (0)";
+      const qSec = qTimes ? (qTimes[idx] || 0) : null;
+      const timeBadgeHtml = qSec !== null
+        ? `<span class="q-time-badge ${getTimeSpeedClass(qSec)}">⏱ ${formatShortTime(qSec)}</span>`
+        : "";
       const card = document.createElement("div");
       card.className = "sol-card";
 
@@ -537,7 +642,7 @@
       card.innerHTML = `
         <div class="sol-top">
           <span><strong>Q${idx + 1}.</strong> • ${langMode === "mr" && q.sectionMr ? q.sectionMr : q.section}</span>
-          <span class="status-pill ${status}">${statusLabel}</span>
+          <div class="sol-top-badges">${timeBadgeHtml}<span class="status-pill ${status}">${statusLabel}</span></div>
         </div>
         <div class="sol-q">${renderBilingualBlock(q.question, q.questionMr, false)}</div>
         <div class="sol-options">${optsHtml}</div>

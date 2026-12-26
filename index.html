@@ -166,8 +166,11 @@
         <main class="exam-main">
           <div class="question-header">
             <div class="q-num-badge">Question <span id="q-current-num">1</span> of <span id="q-total-num">100</span></div>
-            <div class="q-marks-badge">
-              <span class="pos">+1.0</span> / <span class="neg">-0.25</span>
+            <div class="q-header-right">
+              <div class="q-timer-pill" id="q-timer" title="Time spent on this question">⏱ 00:00</div>
+              <div class="q-marks-badge">
+                <span class="pos">+1.0</span> / <span class="neg">-0.25</span>
+              </div>
             </div>
           </div>
 
@@ -274,7 +277,8 @@
         </div>
 
         <div class="card section-breakdown-card">
-          <h3>Section-Wise Performance</h3>
+          <h3>Section-Wise Performance &amp; Time Analysis</h3>
+          <div class="time-analytics-strip" id="time-analytics-strip"></div>
           <div class="table-wrap">
             <table class="breakdown-table">
               <thead>
@@ -285,6 +289,8 @@
                   <th>Wrong</th>
                   <th>Skipped</th>
                   <th>Net Score</th>
+                  <th>Time</th>
+                  <th>Avg / Q</th>
                 </tr>
               </thead>
               <tbody id="section-breakdown-body"></tbody>
@@ -306,6 +312,7 @@
               <button class="filter-btn" data-filter="correct">Correct</button>
               <button class="filter-btn" data-filter="skipped">Unattempted</button>
             </div>
+            <button type="button" class="filter-btn sort-time-btn" id="btn-sort-time" title="Sort questions by time taken">⏱ Slowest First</button>
           </div>
         </div>
 
