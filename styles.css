@@ -1137,3 +1137,88 @@ body {
     padding: 6px 8px;
   }
 }
+
+/* ================= INLINE OPTION FIGURES (2x2 GRID) ================= */
+.options-list.options-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.option-card.has-diagram {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  padding: 12px;
+}
+.option-card.has-diagram .opt-index {
+  align-self: flex-start;
+}
+.opt-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+}
+.opt-diagram {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 6px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 92px;
+}
+.option-card.selected .opt-diagram {
+  background: #ffffff;
+  border-color: #7dd3fc;
+}
+.opt-diagram svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.opt-label {
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+.option-card.has-diagram .opt-label {
+  font-size: 0.78rem;
+  color: #475569;
+  text-align: center;
+}
+.sol-options.sol-options-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.sol-opt.has-diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+}
+.sol-opt-head {
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+@media (max-width: 560px) {
+  .options-list.options-grid-2,
+  .sol-options.sol-options-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .option-card.has-diagram {
+    padding: 9px 8px;
+  }
+  .opt-diagram {
+    min-height: 76px;
+    padding: 6px 4px;
+  }
+  .option-card.has-diagram .opt-label {
+    font-size: 0.72rem;
+  }
+}

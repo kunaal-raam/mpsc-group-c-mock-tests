@@ -367,14 +367,19 @@
 
     const optsEl = document.getElementById("options-list");
     optsEl.innerHTML = "";
+    const hasOptDiags = Array.isArray(q.optionDiagrams) && q.optionDiagrams.length === q.options.length;
+    optsEl.classList.toggle("options-grid-2", hasOptDiags);
     q.options.forEach((optText, optIdx) => {
       const mrOpt = q.optionsMr ? q.optionsMr[optIdx] : "";
+      const optDiagHtml = hasOptDiags && q.optionDiagrams[optIdx]
+        ? `<div class="opt-diagram">${q.optionDiagrams[optIdx]}</div>`
+        : "";
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "option-card" + (state.answers[idx] === optIdx ? " selected" : "");
+      btn.className = "option-card" + (hasOptDiags ? " has-diagram" : "") + (state.answers[idx] === optIdx ? " selected" : "");
       btn.innerHTML = `
         <span class="opt-index">${optIdx + 1}</span>
-        <div>${renderBilingualBlock(optText, mrOpt, true)}</div>
+        <div class="opt-content">${optDiagHtml}<div class="opt-label">${renderBilingualBlock(optText, mrOpt, true)}</div></div>
       `;
       btn.addEventListener("click", () => {
         state.answers[idx] = optIdx;
@@ -628,13 +633,20 @@
       const card = document.createElement("div");
       card.className = "sol-card";
 
+      const hasOptDiags = Array.isArray(q.optionDiagrams) && q.optionDiagrams.length === q.options.length;
       const optsHtml = q.options
         .map((opt, oIdx) => {
           const mrOpt = q.optionsMr ? q.optionsMr[oIdx] : "";
-          let cls = "sol-opt";
+          const optDiagHtml = hasOptDiags && q.optionDiagrams[oIdx]
+            ? `<div class="opt-diagram">${q.optionDiagrams[oIdx]}</div>`
+            : "";
+          let cls = "sol-opt" + (hasOptDiags ? " has-diagram" : "");
           if (oIdx === q.answer) cls += " is-correct";
           else if (u === oIdx && oIdx !== q.answer) cls += " is-wrong";
           const tag = oIdx === q.answer ? " ✓" : u === oIdx ? " ✗ (Your Answer)" : "";
+          if (hasOptDiags) {
+            return `<div class="${cls}"><div class="sol-opt-head">(${oIdx + 1})${tag}</div>${optDiagHtml}<div class="opt-label">${renderBilingualBlock(opt, mrOpt, true)}</div></div>`;
+          }
           return `<div class="${cls}">(${oIdx + 1}) ${renderBilingualBlock(opt, mrOpt, true)}${tag}</div>`;
         })
         .join("");
@@ -648,7 +660,7 @@
         </div>
         <div class="sol-q">${renderBilingualBlock(q.question, q.questionMr, false)}</div>
         ${diagHtml}
-        <div class="sol-options">${optsHtml}</div>
+        <div class="sol-options${hasOptDiags ? " sol-options-grid-2" : ""}">${optsHtml}</div>
         <div class="sol-exp"><strong>Explanation / स्पष्टीकरण:</strong> ${expHtml}</div>
       `;
       listEl.appendChild(card);
