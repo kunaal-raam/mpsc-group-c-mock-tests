@@ -3274,7 +3274,7 @@ window.MPSC_TESTS.push({
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "[MPSC PYQ 2025 Grp C] Rani and Suresh are a married couple have two daughters Medha and Deepti. Deepti is married to Anurag who is the son of Gareema and Tushar. Nidhi is the daughter of Anurag. Komal who is Anurag\u0027s sister is married with Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tushar, what is relation between Deepti and Komal ?",
-                          "questionMr":  "[MPSC PYQ 2025 Grp C] रानी आणि सुरेश एक जोडपे असून त्यांना मेघा आणि दिप्ती अशा दोन मुली आहेत. दिप्तीचे लग्न अनुराग सोबत झाले आहे, जो गरिमा आणि तुषार यांचा मुलगा आहे. निधी ही अनुरागची मुलगी आहे. कोमल ही अनुरागची बहिण आहे, जिचे लग्न हर्षित सोबत झाले आहे आणि त्यांना अमन आणि प्रेम अशी दोन मुले आहेत. प्रेम हा गरिमा आणि तुषार यांचा नातू आहे, तर दिप्ती आणि कोमल यांचे नाते काय ?",
+                          "questionMr":  "[MPSC PYQ 2025 Grp C] राणी आणि सुरेश हे विवाहित जोडपे असून त्यांना मेधा आणि दीप्ती या दोन मुली आहेत. दीप्तीचा विवाह गरिमा आणि तुषार यांचा मुलगा अनुराग याच्याशी झाला आहे. निधी ही अनुरागची मुलगी आहे. अनुरागची बहीण कोमल हिचा विवाह हर्षित याच्याशी झाला असून त्यांना अमन आणि प्रेम हे दोन मुलगे आहेत. प्रेम हा गरिमा आणि तुषार यांचा नातू आहे, तर दीप्ती आणि कोमल यांचे परस्परांशी नाते काय?",
                           "options":  [
                                           "Aunt (Paternal) and Brother\u0027s daughter",
                                           "Sister-in-law and Brother\u0027s wife",
@@ -3282,14 +3282,14 @@ window.MPSC_TESTS.push({
                                           "Daughter – Mother"
                                       ],
                           "optionsMr":  [
-                                            "आत्या-भाची",
-                                            "नणंद-भावजय",
+                                            "आत्या आणि भावाची मुलगी",
+                                            "नणंद आणि भावजय",
                                             "बहिणी-बहिणी",
-                                            "मुलगी-आई"
+                                            "मुलगी आणि आई"
                                         ],
                           "answer":  1,
                           "explanation":  "Deepti is married to Anurag, and Komal is Anurag\u0027s sister. Therefore, Komal is Deepti\u0027s husband\u0027s sister (Sister-in-law / नणंद) and Deepti is Komal\u0027s brother\u0027s wife (भावजय).",
-                          "explanationMr":  "दिप्तीचा विवाह अनुरागशी झाला आहे आणि कोमल ही अनुरागची बहीण आहे. त्यामुळे कोमल ही दिप्तीची नणंद व दिप्ती ही कोमलची भावजय (नणंद-भावजय) आहे."
+                          "explanationMr":  "दीप्तीचा विवाह अनुरागशी झाला आहे आणि कोमल ही अनुरागची बहीण आहे. त्यामुळे कोमल ही दीप्तीची नणंद (पतीची बहीण) आणि दीप्ती ही कोमलची भावजय (भावाची बायको) आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
@@ -3305,18 +3305,18 @@ window.MPSC_TESTS.push({
                           "optionsMr":  [
                                             "बहीण",
                                             "आई",
-                                            "मेहुणी (Sister-in-law)",
-                                            "मावशी/आत्या"
+                                            "मेहुणी",
+                                            "मावशी / आत्या"
                                         ],
                           "answer":  2,
                           "explanation":  "Rohan\u0027s father is Ramu. Rohan\u0027s mother is Ramu\u0027s wife. Sachin\u0027s wife is the sister of Ramu\u0027s wife, so she is Ramu\u0027s sister-in-law.",
-                          "explanationMr":  "रोहनचे वडील रामू आहेत. सचिनची पत्नी ही रामूच्या पत्नीची बहीण आहे, म्हणजेच ती रामूची मेहुणी (Sister-in-law) आहे."
+                          "explanationMr":  "रोहनचे वडील रामू आहेत. रोहनची आई ही रामूची पत्नी आहे. सचिनची पत्नी ही रामूच्या पत्नीची बहीण आहे, म्हणजेच ती रामूची मेहुणी आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
-                          "question":  "[MPSC PYQ 2018] A three-generation family of six members A, B, C, D, E, and F likes six different fruits: Banana, Chiku, Pineapple, Figs, Guava, and Orange (not necessarily in order).\n• A is the father of D, and E is the mother of F.\n• B is the daughter of D\u0027s grandmother.\n• The eldest male likes Figs, while his wife likes Pineapple.\n• C is the mother of B and likes Guava? Wait — let us check: A is the grandfather of F. B is the unmarried aunt of F and likes Orange. D is the father of F and likes Banana. C is the grandmother of F and likes Pineapple. A likes Figs. E likes Guava.\nBased on this family:\n(a) E likes Chiku.\n(b) B is the sister of D.\n(c) A is the husband of C.\nWhich of the above statements is/are FALSE?",
-                          "questionMr":  "[MPSC PYQ 2018] तीन पिढ्यांच्या एका कुटुंबात A, B, C, D, E, F हे सहा सदस्य असून त्यांना केळी, चिकू, अननस, अंजीर, पेरू व संत्रे ही सहा फळे आवडतात:\n• A हा F चा आजोबा असून त्याला अंजीर आवडते; त्याची पत्नी C हिला अननस आवडते.\n• B ही F ची अविवाहित आत्या (D ची बहीण) असून तिला संत्रे आवडते.\n• D हा F चा वडील असून त्याला केळी आवडते.\n• E ही F ची आई असून तिला पेरू आवडतो, तर F ला चिकू आवडतो.\nवरील माहितीवरून खालील विधाने अभ्यासा:\n(a) E ला चिकू आवडतो.\n(b) B ही D ची बहीण आहे.\n(c) A हा C चा पती आहे.\nयापैकी कोणते विधान/विधाने असत्य आहे/आहेत?",
+                          "question":  "[MPSC PYQ 2018] A three-generation family of six members A, B, C, D, E, and F likes six different fruits: Banana, Chiku, Pineapple, Figs, Guava, and Orange (not necessarily in order).\n• A is the grandfather of F and likes Figs; his wife C is the grandmother of F and likes Pineapple.\n• B is the unmarried aunt of F (sister of D) and likes Orange.\n• D is the father of F and likes Banana.\n• E is the mother of F and likes Guava, while F likes Chiku.\nBased on this family:\n(a) E likes Chiku.\n(b) B is the sister of D.\n(c) A is the husband of C.\nWhich of the above statements is/are FALSE?",
+                          "questionMr":  "[MPSC PYQ 2018] तीन पिढ्यांच्या एका कुटुंबात A, B, C, D, E, F हे सहा सदस्य असून त्यांना केळी, चिकू, अननस, अंजीर, पेरू व संत्रे ही सहा फळे आवडतात:\n• A हे F चे आजोबा असून त्यांना अंजीर आवडतात; त्यांच्या पत्नी C या F च्या आजी असून त्यांना अननस आवडतो.\n• B ही F ची अविवाहित आत्या (D ची बहीण) असून तिला संत्रे आवडतात.\n• D हे F चे वडील असून त्यांना केळी आवडतात.\n• E ही F ची आई असून तिला पेरू आवडतो, तर F ला चिकू आवडतो.\nवरील माहितीवरून खालील विधाने अभ्यासा:\n(a) E ला चिकू आवडतो.\n(b) B ही D ची बहीण आहे.\n(c) A हे C चे पती आहेत.\nयापैकी कोणते विधान/विधाने असत्य आहे/आहेत?",
                           "options":  [
                                           "Only (b)",
                                           "Only (a)",
@@ -3331,13 +3331,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  1,
                           "explanation":  "E likes Guava and F likes Chiku, so statement (a) \u0027E likes Chiku\u0027 is FALSE. Statements (b) and (c) are TRUE. Thus Only (a) is false.",
-                          "explanationMr":  "E ला पेरू आणि F ला चिकू आवडतो, म्हणून विधान (a) \u0027E ला चिकू आवडतो\u0027 हे असत्य आहे. विधाने (b) व (c) सत्य आहेत."
+                          "explanationMr":  "E ला पेरू आणि F ला चिकू आवडतो, म्हणून विधान (a) \u0027E ला चिकू आवडतो\u0027 हे असत्य आहे. विधाने (b) व (c) दोन्ही सत्य आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "[MPSC PYQ 2016] Amol\u0027s father has neither a brother nor a sister but Amol is Ganesh\u0027s nephew then what is the relation of Ganesh with Amol\u0027s father ?",
-                          "questionMr":  "[MPSC PYQ 2016] अमोलच्या वडिलांना भाऊ नाही तसेच बहीण नाही पण अमोल हा गणेशचा भाचा आहे. तर गणेश हा अमोलच्या वडिलांचा कोण ?",
+                          "questionMr":  "[MPSC PYQ 2016] अमोलच्या वडिलांना भाऊ किंवा बहीण नाही, परंतु अमोल हा गणेशचा भाचा आहे. तर गणेशचे अमोलच्या वडिलांशी नाते काय?",
                           "options":  [
                                           "brother-in-law",
                                           "nephew",
@@ -3352,13 +3352,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  0,
                           "explanation":  "Since Amol\u0027s father has no siblings, Amol cannot be Ganesh\u0027s nephew through his father\u0027s side; hence Ganesh must be Amol\u0027s mother\u0027s brother, making Ganesh the brother-in-law of Amol\u0027s father.",
-                          "explanationMr":  "अमोलच्या वडिलांना भाऊ किंवा बहीण नसल्याने, अमोल हा गणेशचा भाचा असण्यासाठी गणेश हा अमोलच्या आईचा भाऊ (मामा) असला पाहिजे; म्हणजेच गणेश हा अमोलच्या वडिलांचा मेहुणा आहे."
+                          "explanationMr":  "अमोलच्या वडिलांना एकही भाऊ किंवा बहीण नसल्याने अमोल हा वडिलांकडील कोणाचाही पुतण्या/भाचा असू शकत नाही. म्हणून गणेश हे अमोलच्या आईचे भाऊ (मामा) आहेत; म्हणजेच ते अमोलच्या वडिलांचे मेहुणे आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "[MPSC PYQ 2016] Kate is three times older than Yuga. Mini is half the age of Zarin. Yuga is older than Mini.\nSelect the true inference.",
-                          "questionMr":  "[MPSC PYQ 2016] केट ही युगापेक्षा वयाने तीनपट मोठी आहे. मिनी ही वयाने झरिनच्या निम्मे आहे. युग मिनीपेक्षा वयाने मोठा आहे.\nसत्य अनुमानाची निवड करा.",
+                          "questionMr":  "[MPSC PYQ 2016] केट ही युगापेक्षा वयाने तीनपट मोठी आहे. मिनीचे वय झरिनच्या निम्मे आहे. युगा हा मिनीपेक्षा वयाने मोठा आहे.\nखालीलपैकी सत्य अनुमान निवडा.",
                           "options":  [
                                           "Kate may be younger than Zarin",
                                           "Yuga is older than Zarin",
@@ -3367,13 +3367,13 @@ window.MPSC_TESTS.push({
                                       ],
                           "optionsMr":  [
                                             "केट कदाचित झरिनपेक्षा वयाने लहान असेल",
-                                            "युग वयाने झरिनपेक्षा मोठा आहे",
+                                            "युगा वयाने झरिनपेक्षा मोठा आहे",
                                             "केट वयाने झरिनपेक्षा मोठी आहे",
                                             "वरील सर्व अनुमाने सत्य आहेत"
                                         ],
                           "answer":  2,
                           "explanation":  "Given Kate = 3 × Yuga, Mini = 0.5 × Zarin (so Zarin = 2 × Mini), and Yuga \u003e Mini. Therefore Kate = 3 × Yuga \u003e 3 × Mini \u003e 2 × Mini = Zarin, so Kate is definitely older than Zarin.",
-                          "explanationMr":  "दिलेले आहे: केट = 3 × युगा, झरिन = 2 × मिनी आणि युगा \u003e मिनी. म्हणून केट = 3 × युगा \u003e 3 × मिनी \u003e 2 × मिनी = झरिन; अर्थात केट ही वयाने झरिनपेक्षा मोठी आहे."
+                          "explanationMr":  "दिलेली माहिती: केट = 3 × युगा, झरिन = 2 × मिनी आणि युगा \u003e मिनी. म्हणून केट = 3 × युगा \u003e 3 × मिनी \u003e 2 × मिनी = झरिन. यावरून केट ही नक्कीच झरिनपेक्षा वयाने मोठी आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
@@ -3389,18 +3389,18 @@ window.MPSC_TESTS.push({
                           "optionsMr":  [
                                             "मुलगा",
                                             "नातू",
-                                            "पुतण्या/भाचा",
+                                            "पुतण्या / भाचा",
                                             "जावई"
                                         ],
                           "answer":  1,
                           "explanation":  "The man\u0027s son\u0027s sister is the man\u0027s daughter. That daughter is the woman\u0027s mother-in-law (her husband\u0027s mother). Hence the woman\u0027s husband is the grandson of the man in the photograph.",
-                          "explanationMr":  "पुरुषाच्या मुलाची बहीण म्हणजे त्या पुरुषाची मुलगी. ती मुलगी या महिलेची सासू (पत्नीच्या पतीची आई) आहे. म्हणून महिलेचा पती हा छायाचित्रातील पुरुषाचा नातू आहे."
+                          "explanationMr":  "त्या पुरुषाच्या मुलाची बहीण म्हणजे त्या पुरुषाची मुलगी. ती मुलगी या महिलेची सासू (पतीची आई) आहे. म्हणून त्या महिलेचा पती हा छायाचित्रातील पुरुषाच्या मुलीचा मुलगा, म्हणजेच त्या पुरुषाचा नातू आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "If \u0027A + B\u0027 means \u0027A is the father of B\u0027, \u0027A − B\u0027 means \u0027A is the sister of B\u0027, and \u0027A × B\u0027 means \u0027A is the brother of B\u0027, which of the following means \u0027P is the uncle of R\u0027?",
-                          "questionMr":  "जर \u0027A + B\u0027 म्हणजे \u0027A हा B चा वडील आहे\u0027, \u0027A − B\u0027 म्हणजे \u0027A ही B ची बहीण आहे\u0027 आणि \u0027A × B\u0027 म्हणजे \u0027A हा B चा भाऊ आहे\u0027, तर \u0027P हा R चा काका आहे\u0027 हे कशावरून दर्शवले जाईल?",
+                          "questionMr":  "जर \u0027A + B\u0027 म्हणजे \u0027A हे B चे वडील आहेत\u0027, \u0027A − B\u0027 म्हणजे \u0027A ही B ची बहीण आहे\u0027 आणि \u0027A × B\u0027 म्हणजे \u0027A हा B चा भाऊ आहे\u0027, तर \u0027P हे R चे काका आहेत\u0027 हे कोणत्या पर्यायावरून दर्शवले जाईल?",
                           "options":  [
                                           "P × Q + R",
                                           "P + Q × R",
@@ -3415,13 +3415,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  0,
                           "explanation":  "P × Q means P is the brother of Q, and Q + R means Q is the father of R. Thus P is the brother of R\u0027s father, i.e., P is the uncle of R.",
-                          "explanationMr":  "P × Q म्हणजे P हा Q चा भाऊ आणि Q + R म्हणजे Q हा R चा वडील. म्हणून P हा R चा काका आहे."
+                          "explanationMr":  "P × Q म्हणजे P हा Q चा भाऊ आणि Q + R म्हणजे Q हे R चे वडील आहेत. म्हणून P हे R च्या वडिलांचे भाऊ, अर्थात R चे काका आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "A is B\u0027s sister. C is B\u0027s mother. D is C\u0027s father. E is D\u0027s mother. Then how is A related to D?",
-                          "questionMr":  "A ही B ची बहीण आहे. C ही B ची आई आहे. D हा C चा वडील आहे. E ही D ची आई आहे. तर A ही D ची कोण?",
+                          "questionMr":  "A ही B ची बहीण आहे. C ही B ची आई आहे. D हे C चे वडील आहेत. E या D च्या आई आहेत. तर A ही D ची कोण?",
                           "options":  [
                                           "Grandmother",
                                           "Grandfather",
@@ -3436,7 +3436,7 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  3,
                           "explanation":  "A and B are children of C. D is C\u0027s father (A\u0027s maternal grandfather). Since A is female, A is D\u0027s granddaughter.",
-                          "explanationMr":  "A व B ही C ची मुले आहेत आणि D हा C चा वडील (A चा आजोबा) आहे. A स्त्री असल्याने A ही D ची नात आहे."
+                          "explanationMr":  "A व B ही C ची मुले आहेत आणि D हे C चे वडील (म्हणजे A चे आजोबा — आईचे वडील) आहेत. A ही मुलगी (स्त्री) असल्याने ती D ची नात आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
@@ -3453,17 +3453,17 @@ window.MPSC_TESTS.push({
                                             "भाऊ",
                                             "पुतण्या",
                                             "काका",
-                                            "मामेभाऊ / आतेभाऊ (Cousin)"
+                                            "आतेभाऊ (Cousin)"
                                         ],
                           "answer":  3,
                           "explanation":  "Father of my uncle = my grandfather. Daughter of my grandfather = my aunt (father\u0027s sister) or mother. Son of my aunt = Cousin (most standard MPSC key when aunt is distinct from mother; if mother, brother — here \u0027Cousin\u0027 is the intended relation).",
-                          "explanationMr":  "काकांचे वडील = आजोबा; आजोबांची मुलगी = आत्या; आत्याचा मुलगा = आतेभाऊ (Cousin)."
+                          "explanationMr":  "माझ्या काकांचे वडील = माझे आजोबा. आजोबांची मुलगी = माझी आत्या (वडिलांची बहीण). आत्याचा मुलगा = माझा आतेभाऊ (Cousin)."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "P and Q are brothers. R and S are sisters. P\u0027s son is S\u0027s brother. How is Q related to R?",
-                          "questionMr":  "P आणि Q हे भाऊ आहेत. R आणि S या बहिणी आहेत. P चा मुलगा हा S चा भाऊ आहे. तर Q हा R चा कोण?",
+                          "questionMr":  "P आणि Q हे भाऊ आहेत. R आणि S या बहिणी आहेत. P चा मुलगा हा S चा भाऊ आहे. तर Q हे R चे कोण?",
                           "options":  [
                                           "Uncle",
                                           "Brother",
@@ -3478,13 +3478,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  0,
                           "explanation":  "P\u0027s son is S\u0027s brother, and R is S\u0027s sister, so R and S are P\u0027s daughters. Q is P\u0027s brother, so Q is R\u0027s uncle.",
-                          "explanationMr":  "P चा मुलगा हा S चा भाऊ असल्याने R व S या P च्या मुली आहेत. Q हा P चा भाऊ असल्याने Q हा R चा काका आहे."
+                          "explanationMr":  "P चा मुलगा हा S चा भाऊ असून R आणि S या बहिणी आहेत; म्हणजेच R व S या P च्या मुली आहेत. Q हे P चे भाऊ असल्याने Q हे R चे काका आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "If \u0027M $ N\u0027 means M is the mother of N; \u0027M # N\u0027 means M is the father of N; \u0027M @ N\u0027 means M is the husband of N; \u0027M % N\u0027 means M is the daughter of N, then in \u0027P @ Q $ R % S\u0027, how is S related to P?",
-                          "questionMr":  "जर \u0027M $ N\u0027 म्हणजे M ही N ची आई, \u0027M # N\u0027 म्हणजे M हा N चा वडील, \u0027M @ N\u0027 म्हणजे M हा N चा पती, \u0027M % N\u0027 म्हणजे M ही N ची मुलगी, तर \u0027P @ Q $ R % S\u0027 मध्ये S चे P शी नाते काय?",
+                          "questionMr":  "जर \u0027M $ N\u0027 म्हणजे M ही N ची आई आहे; \u0027M # N\u0027 म्हणजे M हे N चे वडील आहेत; \u0027M @ N\u0027 म्हणजे M हे N चे पती आहेत; आणि \u0027M % N\u0027 म्हणजे M ही N ची मुलगी आहे, तर \u0027P @ Q $ R % S\u0027 मध्ये P आणि S यांचे नाते काय?",
                           "options":  [
                                           "P and S are husband and wife",
                                           "S is the son-in-law of P",
@@ -3494,18 +3494,18 @@ window.MPSC_TESTS.push({
                           "optionsMr":  [
                                             "P आणि S हे पती-पत्नी आहेत",
                                             "S हा P चा जावई आहे",
-                                            "S हा P चा वडील आहे",
+                                            "S हे P चे वडील आहेत",
                                             "S हा P चा भाऊ आहे"
                                         ],
                           "answer":  0,
                           "explanation":  "P @ Q means P is the husband of Q; Q $ R means Q is the mother of R; R % S means R is the daughter of S. Since Q is R\u0027s mother and P is Q\u0027s husband, P is R\u0027s father, so S must be P (or P and S are husband and wife).",
-                          "explanationMr":  "P हा Q चा पती आणि Q ही R ची आई, तसेच R ही S ची मुलगी म्हणजेच P आणि S हे पती-पत्नी आहेत."
+                          "explanationMr":  "P @ Q म्हणजे P हे Q चे पती आहेत आणि Q $ R म्हणजे Q ही R ची आई आहे; म्हणजेच P हे R चे वडील आहेत. R % S म्हणजे R ही S ची मुलगी आहे. त्यामुळे दिलेल्या पर्यायांतून \u0027P आणि S हे पती-पत्नी आहेत\u0027 हा योग्य पर्याय आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "A man said to a lady, \u0027Your mother\u0027s husband\u0027s sister is my aunt.\u0027 How is the lady related to the man?",
-                          "questionMr":  "एक पुरुष एका महिलेला म्हणाला, \u0027तुझ्या आईच्या पतीची बहीण ही माझी आत्या/मावशी आहे.\u0027 तर ती महिला त्या पुरुषाची कोण?",
+                          "questionMr":  "एक पुरुष एका महिलेला म्हणाला, \u0027तुझ्या आईच्या पतीची बहीण ही माझी आत्या आहे.\u0027 तर ती महिला त्या पुरुषाची कोण?",
                           "options":  [
                                           "Daughter",
                                           "Granddaughter",
@@ -3520,13 +3520,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  3,
                           "explanation":  "Lady\u0027s mother\u0027s husband = lady\u0027s father. Lady\u0027s father\u0027s sister = lady\u0027s aunt. Since she is also the man\u0027s aunt, the lady is the man\u0027s sister.",
-                          "explanationMr":  "महिलेच्या आईचे पती = महिलेचे वडील; त्यांची बहीण = महिलेची आत्या. तीच पुरुषाची आत्या असल्याने ती महिला पुरुषाची बहीण आहे."
+                          "explanationMr":  "महिलेच्या आईचे पती = महिलेचे वडील. वडिलांची बहीण = महिलेची आत्या. तीच त्या पुरुषाचीही आत्या असल्याने ती महिला त्या पुरुषाची बहीण आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "In a family of 6 members P, Q, R, S, T, U: there are two married couples. T is a teacher and the father of R. U is the grandfather of R and is a contractor. Q is the grandmother of R and is a housewife. There is one teacher, one contractor, one nurse, one housewife, and two students. Who is the husband of P?",
-                          "questionMr":  "P, Q, R, S, T, U या ६ सदस्यांच्या कुटुंबात दोन विवाहित जोडपी आहेत. T हा शिक्षक असून R चा वडील आहे. U हा R चा आजोबा असून कंत्राटदार आहे. Q ही R ची आजी असून गृहिणी आहे. कुटुंबात एक शिक्षक, एक कंत्राटदार, एक परिचारिका, एक गृहिणी आणि दोन विद्यार्थी आहेत. तर P चा पती कोण?",
+                          "questionMr":  "P, Q, R, S, T, U या ६ सदस्यांच्या कुटुंबात दोन विवाहित जोडपी आहेत. T हे शिक्षक असून R चे वडील आहेत. U हे R चे आजोबा असून कंत्राटदार आहेत. Q या R च्या आजी असून गृहिणी आहेत. कुटुंबात एक शिक्षक, एक कंत्राटदार, एक परिचारिका, एक गृहिणी आणि दोन विद्यार्थी आहेत. तर P चे पती कोण?",
                           "options":  [
                                           "U",
                                           "T",
@@ -3541,13 +3541,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  1,
                           "explanation":  "U and Q form the grandparent couple. T is the father of R, so T\u0027s wife must be P (mother of R, who is the nurse), and R and S are the two students. Thus P\u0027s husband is T.",
-                          "explanationMr":  "U व Q हे आजी-आजोबांचे जोडपे आहे. T हा R चा वडील असल्याने T ची पत्नी P (परिचारिका) आहे. म्हणून P चा पती T आहे."
+                          "explanationMr":  "U व Q हे आजी-आजोबांचे जोडपे आहे. T हे R चे वडील असल्याने T यांची पत्नी P (परिचारिका) आहे, तर R आणि S हे दोन विद्यार्थी आहेत. म्हणून P चे पती T आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "Pointing to Kapil, Shilpa said, \u0027His mother\u0027s brother is the father of my son Ashish.\u0027 How is Kapil related to Shilpa?",
-                          "questionMr":  "कपिलकडे बोट दाखवून शिल्पा म्हणाली, \u0027त्याच्या आईचा भाऊ हा माझ्या मुलगा आशिषचे वडील आहेत.\u0027 तर कपिल हा शिल्पाचा कोण?",
+                          "questionMr":  "कपिलकडे बोट दाखवून शिल्पा म्हणाली, \u0027याच्या आईचे भाऊ हे माझा मुलगा आशिष याचे वडील आहेत.\u0027 तर कपिल हा शिल्पाचा कोण?",
                           "options":  [
                                           "Sister-in-law",
                                           "Nephew",
@@ -3556,13 +3556,13 @@ window.MPSC_TESTS.push({
                                       ],
                           "optionsMr":  [
                                             "मेहुणी",
-                                            "भाचा (Nephew)",
+                                            "भाचा",
                                             "भाची",
                                             "मावशी"
                                         ],
                           "answer":  1,
                           "explanation":  "Father of Shilpa\u0027s son Ashish = Shilpa\u0027s husband. Kapil\u0027s mother\u0027s brother = Shilpa\u0027s husband, meaning Kapil\u0027s mother is Shilpa\u0027s husband\u0027s sister. Hence Kapil is Shilpa\u0027s nephew.",
-                          "explanationMr":  "आशिषचे वडील = शिल्पाचे पती. कपिलच्या आईचा भाऊ शिल्पाचे पती आहेत, म्हणजे कपिलची आई ही शिल्पाची नणंद आहे. म्हणून कपिल शिल्पाचा भाचा (Nephew) आहे."
+                          "explanationMr":  "शिल्पाचा मुलगा आशिष याचे वडील म्हणजे शिल्पाचे पती. कपिलच्या आईचे भाऊ हे शिल्पाचे पती आहेत, म्हणजेच कपिलची आई ही शिल्पाच्या पतीची बहीण (नणंद) आहे. त्यामुळे कपिल हा शिल्पाचा भाचा आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
@@ -3576,14 +3576,14 @@ window.MPSC_TESTS.push({
                                           "C and P are sisters"
                                       ],
                           "optionsMr":  [
-                                            "P आणि A चुलत/मामेभाऊ आहेत",
-                                            "P हा A चा मामा आहे",
-                                            "Q हा A चा आजोबा आहे",
-                                            "C आणि P बहिणी आहेत"
+                                            "P आणि A हे चुलत / मामेभाऊ आहेत",
+                                            "P हे A चे मामा आहेत",
+                                            "Q हे A चे आजोबा आहेत",
+                                            "C आणि P या बहिणी आहेत"
                                         ],
                           "answer":  1,
                           "explanation":  "C and Q are sisters, Z is their mother, and P is Z\u0027s son, so P is the brother of C and Q. Since A is C\u0027s son, P is A\u0027s maternal uncle.",
-                          "explanationMr":  "C व Q बहिणी असून P हा त्यांचा भाऊ आहे. A हा C चा मुलगा असल्याने P हा A चा मामा आहे."
+                          "explanationMr":  "C व Q या बहिणी असून Z ही त्यांची आई आहे. P हा Z चा मुलगा असल्याने P हे C आणि Q चे भाऊ आहेत. A हा C चा मुलगा असल्याने P हे A चे मामा (आईचे भाऊ) आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
@@ -3610,7 +3610,7 @@ window.MPSC_TESTS.push({
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "B5D means B is the father of D; B9D means B is the sister of D; B4D means B is the brother of D; B3D means B is the wife of D. Which of the following means F is the mother of K?",
-                          "questionMr":  "B5D म्हणजे B हा D चा वडील; B9D म्हणजे B ही D ची बहीण; B4D म्हणजे B हा D चा भाऊ; B3D म्हणजे B ही D ची पत्नी. तर खालीलपैकी कशावरून F ही K ची आई आहे हे समजते?",
+                          "questionMr":  "B5D म्हणजे B हे D चे वडील आहेत; B9D म्हणजे B ही D ची बहीण आहे; B4D म्हणजे B हा D चा भाऊ आहे; B3D म्हणजे B ही D ची पत्नी आहे. तर खालीलपैकी कोणत्या पर्यायावरून F ही K ची आई आहे हे समजते?",
                           "options":  [
                                           "F3M5K",
                                           "F5M3K",
@@ -3625,13 +3625,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  0,
                           "explanation":  "F3M means F is the wife of M, and M5K means M is the father of K. Therefore F is the mother of K.",
-                          "explanationMr":  "F3M म्हणजे F ही M ची पत्नी आणि M5K म्हणजे M हा K चा वडील. म्हणून F ही K ची आई आहे."
+                          "explanationMr":  "F3M म्हणजे F ही M ची पत्नी आहे आणि M5K म्हणजे M हे K चे वडील आहेत. म्हणून F ही K ची आई आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "Rahul\u0027s mother is the only daughter of Monika\u0027s father. How is Monika\u0027s husband related to Rahul?",
-                          "questionMr":  "राहुलची आई ही मोनिकाच्या वडिलांची एकुलती एक मुलगी आहे. तर मोनिकाचा पती हा राहुलचा कोण?",
+                          "questionMr":  "राहुलची आई ही मोनिकाच्या वडिलांची एकुलती एक मुलगी आहे. तर मोनिकाचे पती हे राहुलचे कोण?",
                           "options":  [
                                           "Uncle",
                                           "Father",
@@ -3646,13 +3646,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  1,
                           "explanation":  "The only daughter of Monika\u0027s father is Monika herself. So Monika is Rahul\u0027s mother, and Monika\u0027s husband is Rahul\u0027s father.",
-                          "explanationMr":  "मोनिकाच्या वडिलांची एकुलती एक मुलगी म्हणजे स्वतः मोनिका. ती राहुलची आई असल्याने मोनिकाचा पती हा राहुलचा वडील आहे."
+                          "explanationMr":  "मोनिकाच्या वडिलांची एकुलती एक मुलगी म्हणजे स्वतः मोनिका. म्हणून मोनिका ही राहुलची आई आहे आणि मोनिकाचे पती हे राहुलचे वडील आहेत."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "Deepak said to Nitin, \u0027That boy playing football is the younger of the two brothers of the daughter of my father\u0027s wife.\u0027 How is the boy playing football related to Deepak?",
-                          "questionMr":  "दीपक नितीनला म्हणाला, \u0027फुटबॉल खेळणारा तो मुलगा माझ्या वडिलांच्या पत्नीच्या मुलीच्या दोन भावांपैकी लहान भाऊ आहे.\u0027 तर तो मुलगा दीपकचा कोण?",
+                          "questionMr":  "दीपक नितीनला म्हणाला, \u0027फुटबॉल खेळणारा तो मुलगा माझ्या वडिलांच्या पत्नीच्या मुलीच्या दोन भावांपैकी लहान आहे.\u0027 तर फुटबॉल खेळणारा तो मुलगा दीपकचा कोण?",
                           "options":  [
                                           "Son",
                                           "Brother",
@@ -3667,13 +3667,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  1,
                           "explanation":  "Deepak\u0027s father\u0027s wife = Deepak\u0027s mother; her daughter = Deepak\u0027s sister; her two brothers = Deepak and his younger brother. So the boy is Deepak\u0027s brother.",
-                          "explanationMr":  "वडिलांच्या पत्नीची मुलगी = दीपकची बहीण; तिचे दोन भाऊ म्हणजे स्वतः दीपक आणि त्याचा लहान भाऊ. म्हणून तो मुलगा दीपकचा भाऊ आहे."
+                          "explanationMr":  "दीपकच्या वडिलांची पत्नी = दीपकची आई. तिची मुलगी = दीपकची बहीण. तिचे दोन भाऊ म्हणजे स्वतः दीपक आणि त्याचा लहान भाऊ. म्हणून तो मुलगा दीपकचा भाऊ आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "Looking at a portrait, a man said, \u0027I have no brothers or sisters, but that man\u0027s father is my father\u0027s son.\u0027 Whose portrait was it?",
-                          "questionMr":  "एका चित्राकडे पाहून एक पुरुष म्हणाला, \u0027मला कोणी भाऊ किंवा बहीण नाही, परंतु त्या पुरुषाचे वडील हे माझ्या वडिलांचे पुत्र आहेत.\u0027 तर ते चित्र कोणाचे होते?",
+                          "questionMr":  "एका चित्राकडे पाहून एक पुरुष म्हणाला, \u0027मला एकही भाऊ किंवा बहीण नाही, परंतु त्या पुरुषाचे वडील हे माझ्या वडिलांचे पुत्र (मुलगा) आहेत.\u0027 तर ते चित्र कोणाचे होते?",
                           "options":  [
                                           "His own",
                                           "His son\u0027s",
@@ -3688,13 +3688,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  1,
                           "explanation":  "Since the speaker has no siblings, \u0027my father\u0027s son\u0027 is the speaker himself. Thus \u0027that man\u0027s father is me\u0027, meaning the portrait is of his son.",
-                          "explanationMr":  "बोलणाऱ्याला भाऊ-बहीण नसल्याने \u0027माझ्या वडिलांचा पुत्र\u0027 म्हणजे तो स्वतः. तो चित्रातील व्यक्तीचा पिता आहे, म्हणून ते चित्र त्याच्या मुलाचे आहे."
+                          "explanationMr":  "बोलणाऱ्याला एकही भाऊ किंवा बहीण नसल्याने \u0027माझ्या वडिलांचे पुत्र\u0027 म्हणजे तो पुरुष स्वतः! म्हणून चित्रातील व्यक्तीचे वडील म्हणजे तो स्वतः, अर्थात ते चित्र त्याच्या मुलाचे आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "M is the son of P. Q is the granddaughter of O, who is the husband of P. How is M related to O?",
-                          "questionMr":  "M हा P चा मुलगा आहे. Q ही O ची नात आहे, आणि O हा P चा पती आहे. तर M हा O चा कोण?",
+                          "questionMr":  "M हा P चा मुलगा आहे. Q ही O ची नात आहे आणि O हे P चे पती आहेत. तर M हा O चा कोण?",
                           "options":  [
                                           "Son",
                                           "Daughter",
@@ -3709,13 +3709,13 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  0,
                           "explanation":  "O is the husband of P, and M is the son of P. Therefore M is the son of O.",
-                          "explanationMr":  "O हा P चा पती असून M हा P चा मुलगा आहे, म्हणून M हा O चा मुलगा आहे."
+                          "explanationMr":  "O हे P चे पती आहेत आणि M हा P चा मुलगा आहे. म्हणून M हा O चा मुलगा आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
                           "sectionMr":  "७: नातेसंबंध",
                           "question":  "If A + B means A is the mother of B; A ÷ B means A is the brother of B; A × B means A is the son of B; A − B means A is the sister of B, which of the following shows that C is the sister of D?",
-                          "questionMr":  "जर A + B म्हणजे A ही B ची आई, A ÷ B म्हणजे A हा B चा भाऊ, A × B म्हणजे A हा B चा मुलगा, A − B म्हणजे A ही B ची बहीण, तर खालीलपैकी कशावरून C ही D ची बहीण आहे हे स्पष्ट होते?",
+                          "questionMr":  "जर A + B म्हणजे A ही B ची आई आहे; A ÷ B म्हणजे A हा B चा भाऊ आहे; A × B म्हणजे A हा B चा मुलगा आहे; A − B म्हणजे A ही B ची बहीण आहे, तर खालीलपैकी कोणत्या पर्यायावरून C ही D ची बहीण आहे हे स्पष्ट होते?",
                           "options":  [
                                           "C − P ÷ D",
                                           "P + D ÷ C",
@@ -3730,7 +3730,7 @@ window.MPSC_TESTS.push({
                                         ],
                           "answer":  0,
                           "explanation":  "C − P means C is the sister of P, and P ÷ D means P is the brother of D. Thus C, P, and D are siblings, and C is female, so C is the sister of D.",
-                          "explanationMr":  "C − P म्हणजे C ही P ची बहीण आणि P ÷ D म्हणजे P हा D चा भाऊ. म्हणून C ही D ची बहीण आहे."
+                          "explanationMr":  "C − P म्हणजे C ही P ची बहीण आहे आणि P ÷ D म्हणजे P हा D चा भाऊ आहे. म्हणून C, P व D ही भावंडे असून C ही मुलगी (स्त्री) असल्याने ती D ची बहीण आहे."
                       },
                       {
                           "section":  "7: Blood Relations (23 Qs)",
