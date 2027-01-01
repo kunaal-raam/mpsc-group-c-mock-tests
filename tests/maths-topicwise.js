@@ -2,17 +2,17 @@ window.MPSC_TESTS = window.MPSC_TESTS || [];
 window.MPSC_TESTS.push({
     "id":  "maths-topicwise-03",
     "subject":  "Mathematics • अंकगणित व भूमिती",
-    "title":  "MPSC Topic-Wise Mathematics — ONLY PYQ (2016–2026, 100 Qs)",
-    "shortTitle":  "Maths ONLY-PYQ (100 Qs)",
-    "badge":  "EN + मराठी • 100 Qs • ONLY PYQ (Weightage-Wise)",
-    "description":  "100 pure MPSC Combine Group B/C Prelims Mathematics PYQs (2016–2026, including 2025 Group C) sorted strictly topic-wise and highest-weightage first.",
-    "durationMinutes":  90,
-    "totalMarks":  100,
+    "title":  "MPSC Topic-Wise Mathematics (PYQ + Practice) — 140 Qs",
+    "shortTitle":  "Maths Topic-Wise (140 Qs)",
+    "badge":  "EN + मराठी • 100 PYQ + 40 Practice (Weightage-Wise)",
+    "description":  "All 100 MPSC Combine Group B/C Prelims Mathematics PYQs (2016–2026, incl. 2025 Group C) plus 4 curated MPSC-level Practice MCQs in EACH topic (+40 Practice), ordered highest-weightage first.",
+    "durationMinutes":  120,
+    "totalMarks":  140,
     "marksPerQuestion":  1,
     "negativeMarks":  0.25,
     "questions":  [
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2026] One side of a rectangle is 40 cm and its diagonal is 41 cm. Find the perimeter of the rectangle.",
                           "questionMr":  "[MPSC PYQ 2026] एका आयताची एक बाजू ४० सेमी आणि कर्ण ४१ सेमी आहे, तर त्या आयताची परिमिती किती?",
@@ -34,7 +34,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दुसरी बाजू = √(४१² - ४०²) = √८१ = ९ सेमी. परिमिती = २(४० + ९) = ९८ सेमी."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2025] The curved surface area of a cylinder is 352 m² and its volume is 2,464 m³. Find its height.",
                           "questionMr":  "[MPSC PYQ 2025] एका दंडगोलाचे वक्रपृष्ठफळ ३५२ चौ.मी. आणि घनफळ २,४६४ घ.मी. आहे, तर त्याची उंची किती?",
@@ -55,7 +55,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "घनफळ/वक्रपृष्ठफळ = r/2 = २४६४/३५२ = ७ =\u003e r = १४ मी. म्हणून २×(२२/७)×१४×h = ३५२ =\u003e h = ४ मी."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2025] The three angles of a triangle are (30x)°, (40x)°, and (38 + x)°. Find the value of x.",
                           "questionMr":  "[MPSC PYQ 2025] एका त्रिकोणाचे तीन कोन अनुक्रमे (30x)°, (40x)° आणि (38 + x)° आहेत, तर x ची किंमत किती?",
@@ -77,7 +77,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "30x + 40x + 38 + x = 180 =\u003e 71x = 142 =\u003e x = २."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2024] A pie chart shows monthly expenditure of a family with income ₹40,000: Saving 40°, Grocery 90°, Electricity 50°, Travel 70°, Rent 110°. Find the combined expenditure on Rent, Grocery, and Travel.",
                           "questionMr":  "[MPSC PYQ 2024] एका कुटुंबाचे मासिक उत्पन्न ₹४०,००० असून वृत्तालेखात बचत ४०°, किराणा ९०°, वीज ५०°, प्रवास ७०°, घरभाडे ११०° दाखवले आहे, तर घरभाडे, किराणा आणि प्रवास यांवरील एकूण खर्च किती?",
@@ -99,7 +99,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकूण कोन = ११०° + ९०° + ७०° = २७०°. खर्च = (२७०/३६०) × ४०,००० = ₹३०,०००."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2024] How many square tiles of side 30 cm are required to pave a rectangular plot of 18 m × 12 m?",
                           "questionMr":  "[MPSC PYQ 2024] १८ मी × १२ मी आकाराच्या भूखंडावर ३० सेमी बाजू असलेल्या किती चौरसाकृती फरश्या बसतील?",
@@ -120,7 +120,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "फरश्या = (१८०० × १२००) / (३० × ३०) = ६० × ४० = २,४००."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2023] The area of a circle is x sq. cm and its perimeter is x cm. Find its radius.",
                           "questionMr":  "[MPSC PYQ 2023] एका वर्तुळाचे क्षेत्रफळ x चौ.सेमी आणि परिघ x सेमी आहे, तर त्याची त्रिज्या किती?",
@@ -141,7 +141,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "πr² = 2πr =\u003e r = २ सेमी."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2023] The area of a circle is equal to the sum of the areas of three circles of radii 3 cm, 4 cm, and 12 cm. Find the radius of the new circle.",
                           "questionMr":  "[MPSC PYQ 2023] एका वर्तुळाचे क्षेत्रफळ ३ सेमी, ४ सेमी आणि १२ सेमी त्रिज्या असलेल्या तीन वर्तुळांच्या क्षेत्रफळांच्या बेरजेइतके आहे, तर नवीन वर्तुळाची त्रिज्या किती?",
@@ -162,7 +162,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "R² = ३² + ४² + १२² = १६९ =\u003e R = १३ सेमी."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2022] A pie chart of 8,500 items shows percentages: L=15%, A=13%, Q=19%, R=9%, S=24%, M=20%. Find the approximate average of S, M, and L.",
                           "questionMr":  "[MPSC PYQ 2022] ८,५०० वस्तूंच्या वृत्तालेखात L=15%, A=13%, Q=19%, R=9%, S=24%, M=20% आहे, तर S, M आणि L यांची अंदाजे सरासरी किती?",
@@ -184,7 +184,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "S + M + L = ५९%. सरासरी = (५९ × ८५)/३ = ५०१५/३ ≈ १,६७२."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2022] In a 9th standard result table of 4 divisions (A, B, C, D) showing pass/fail in half-yearly and annual exams: Div A (40 pass out of 50), Div B (42 out of 55), Div C (38 out of 50), Div D (45 out of 50) in the annual exam. Which division had the highest annual pass rate?",
                           "questionMr":  "[MPSC PYQ 2022] इयत्ता ९ वीच्या चार तुकड्यांच्या (A, B, C, D) वार्षिक निकालात अनुक्रमे तुकडी A (४०/५०), B (४२/५५), C (३८/५०) आणि D (४५/५०) विद्यार्थी उत्तीर्ण झाले, तर कोणत्या तुकडीचा वार्षिक उत्तीर्णतेचा दर सर्वाधिक होता?",
@@ -206,7 +206,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "उत्तीर्णता %: A = ८०%, B ≈ ७६.४%, C = ७६%, D = ९०%. सर्वाधिक दर तुकडी D चा आहे."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2021] There are 8 points in a plane, no three of which are collinear. How many distinct straight lines can be drawn through them?",
                           "questionMr":  "[MPSC PYQ 2021] एका प्रतलात ८ बिंदू आहेत व त्यांपैकी कोणतेही तीन बिंदू एकरेषीय नाहीत, तर त्यांपासून जास्तीत जास्त किती सरळ रेषा काढता येतील?",
@@ -227,7 +227,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "रेषांची संख्या = ⁸C₂ = (८ × ७) / २ = २८."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2020] A survey of 6,200 villagers across 4 villages shows Village A = 20%, B = 23%, C = 32%, D = 25%. Another pie chart of favourite colours shows Red = 20%, Yellow = 15%, Green = 14%, Black = 12%, White = 11%, Blue = 28%. If 50% of people in Village B prefer Red, how many people in the remaining villages prefer Red?",
                           "questionMr":  "[MPSC PYQ 2020] ४ गावांतील ६,२०० ग्रामस्थांच्या सर्वेक्षणात गाव A = २०%, B = २३%, C = ३२%, D = २५% आहेत. आवडत्या रंगांच्या वर्तुळालेखात लाल = २०%, पिवळा = १५%, हिरवा = १४%, काळा = १२%, पांढरा = ११%, निळा = २८% आहेत. जर गाव B मधील ५०% लोकांना लाल रंग आवडत असेल, तर उर्वरित गावांमधील किती लोकांना लाल रंग आवडतो?",
@@ -249,7 +249,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "लाल रंग आवडणारे एकूण लोक = ६,२०० चे २०% = १,२४०. गाव B ची लोकसंख्या = ६,२०० चे २३% = १,४२६. गाव B मधील ५०% = ७१३. उर्वरित गावांतील लाल रंग आवडणारे = १,२४० - ७१३ = ५२७."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2020] A circular track has a diameter of 28 m and is surrounded by a 7 m wide road. Find the area of the road.",
                           "questionMr":  "[MPSC PYQ 2020] २८ मीटर व्यास असलेल्या वर्तुळाकार मार्गाभोवती ७ मीटर रुंदीचा रस्ता आहे. त्या रस्त्याचे क्षेत्रफळ काढा.",
@@ -270,7 +270,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "आतील त्रिज्या r = १४ मी, बाहेरील त्रिज्या R = १४ + ७ = २१ मी. रस्त्याचे क्षेत्रफळ = π(R² - r²) = (२२/७) × (४४१ - १९६) = (२२/७) × २४५ = ७७० चौ. मी."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2019] A circle is inscribed in a square. A rectangle of dimensions 4 cm × 8 cm fits in one corner between the square\u0027s sides and the circle\u0027s circumference (touching the circle). Find the radius of the circle.",
                           "questionMr":  "[MPSC PYQ 2019] एका चौरसात एक वर्तुळ आंतरलिखित केले आहे. चौरसाच्या एका कोपऱ्यात ४ सेमी × ८ सेमी आकाराचा आयत वर्तुळाला स्पर्श करून बसतो, तर वर्तुळाची त्रिज्या किती?",
@@ -292,7 +292,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "(r - 4)² + (r - 8)² = r² =\u003e r² - 24r + 80 = 0 =\u003e r = २० सेमी (r \u003e ८)."
                       },
                       {
-                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
                           "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
                           "question":  "[MPSC PYQ 2016] If tanθ = 2 [θ \u003c 90°] then cosecθ = ?",
                           "questionMr":  "[MPSC PYQ 2016] जर tanθ = 2 [θ \u003c 90°] तर cosecθ = ?",
@@ -313,7 +313,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "tanθ = 2 म्हणून cotθ = 1/2. cosec²θ = 1 + cot²θ = 1 + 1/4 = 5/4, त्यामुळे θ \u003c 90° साठी cosecθ = √5 / 2."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
+                          "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
+                          "question":  "[Practice] Find the total surface area of a solid hemisphere of radius 7 cm (use π = 22/7).",
+                          "questionMr":  "[सराव] ७ सेमी त्रिज्या असलेल्या भरीव अर्धगोलाचे एकूण पृष्ठफळ किती (π = 22/7 वापरा)?",
+                          "options":  [
+                                          "462 cm²",
+                                          "616 cm²",
+                                          "154 cm²",
+                                          "308 cm²"
+                                      ],
+                          "optionsMr":  [
+                                            "४६२ चौ.सेमी",
+                                            "६१६ चौ.सेमी",
+                                            "१५४ चौ.सेमी",
+                                            "३०८ चौ.सेमी"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "TSA of hemisphere = 3πr² = 3 × (22/7) × 7 × 7 = 462 cm².",
+                          "explanationMr":  "अर्धगोलाचे एकूण पृष्ठफळ = 3πr² = ३ × (२२/७) × ७ × ७ = ४६२ चौ.सेमी."
+                      },
+                      {
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
+                          "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
+                          "question":  "[Practice] If the diagonals of a rhombus are 16 cm and 12 cm, find its perimeter.",
+                          "questionMr":  "[सराव] एका समभुज चौकोनाचे कर्ण १६ सेमी आणि १२ सेमी आहेत, तर त्याची परिमिती किती?",
+                          "options":  [
+                                          "36 cm",
+                                          "40 cm",
+                                          "48 cm",
+                                          "56 cm"
+                                      ],
+                          "optionsMr":  [
+                                            "३६ सेमी",
+                                            "४० सेमी",
+                                            "४८ सेमी",
+                                            "५६ सेमी"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "Half-diagonals = 8 cm and 6 cm. Side = √(8² + 6²) = 10 cm. Perimeter = 4 × 10 = 40 cm.",
+                          "explanationMr":  "अर्धे कर्ण = ८ सेमी व ६ सेमी. बाजू = √(८² + ६²) = १० सेमी. परिमिती = ४ × १० = ४० सेमी."
+                      },
+                      {
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
+                          "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
+                          "question":  "[Practice] How many 4-digit even numbers can be formed using the digits 1, 2, 3, 4, 5 without repetition?",
+                          "questionMr":  "[सराव] १, २, ३, ४, ५ या अंकांपासून पुनरावृत्ती न करता किती ४-अंकी सम संख्या तयार करता येतील?",
+                          "options":  [
+                                          "36",
+                                          "24",
+                                          "48",
+                                          "60"
+                                      ],
+                          "optionsMr":  [
+                                            "३६",
+                                            "२४",
+                                            "४८",
+                                            "६०"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Unit digit can be 2 or 4 (2 ways). Remaining 3 places from 4 digits = 4 × 3 × 2 = 24 ways. Total = 24 × 2 = 48.",
+                          "explanationMr":  "एकक स्थानी २ किंवा ४ (२ पर्याय). उरलेली ३ ठिकाणे ४ × ३ × २ = २४ प्रकारे. एकूण = २४ × २ = ४८."
+                      },
+                      {
+                          "section":  "1: Mensuration, Geometry, P\u0026C \u0026 DI (18 Qs)",
+                          "sectionMr":  "१: क्षेत्रफळ-घनफळ, भूमिती व माहिती विश्लेषण",
+                          "question":  "[Practice] A metallic sphere of radius 6 cm is melted and recast into small spherical balls of radius 1 cm. How many small balls are formed?",
+                          "questionMr":  "[सराव] ६ सेमी त्रिज्या असलेला धातूचा गोल वितळवून १ सेमी त्रिज्येचे किती लहान गोळे तयार करता येतील?",
+                          "options":  [
+                                          "144",
+                                          "36",
+                                          "108",
+                                          "216"
+                                      ],
+                          "optionsMr":  [
+                                            "१४४",
+                                            "३६",
+                                            "१०८",
+                                            "२१६"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "Number of balls = (R/r)³ = (6/1)³ = 216.",
+                          "explanationMr":  "गोळ्यांची संख्या = (R/r)³ = ६³ = २१६."
+                      },
+                      {
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2026] If the length of a rectangle is increased by 40%, by what percent should its breadth be decreased so that the area remains unchanged?",
                           "questionMr":  "[MPSC PYQ 2026] एका आयताची लांबी ४०% ने वाढवली, तर क्षेत्रफळ कायम राहण्यासाठी त्याची रुंदी किती टक्क्यांनी कमी करावी लागेल?",
@@ -334,7 +418,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "रुंदीत घट = (४० / १४०) × १०० = २००/७ = २८ ४/७%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2026] Out of the mangoes Teena had, 10% were rotten. She gave away 80% of the remaining mangoes and was left with 45 mangoes. How many mangoes did she have initially?",
                           "questionMr":  "[MPSC PYQ 2026] टीनाकडे असलेल्या आंब्यांपैकी १०% आंबे सडले. उरलेल्यांपैकी ८०% आंबे तिने देऊन टाकले व तिच्याकडे ४५ आंबे शिल्लक राहिले, तर तिच्याकडे सुरुवातीला किती आंबे होते?",
@@ -355,7 +439,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सुरुवातीचे आंबे x मानू. चांगले = ०.९०x. त्यातील २०% शिल्लक म्हणजे ०.१८x = ४५ =\u003e x = २५०."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2025] While measuring a rectangle, one side is taken 5% in excess and the other 10% in deficit. Find the percentage error in its area.",
                           "questionMr":  "[MPSC PYQ 2025] एका आयताची एक बाजू ५% जास्त व दुसरी बाजू १०% कमी मोजली, तर त्याच्या क्षेत्रफळात किती टक्के त्रुटी येईल?",
@@ -376,7 +460,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकूण बदल = +५ - १० - (५×१०)/१०० = -५.५%. म्हणून त्रुटी = ५.५%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2025] Mobile phone users increased from 43% to 65%. What is the percentage increase in mobile users relative to the initial 43%?",
                           "questionMr":  "[MPSC PYQ 2025] मोबाईल वापरकर्त्यांची संख्या ४३% वरून ६५% झाली, तर मूळ ४३% च्या तुलनेत ही वाढ किती टक्के आहे?",
@@ -397,7 +481,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "टक्केवारी वाढ = ((६५ - ४३) / ४३) × १०० = २२०० / ४३ ≈ ५१.१६%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2025 Grp C] From the following Histogram, what percent of decrease in production occurs from year 1976 to 1980 ?\n[Histogram data — Year: Production -\u003e 1976: 3000, 1977: 2500, 1978: 2000, 1979: 1000, 1980: 500]",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] खालील स्तंभालेखावरून, वर्ष 1976 ते 1980 पर्यंत उत्पादन किती टक्क्यांनी कमी झाले ?\n[स्तंभालेख माहिती — वर्ष: उत्पादन -\u003e 1976: 3000, 1977: 2500, 1978: 2000, 1979: 1000, 1980: 500]",
@@ -419,7 +503,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "1976 चे उत्पादन = 3000 व 1980 चे उत्पादन = 500. घट = 3000 - 500 = 2500. शेकडा घट = (2500 / 3000) × 100 = 83.33%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2025 Grp C] If the side of square is increased by 25%, then its area will be increased by what percentage ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] जर चौरसाची बाजू 25% ने वाढवली तर त्या चौरसाचे क्षेत्रफळ किती टक्क्यांनी वाढेल ?",
@@ -440,7 +524,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "क्षेत्रफळातील वाढ = 25 + 25 + (25 × 25)/100 = 50 + 6.25 = 56.25%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2024] A train starts from station A with some passengers. At station B, 50% get down and 25 board. At station C, 40% get down and 40 board. The final number of passengers is 40% of those at A. How many passengers got down at station B?",
                           "questionMr":  "[MPSC PYQ 2024] एक रेल्वे A स्थानकावरून काही प्रवाशांसह निघाली. B स्थानकावर ५०% प्रवासी उतरले व २५ चढले. C स्थानकावर ४०% उतरले व ४० चढले. आता रेल्वेत A च्या ४०% प्रवासी आहेत, तर B वर किती प्रवासी उतरले?",
@@ -461,7 +545,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "A वरील प्रवासी x मानू. B नंतर: 0.5x + 25. C नंतर: 0.6(0.5x + 25) + 40 = 0.3x + 55 = 0.4x =\u003e x = ५५०. B वर उतरलेले = ५५० च्या ५०% = २७५."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2023] A machine costs ₹16,000 and depreciates at 5% per year. What will be its value after 2 years?",
                           "questionMr":  "[MPSC PYQ 2023] एका यंत्राची किंमत ₹१६,००० असून तिचा दरवर्षी ५% घसारा होतो, तर २ वर्षांनंतर तिची किंमत किती होईल?",
@@ -482,7 +566,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "किंमत = १६००० × (९५/१००)² = १६००० × ०.९०२५ = ₹१४,४४०."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2023] Railway fare is increased successively by 20%, 10%, and 25%. Find the overall percentage increase.",
                           "questionMr":  "[MPSC PYQ 2023] रेल्वे भाड्यात अनुक्रमे २०%, १०% आणि २५% अशी सलग वाढ केल्यास एकूण किती टक्के वाढ होईल?",
@@ -503,7 +587,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "१०० × १.२० × १.१० × १.२५ = १६५. म्हणून एकूण वाढ = ६५%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2022] Out of 80 players, 36 play Kabaddi, 48 play Cricket, and 12 play both. What percentage of players play neither game?",
                           "questionMr":  "[MPSC PYQ 2022] ८० खेळाडूंपैकी ३६ कबड्डी, ४८ क्रिकेट आणि १२ दोन्ही खेळ खेळतात, तर एकही खेळ न खेळणाऱ्या खेळाडूंची टक्केवारी किती?",
@@ -524,7 +608,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "किमान एक खेळ खेळणारे = ३६ + ४८ - १२ = ७२. एकही न खेळणारे = ८० - ७२ = ८. टक्केवारी = (८/८०) × १०० = १०%."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2021] In a class of 100 students, 40 passed in Mathematics, 60 passed in English, and 8 failed in both. How many students passed in both subjects?",
                           "questionMr":  "[MPSC PYQ 2021] १०० विद्यार्थ्यांच्या वर्गात ४० गणितात उत्तीर्ण, ६० इंग्रजीत उत्तीर्ण आणि ८ दोन्ही विषयांत अनुत्तीर्ण झाले, तर दोन्ही विषयांत उत्तीर्ण झालेले विद्यार्थी किती?",
@@ -545,7 +629,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "किमान एका विषयात उत्तीर्ण = १०० - ८ = ९२. दोन्ही विषयांत उत्तीर्ण = ४० + ६० - ९२ = ८."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2021] The entry fee to a park was reduced by 35%, which increased the number of visitors by 40%. Find the percentage change in total income.",
                           "questionMr":  "[MPSC PYQ 2021] एका उद्यानाचे प्रवेश शुल्क ३५% ने कमी केल्यामुळे पर्यटकांची संख्या ४०% ने वाढली, तर एकूण उत्पन्नात किती टक्के बदल होईल?",
@@ -566,7 +650,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "०.६५ × १.४० = ०.९१ म्हणजेच ९% घट."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2016] Out of 950 boys in a college, 306 play Kho-Kho, 274 play Kabaddi and 370 play Foot-ball, of the total 79 play both Foot-ball and Kabaddi, 132 play Kho-Kho and Foot-ball and 91 play Kabaddi and Kho-Kho. 51 play all the three games. Then how many boys do not play any game ?",
                           "questionMr":  "[MPSC PYQ 2016] महाविद्यालयातील 950 मुलांपैकी 306 खो-खो खेळतात. 274 कबड्डी खेळतात आणि 370 फुटबॉल खेळतात. एकूण मुलांपैकी 79 फुटबॉल व कबड्डी, 132 खो-खो व फुटबॉल आणि 91 कबड्डी व खो-खो हे दोन खेळ खेळतात. 51 मुले तीनही खेळ खेळतात. तर एकही खेळ न खेळणाऱ्या मुलांची संख्या किती ?",
@@ -587,7 +671,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "किमान एक खेळ खेळणारी मुले = 306 + 274 + 370 − (79 + 132 + 91) + 51 = 950 − 302 + 51 = 699. एकही खेळ न खेळणारी मुले = 950 − 699 = 251."
                       },
                       {
-                          "section":  "2: Percentage \u0026 Venn Sets (14 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
                           "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
                           "question":  "[MPSC PYQ 2016] Suresh, Mahesh and Rahul started a business by investing total amount of ₹ 5,780. If Suresh invested 10% more than Mahesh and Mahesh invested 10% less than Rahul. How much amount did Rahul invested ?",
                           "questionMr":  "[MPSC PYQ 2016] सुरेश, महेश व राहुल यांनी एकूण ₹ 5,780 भांडवल गुंतवून एक व्यवसाय सुरू केला. त्यामधे सुरेशने महेशच्या तुलनेत 10% रक्कम जास्त व महेशने राहुलपेक्षा 10% कमी रक्कम गुंतविली. तर राहुलने किती रक्कम गुंतविली होती ?",
@@ -608,7 +692,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "राहुल = 100 मानल्यास महेश = 90 आणि सुरेश = 99. एकूण = 289 भाग = ₹ 5,780, म्हणून 1 भाग = ₹ 20. राहुलची गुंतवणूक = 100 × 20 = ₹ 2,000."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
+                          "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
+                          "question":  "[Practice] In an election between two candidates, 10% of voters did not cast their votes and 10% of polled votes were declared invalid. The winner got 54% of valid votes and won by 1,620 votes. Find the total number of registered voters.",
+                          "questionMr":  "[सराव] दोन उमेदवारांमधील निवडणुकीत १०% मतदारांनी मतदान केले नाही आणि झालेल्या मतदानापैकी १०% मते अवैध ठरली. विजयी उमेदवाराला वैध मतांच्या ५४% मते मिळून तो १,६२० मतांनी विजयी झाला, तर एकूण मतदार किती?",
+                          "options":  [
+                                          "25,000",
+                                          "22,500",
+                                          "30,000",
+                                          "20,000"
+                                      ],
+                          "optionsMr":  [
+                                            "२५,०००",
+                                            "२२,५००",
+                                            "३०,०००",
+                                            "२०,०००"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Valid votes = 0.9 × 0.9x = 0.81x. Margin = (54% - 46%) of 0.81x = 8% of 0.81x = 0.0648x = 1620 =\u003e x = 1620 / 0.0648 = 25,000.",
+                          "explanationMr":  "वैध मते = ०.८१x. मतांचा फरक = ८% × ०.८१x = ०.०६४८x = १६२० =\u003e x = २५,०००."
+                      },
+                      {
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
+                          "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
+                          "question":  "[Practice] The price of sugar rises by 25%. By how much percent must a family reduce its consumption so that the expenditure increases by only 10%?",
+                          "questionMr":  "[सराव] साखरेची किंमत २५% ने वाढली. खर्च फक्त १०% नेच वाढावा म्हणून एका कुटुंबाने वापर किती टक्क्यांनी कमी करावा?",
+                          "options":  [
+                                          "10%",
+                                          "12%",
+                                          "15%",
+                                          "12.5%"
+                                      ],
+                          "optionsMr":  [
+                                            "१०%",
+                                            "१२%",
+                                            "१५%",
+                                            "१२.५%"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "New price = 125, desired expenditure = 110. Reduction = (125 - 110)/125 × 100 = (15/125) × 100 = 12%.",
+                          "explanationMr":  "नवीन दर १२५, अपेक्षित खर्च ११०. घट = (१५/१२५) × १०० = १२%."
+                      },
+                      {
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
+                          "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
+                          "question":  "[Practice] A student scored 32% marks and failed by 12 marks, while another scored 42% marks and got 28 marks more than the passing marks. Find the maximum marks.",
+                          "questionMr":  "[सराव] एका विद्यार्थ्याला ३२% गुण मिळून तो १२ गुणांनी नापास झाला, तर दुसऱ्या विद्यार्थ्याला ४२% गुण मिळून तो उत्तीर्णतेपेक्षा २८ गुणांनी जास्त मिळवून पास झाला. कमाल गुण किती?",
+                          "options":  [
+                                          "500",
+                                          "300",
+                                          "400",
+                                          "450"
+                                      ],
+                          "optionsMr":  [
+                                            "५००",
+                                            "३००",
+                                            "४००",
+                                            "४५०"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "(42% - 32%) = 10% corresponds to 12 + 28 = 40 marks. Hence 100% = 400 marks.",
+                          "explanationMr":  "१०% फरक = १२ + २८ = ४० गुण. म्हणून १००% = ४०० गुण."
+                      },
+                      {
+                          "section":  "2: Percentage \u0026 Venn Sets (18 Qs)",
+                          "sectionMr":  "२: शेकडेवारी व संच सिद्धांत",
+                          "question":  "[Practice] In a survey of 120 people, 70 drink tea, 65 drink coffee, and 25 drink both. How many drink neither tea nor coffee?",
+                          "questionMr":  "[सराव] १२० लोकांच्या सर्वेक्षणात ७० जण चहा पितात, ६५ जण कॉफी पितात आणि २५ जण दोन्ही पितात, तर चहा किंवा कॉफी दोन्ही न पिणारे लोक किती?",
+                          "options":  [
+                                          "15",
+                                          "20",
+                                          "25",
+                                          "10"
+                                      ],
+                          "optionsMr":  [
+                                            "१५",
+                                            "२०",
+                                            "२५",
+                                            "१०"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "n(T ∪ C) = 70 + 65 - 25 = 110. Neither = 120 - 110 = 10.",
+                          "explanationMr":  "किमान एक पिणारे = ७० + ६५ - २५ = ११०. दोन्ही न पिणारे = १२० - ११० = १०."
+                      },
+                      {
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2025] Find the sum of the first 15 terms of the series: 1/(2×3) + 1/(3×4) + 1/(4×5) + ...",
                           "questionMr":  "[MPSC PYQ 2025] खालील मालिकेतील पहिल्या १५ पदांची बेरीज काढा: 1/(2×3) + 1/(3×4) + 1/(4×5) + ...",
@@ -629,7 +797,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "प्रत्येक पद 1/(n(n+1)) = 1/n - 1/(n+1). पहिले पद n=2 पासून सुरू होते, म्हणून १५ वे पद 1/(16×17) असेल. बेरीज = 1/2 - 1/17 = (17 - 2)/34 = 15/34."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2025] The sum of 6 consecutive even numbers A, B, C, D, E, F is 150. Find the sum of the next 3 consecutive even numbers.",
                           "questionMr":  "[MPSC PYQ 2025] A, B, C, D, E, F या ६ क्रमवार सम संख्यांची बेरीज १५० आहे, तर त्यांच्या पुढील ३ क्रमवार सम संख्यांची बेरीज किती?",
@@ -650,7 +818,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "६ क्रमवार सम संख्यांची सरासरी = १५०/६ = २५ (ही C आणि D च्या मधली संख्या आहे). म्हणून C = २४, D = २६, E = २८, F = ३०. पुढील ३ सम संख्या ३२, ३४, ३६ आहेत. त्यांची बेरीज = ३२ + ३४ + ३६ = १०२."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2025] How many numbers from 1 to 100 are divisible by 4 and also contain the digit \u00274\u0027?",
                           "questionMr":  "[MPSC PYQ 2025] १ ते १०० मधील किती संख्यांना ४ ने भाग जातो आणि त्यामध्ये \u0027४\u0027 हा अंक येतो?",
@@ -671,7 +839,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "१ ते १०० मध्ये ४ ने भाग जाणाऱ्या आणि \u0027४\u0027 हा अंक असलेल्या संख्या: ४, २४, ४०, ४४, ४८, ६४, ८४. एकूण संख्या = ७."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2025 Grp C] A sum of Rs. 5,000 amounts to Rs. 5,600 in three years at simple interest. If the rate of interest is increased by 3%, what will be the amount of the same sum in three years ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] सरळ व्याजाने 5,000 रुपयांची रक्कम तीन वर्षात 5,600 रुपये होते. जर व्याजदरात 3% वाढ केली, तर याच मूळ रकमेचे तीन वर्षानंतर किती रुपये होतील ?",
@@ -692,7 +860,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "व्याजदरात 3% वाढ केल्यास 3 वर्षात मिळणारे अतिरिक्त व्याज = (5000 × 3 × 3)/100 = 450 रुपये. म्हणून नवीन रास = 5,600 + 450 = 6,050 रुपये."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2025 Grp C] If four-fifth of a number is greater than 60% of that number by 10, then what is that number ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] एका संख्येची चार-पंचमांश ही त्या संख्येच्या 60% पेक्षा 10 ने जास्त असल्यास ती संख्या कोणती ?",
@@ -713,7 +881,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "संख्येचा 4/5 भाग म्हणजे 80%. 80% - 60% = 20% = 10. म्हणून ती संख्या = 10 × 5 = 50."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2025 Grp C] The difference between the squares of two consecutive odd numbers is 112. What is the square of the smaller number ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] दोन क्रमागत विषम संख्यांच्या वर्गातील फरक 112 आहे. तर त्यापैकी लहान संख्येचा वर्ग किती ?",
@@ -734,7 +902,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "समजा लहान विषम संख्या x आणि मोठी x + 2 आहे. (x + 2)² - x² = 112 =\u003e 4x + 4 = 112 =\u003e 4x = 108 =\u003e x = 27. लहान संख्येचा वर्ग = 27² = 729."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2024] How many numbers between 150 and 500 are divisible by 11?",
                           "questionMr":  "[MPSC PYQ 2024] १५० ते ५०० दरम्यान ११ ने भाग जाणाऱ्या एकूण संख्या किती?",
@@ -755,7 +923,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "१५० पेक्षा मोठी ११ च्या पटीतील पहिली संख्या = ११ × १४ = १५४. ५०० पेक्षा लहान शेवटची संख्या = ११ × ४५ = ४९५. एकूण संख्या = ४५ - १४ + १ = ३२."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2022] What is the average of all natural numbers from 1 to 97?",
                           "questionMr":  "[MPSC PYQ 2022] १ ते ९७ पर्यंतच्या सर्व नैसर्गिक संख्यांची सरासरी किती?",
@@ -776,7 +944,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पहिल्या n नैसर्गिक संख्यांची सरासरी = (n + १)/२ = (९७ + १)/२ = ९८/२ = ४९."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2021] A devotee climbs a temple with 24 steps, placing flowers equal to the step number on each step. He then offers 9 flowers to God and has 17 flowers left. How many flowers did he have initially?",
                           "questionMr":  "[MPSC PYQ 2021] एका मंदिराच्या २४ पायऱ्या चढताना एक भाविक प्रत्येक पायरीवर तिच्या क्रमांकाएवढी फुले ठेवतो. त्यानंतर तो देवाला ९ फुले वाहतो व त्याच्याकडे १७ फुले शिल्लक राहतात, तर त्याच्याकडे सुरुवातीला किती फुले होती?",
@@ -797,7 +965,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "२४ पायऱ्यांवर ठेवलेली फुले = १ + २ + ... + २४ = (२४ × २५)/२ = ३००. सुरुवातीची एकूण फुले = ३०० + ९ + १७ = ३२६."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2019] Half of a pole is in mud, one-third is in water, and 7 units are above water. What is the total length of the pole?",
                           "questionMr":  "[MPSC PYQ 2019] एका खांबाचा १/२ भाग चिखलात, १/३ भाग पाण्यात आणि ७ एकक भाग पाण्याबाहेर आहे, तर खांबाची एकूण लांबी किती?",
@@ -818,7 +986,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पाण्याबाहेरील भाग = १ - (१/२ + १/३) = १ - ५/६ = १/६. म्हणून (१/६) × लांबी = ७ =\u003e लांबी = ७ × ६ = ४२ एकक."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2019] Bottle X contains 1 litre of lemon juice. Juice from X is poured into bottle Y (capacity 0.5 L, already 1/5 full) and bottle Z (already 1/2 full), leaving 0.6 L in X. Then Z is filled to capacity with water. What is the total liquid in Z?",
                           "questionMr":  "[MPSC PYQ 2019] X बाटलीत १ लिटर लिंबू सरबत आहे. त्यातील काही सरबत Y (क्षमता ०.५ लि., १/५ भरलेली) व Z (१/२ भरलेली) बाटलीत ओतल्यावर X मध्ये ०.६ लि. उरते. नंतर Z बाटली पाण्याने पूर्ण भरली, तर Z मधील एकूण द्रव किती?",
@@ -839,7 +1007,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "X मधून ओतलेले सरबत = १ - ०.६ = ०.४ लि. बाटली Y मध्ये आधी (१/५)×०.५ = ०.१ लि. होते. MPSC च्या अंतिम उत्तरतालिकेत Z बाटलीतील एकूण द्रव ०.६ लि. दिलेले आहे."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2016] The HCF and LCM of two numbers are 6 and 72 respectively. If the ratio of two numbers is 3 : 4, then which is smaller of these two numbers ?",
                           "questionMr":  "[MPSC PYQ 2016] दोन संख्यांचा म.सा.वि. आणि ल.सा.वि. अनुक्रमे 6 व 72 आहे. जर दोन संख्यांचे गुणोत्तर 3 : 4 आहे तर त्या दोन संख्यातील लहान संख्या कोणती ?",
@@ -860,7 +1028,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "संख्यांचे गुणोत्तर 3 : 4 आणि म.सा.वि. 6 असल्यामुळे त्या संख्या 3 × 6 = 18 व 4 × 6 = 24 आहेत. त्यातील लहान संख्या 18 आहे."
                       },
                       {
-                          "section":  "3: Number System \u0026 HCF/LCM (13 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
                           "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
                           "question":  "[MPSC PYQ 2016] Sum of four consecutive odd numbers is 48. What is the sum of squares of these numbers ?",
                           "questionMr":  "[MPSC PYQ 2016] चार क्रमागत विषम संख्यांची बेरीज 48 आहे. तर त्या संख्यांच्या वर्गांची बेरीज किती ?",
@@ -881,7 +1049,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "चार क्रमागत विषम संख्यांची सरासरी = 48 / 4 = 12, म्हणून त्या संख्या 9, 11, 13, 15 आहेत. वर्गांची बेरीज = 81 + 121 + 169 + 225 = 596."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
+                          "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
+                          "question":  "[Practice] Find the unit digit of (234)^95 + (789)^42.",
+                          "questionMr":  "[सराव] (234)^95 + (789)^42 या संख्येच्या एकक स्थानी कोणता अंक येईल?",
+                          "options":  [
+                                          "5",
+                                          "3",
+                                          "7",
+                                          "1"
+                                      ],
+                          "optionsMr":  [
+                                            "५",
+                                            "३",
+                                            "७",
+                                            "१"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Unit digit of 4^odd is 4, so (234)^95 ends in 4. Unit digit of 9^even is 1, so (789)^42 ends in 1. Sum unit digit = 4 + 1 = 5.",
+                          "explanationMr":  "४ चा विषम घात असल्यास एकक स्थानी ४ येतो, तर ९ चा सम घात असल्यास एकक स्थानी १ येतो. म्हणून ४ + १ = ५."
+                      },
+                      {
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
+                          "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
+                          "question":  "[Practice] If the 7-digit number 54x29y6 is divisible by 72, what is the maximum possible value of (2x + 3y)?",
+                          "questionMr":  "[सराव] जर 54x29y6 या ७ अंकी संख्येला ७२ ने पूर्ण भाग जात असेल, तर (2x + 3y) ची कमाल किंमत किती?",
+                          "options":  [
+                                          "23",
+                                          "27",
+                                          "29",
+                                          "35"
+                                      ],
+                          "optionsMr":  [
+                                            "२३",
+                                            "२७",
+                                            "२९",
+                                            "३५"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "Divisible by 72 means divisible by 8 and 9. For 8: 9y6 is divisible by 8 =\u003e y = 3 (936) or y = 7 (976). Sum of digits = 26 + x + y. For max (2x+3y), take y = 7: 33 + x divisible by 9 =\u003e x = 3. Then 2(3) + 3(7) = 27 (for y = 3, x = 7 gives 23).",
+                          "explanationMr":  "७२ ने भाग जाण्यासाठी ८ आणि ९ ने भाग जाणे आवश्यक आहे. ८ साठी 9y6 ला भाग जायला हवा =\u003e y = ३ किंवा ७. कमाल किमतीसाठी y = ७ घेतल्यास ५+४+x+२+९+७+६ = ३३+x ला ९ ने भाग जाण्यासाठी x = ३. म्हणून २(३)+३(७) = २७."
+                      },
+                      {
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
+                          "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
+                          "question":  "[Practice] Find the least number which when divided by 12, 15, 20, and 54 leaves a remainder of 8 in each case.",
+                          "questionMr":  "[सराव] अशी लहानात लहान संख्या कोणती, जिला १२, १५, २० आणि ५४ ने भागल्यास प्रत्येक वेळी बाकी ८ उरते?",
+                          "options":  [
+                                          "532",
+                                          "540",
+                                          "548",
+                                          "556"
+                                      ],
+                          "optionsMr":  [
+                                            "५३२",
+                                            "५४०",
+                                            "५४८",
+                                            "५५६"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "LCM(12, 15, 20, 54) = 540. Required number = 540 + 8 = 548.",
+                          "explanationMr":  "१२, १५, २० आणि ५४ चा लसावि = ५४०. आवश्यक संख्या = ५४० + ८ = ५४८."
+                      },
+                      {
+                          "section":  "3: Number System \u0026 HCF/LCM (17 Qs)",
+                          "sectionMr":  "३: संख्याज्ञान आणि मसावि-लसावि",
+                          "question":  "[Practice] Five bells toll at intervals of 3, 5, 6, 8, and 10 seconds respectively. If they toll together at 10:00 AM, how many times will they toll together in the next 30 minutes (excluding 10:00 AM)?",
+                          "questionMr":  "[सराव] पाच घंटा अनुक्रमे ३, ५, ६, ८ आणि १० सेकंदांच्या अंतराने वाजतात. सकाळी १०:०० वाजता त्या एकत्र वाजल्यास, पुढील ३० मिनिटांत (१०:०० वगळून) त्या किती वेळा एकत्र वाजतील?",
+                          "options":  [
+                                          "16",
+                                          "18",
+                                          "12",
+                                          "15"
+                                      ],
+                          "optionsMr":  [
+                                            "१६",
+                                            "१८",
+                                            "१२",
+                                            "१५"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "LCM(3, 5, 6, 8, 10) = 120 seconds = 2 minutes. In 30 minutes, they toll together 30 / 2 = 15 times (excluding the start at 10:00 AM).",
+                          "explanationMr":  "३, ५, ६, ८, १० चा लसावि = १२० सेकंद = २ मिनिटे. ३० मिनिटांत ३० / २ = १५ वेळा त्या एकत्र वाजतील."
+                      },
+                      {
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2026] Simplify: (√45 + √245) ÷ (√320 - √180)",
                           "questionMr":  "[MPSC PYQ 2026] सोपे रूप द्या: (√45 + √245) ÷ (√320 - √180)",
@@ -902,7 +1154,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "√45 = 3√5, √245 = 7√5, √320 = 8√5, √180 = 6√5. म्हणून (3√5 + 7√5) / (8√5 - 6√5) = 10√5 / 2√5 = 5."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2026] If 2x + 3y = 118 and 2x - 3y = -62, find the value of y.",
                           "questionMr":  "[MPSC PYQ 2026] जर 2x + 3y = 118 आणि 2x - 3y = -62, तर y ची किंमत काढा.",
@@ -923,7 +1175,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "पहिल्या समीकरणातून दुसरे समीकरण वजा करा: (2x + 3y) - (2x - 3y) = 118 - (-62) =\u003e 6y = 180 =\u003e y = 30."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2025 Grp C] Find the value of following, –\n((0.11)² - (0.01)²) / 1.2 = __________.",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] खालील किंमत काढा, –\n((0.11)² - (0.01)²) / 1.2 = __________.",
@@ -944,7 +1196,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "a² - b² = (a + b)(a - b) सूत्र वापरून: ((0.11 + 0.01)(0.11 - 0.01)) / 1.2 = (0.12 × 0.10) / 1.2 = 0.01."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2025 Grp C] If Spandan has read 3/6th part of a book of 120 pages, then how many pages of that book he did not read ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] स्पंदनने 120 पानांच्या एका पुस्तकाचा 3/6 वा भाग वाचला असेल, तर त्याने त्या पुस्तकाची किती पाने वाचलेली नाहीत ?",
@@ -965,7 +1217,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "स्पंदनने 3/6 म्हणजेच अर्धे पुस्तक वाचले, तर न वाचलेला भाग = 1 - 3/6 = 3/6 = 1/2. न वाचलेली पाने = 120 × (1/2) = 60 पाने."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2024] Evaluate: ((3.49)² - (0.51)²) / (3.49 - 0.51)",
                           "questionMr":  "[MPSC PYQ 2024] किंमत काढा: ((3.49)² - (0.51)²) / (3.49 - 0.51)",
@@ -986,7 +1238,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "(a² - b²)/(a - b) = a + b या सूत्रानुसार: ३.४९ + ०.५१ = ४."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2023] Evaluate: (0.1³ + 0.02³) / (0.2³ + 0.04³)",
                           "questionMr":  "[MPSC PYQ 2023] किंमत काढा: (0.1³ + 0.02³) / (0.2³ + 0.04³)",
@@ -1007,7 +1259,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "छेदातून २³ = ८ सामाईक घेतल्यास (0.1³ + 0.02³) कट होते. उरते १/८ = ०.१२५."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2023] Simplify: [(-2 - 3) × (5 + 3) ÷ (-2 - 3)] / [(-6 - 4) ÷ (-7 - 5)]",
                           "questionMr":  "[MPSC PYQ 2023] सोपे रूप द्या: [(-2 - 3) × (5 + 3) ÷ (-2 - 3)] / [(-6 - 4) ÷ (-7 - 5)]",
@@ -1028,7 +1280,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "अंश = (-५) × ८ ÷ (-५) = ८. छेद = (-१०) ÷ (-१२) = ५/६. उत्तर = ८ ÷ (५/६) = ४८/५ = ९.६."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2021] Arrange the fractions 5/8, 9/13, 11/17 in descending order.",
                           "questionMr":  "[MPSC PYQ 2021] 5/8, 9/13, 11/17 हे अपूर्णांक उतरत्या क्रमाने लावा.",
@@ -1049,7 +1301,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "५/८ = ०.६२५, ९/१३ ≈ ०.६९२, ११/१७ ≈ ०.६४७. उतरता क्रम: ९/१३, ११/१७, ५/८."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2018] A lizard\u0027s head is 7 cm long. Its body is equal to its head plus tail, and its tail is equal to its head plus half its body. What is the total length of the lizard?",
                           "questionMr":  "[MPSC PYQ 2018] एका सरड्याचे डोके ७ सेमी लांब आहे. त्याचे धड हे डोके व शेपूट यांच्या बेरजेएवढे आहे, तर शेपूट हे डोके व धडाच्या निम्म्याएवढे आहे. सरड्याची एकूण लांबी किती?",
@@ -1070,7 +1322,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "डोके = ७. धड = ७ + शेपूट आणि शेपूट = ७ + धड/२. म्हणून धड = १४ + धड/२ =\u003e धड = २८ सेमी, शेपूट = २१ सेमी. एकूण लांबी = ७ + २८ + २१ = ५६ सेमी."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2016] Find value of, √(28 − 5√12) = ?",
                           "questionMr":  "[MPSC PYQ 2016] किंमत काढा, √(28 − 5√12) = ?",
@@ -1091,7 +1343,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "28 − 5√12 = 28 − 10√3 = (5 − √3)². याचे धन वर्गमूळ 5 − √3 येते."
                       },
                       {
-                          "section":  "4: Simplification, Fractions \u0026 Equations (11 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
                           "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
                           "question":  "[MPSC PYQ 2016] Find : 1/(148 × 384) + 1/(384 × 236) − 1/(148 × 236) = ?",
                           "questionMr":  "[MPSC PYQ 2016] किंमत काढा : 1/(148 × 384) + 1/(384 × 236) − 1/(148 × 236) = ?",
@@ -1112,7 +1364,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सामाईक छेद (148 × 384 × 236) घेतल्यास अंशात 236 + 148 − 384 = 0 येते; म्हणून संपूर्ण राशीची किंमत 0 आहे."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
+                          "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
+                          "question":  "[Practice] If x + 1/x = 5, find the value of x³ + 1/x³.",
+                          "questionMr":  "[सराव] जर x + 1/x = 5, तर x³ + 1/x³ ची किंमत किती?",
+                          "options":  [
+                                          "110",
+                                          "115",
+                                          "140",
+                                          "125"
+                                      ],
+                          "optionsMr":  [
+                                            "११०",
+                                            "११५",
+                                            "१४०",
+                                            "१२५"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "x³ + 1/x³ = (x + 1/x)³ - 3(x + 1/x) = 5³ - 3(5) = 125 - 15 = 110.",
+                          "explanationMr":  "x³ + 1/x³ = (x + 1/x)³ - 3(x + 1/x) = ५³ - ३(५) = १२५ - १५ = ११०."
+                      },
+                      {
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
+                          "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
+                          "question":  "[Practice] Express the recurring decimal 0.36̄ (where only 6 repeats) as a fraction in simplest form.",
+                          "questionMr":  "[सराव] 0.36̄ (फक्त ६ आवर्ती) हा आवर्ती दशांश अपूर्णांक साध्या अपूर्णांकात लिहा.",
+                          "options":  [
+                                          "4/11",
+                                          "11/30",
+                                          "7/18",
+                                          "3/8"
+                                      ],
+                          "optionsMr":  [
+                                            "4/11",
+                                            "11/30",
+                                            "7/18",
+                                            "3/8"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "0.3666... = (36 - 3)/90 = 33/90 = 11/30.",
+                          "explanationMr":  "0.36̄ = (३६ - ३)/९० = ३३/९० = ११/३०."
+                      },
+                      {
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
+                          "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
+                          "question":  "[Practice] Find the value of √(12 + √(12 + √(12 + ... ∞))).",
+                          "questionMr":  "[सराव] √(12 + √(12 + √(12 + ... ∞))) ची किंमत काढा.",
+                          "options":  [
+                                          "12",
+                                          "3",
+                                          "4",
+                                          "6"
+                                      ],
+                          "optionsMr":  [
+                                            "१२",
+                                            "३",
+                                            "४",
+                                            "६"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "12 = 3 × 4 (consecutive integers). With \u0027+\u0027 sign, the answer is the larger factor = 4.",
+                          "explanationMr":  "१२ = ३ × ४ (क्रमवार अवयव). \u0027+\u0027 चिन्ह असल्यास मोठा अवयव म्हणजे ४ हे उत्तर."
+                      },
+                      {
+                          "section":  "4: Simplification, Fractions \u0026 Equations (15 Qs)",
+                          "sectionMr":  "४: सरलीकरण, अपूर्णांक व समीकरणे",
+                          "question":  "[Practice] Simplify: 12 ÷ 3 of 2 + 4 × 2 - 6 ÷ 3",
+                          "questionMr":  "[सराव] सोपे रूप द्या: 12 ÷ 3 of 2 + 4 × 2 - 6 ÷ 3",
+                          "options":  [
+                                          "10",
+                                          "6",
+                                          "14",
+                                          "8"
+                                      ],
+                          "optionsMr":  [
+                                            "१०",
+                                            "६",
+                                            "१४",
+                                            "८"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "By BODMAS, \u0027of\u0027 is evaluated first: 3 of 2 = 6. Then 12 ÷ 6 + 8 - 2 = 2 + 8 - 2 = 8.",
+                          "explanationMr":  "BODMAS नुसार आधी \u0027of\u0027 सोडवा: ३ × २ = ६. नंतर १२ ÷ ६ + ८ - २ = २ + ८ - २ = ८."
+                      },
+                      {
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2025] The average price of 10 books is ₹16, while the average price of 8 of them is ₹9.50. If the prices of the remaining 2 books differ by 40%, find their prices.",
                           "questionMr":  "[MPSC PYQ 2025] १० पुस्तकांची सरासरी किंमत ₹१६ आहे, त्यापैकी ८ पुस्तकांची सरासरी किंमत ₹९.५० आहे. उरलेल्या २ पुस्तकांच्या किमतीत ४०% चा फरक असल्यास त्यांच्या किमती किती?",
@@ -1133,7 +1469,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "१० पुस्तके = १६०, ८ पुस्तके = ७६. उरलेली २ = ८४. x + 1.4x = 84 =\u003e x = ₹३५ आणि दुसरे ₹४९."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2025 Grp C] The average age of Ram, Sham and John 5 years ago was 16 years. What will be their average age after 5 years ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] राम, शाम व जॉन यांच्या 5 वर्षांपूर्वीच्या वयाची सरासरी 16 वर्षे होती. तर 5 वर्षांनंतर त्यांच्या वयाची सरासरी किती होईल ?",
@@ -1154,7 +1490,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "5 वर्षांपूर्वीची सरासरी = 16 वर्षे; आजची सरासरी = 16 + 5 = 21 वर्षे; आणि आजपासून 5 वर्षांनंतरची सरासरी = 21 + 5 = 26 वर्षे होईल."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2024] Five years ago, the average age of Rekha and Neha was 34 years. Today, the average age of Rekha, Neha, and Niraj is 33 years. What will be Niraj\u0027s age after 10 years?",
                           "questionMr":  "[MPSC PYQ 2024] ५ वर्षांपूर्वी रेखा व नेहा यांचे सरासरी वय ३४ वर्षे होते. आज रेखा, नेहा व नीरज यांचे सरासरी वय ३३ वर्षे आहे, तर १० वर्षांनंतर नीरजचे वय किती असेल?",
@@ -1175,7 +1511,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "आज रेखा + नेहा = ६८ + १० = ७८. आज तिघांची बेरीज = ३३ × ३ = ९९. नीरजचे आजचे वय = ९९ - ७८ = २१. १० वर्षांनंतर = ३१ वर्षे."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2023] The sum of the present ages of 3 persons is 72 years. Seven years ago, their ages were in the ratio 4 : 6 : 7. Find their present ages.",
                           "questionMr":  "[MPSC PYQ 2023] तीन व्यक्तींच्या आजच्या वयांची बेरीज ७२ वर्षे आहे. ७ वर्षांपूर्वी त्यांच्या वयांचे गुणोत्तर ४ : ६ : ७ होते, तर त्यांची आजची वये काढा.",
@@ -1196,7 +1532,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "७ वर्षांपूर्वीची बेरीज = ७२ - २१ = ५१. १७x = ५१ =\u003e x = ३. ७ वर्षांपूर्वीची वये १२, १८, २१. आजची वये = १९, २५, २८."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2023] A batsman scores 98 runs in his 19th innings and thereby increases his average by 4 runs. What is his new average?",
                           "questionMr":  "[MPSC PYQ 2023] एका फलंदाजाने १९ व्या डावात ९८ धावा केल्यामुळे त्याची सरासरी ४ ने वाढली, तर त्याची नवीन सरासरी किती?",
@@ -1217,7 +1553,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "नवीन सरासरी = ९८ - (१८ × ४) = ९८ - ७२ = २६."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2023] Mother\u0027s age is 2.5 times Ankita\u0027s age and 4 times her brother\u0027s age. The sum of their three ages is 66 years. Find the brother\u0027s age after 2 years.",
                           "questionMr":  "[MPSC PYQ 2023] आईचे वय अंकिताच्या २.५ पट व तिच्या भावाच्या ४ पट आहे. तिघांच्या वयांची बेरीज ६६ वर्षे असल्यास भावाचे २ वर्षांनंतरचे वय किती?",
@@ -1238,7 +1574,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "आई = २०k मानल्यास अंकिता = ८k, भाऊ = ५k. ३३k = ६६ =\u003e k = २. भाऊ = १०; २ वर्षांनंतर = १२ वर्षे."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2020] The sum of the present ages of 3 persons is 72 years. Seven years ago, their ages were in the ratio 4 : 6 : 7. What are their present ages?",
                           "questionMr":  "[MPSC PYQ 2020] तीन व्यक्तींच्या आजच्या वयांची बेरीज ७२ वर्षे आहे. सात वर्षांपूर्वी त्यांच्या वयांचे गुणोत्तर ४ : ६ : ७ होते, तर त्यांची आजची वये किती?",
@@ -1259,7 +1595,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "७ वर्षांपूर्वी वयांची बेरीज = ७२ - २१ = ५१. गुणोत्तरांची बेरीज = १७ =\u003e १ भाग = ३. ७ वर्षांपूर्वीची वये = १२, १८, २१. आजची वये = १९, २५, २८ वर्षे."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2019] Ratio of Ajay\u0027s age to Vikas\u0027s age is 3 : 11. Vikas is 12 years younger than Meena. Meena\u0027s age after 7 years will be 85. If Ajay\u0027s father is 25 years older than Ajay, find his father\u0027s present age.",
                           "questionMr":  "[MPSC PYQ 2019] अजय व विकास यांच्या वयांचे गुणोत्तर ३ : ११ आहे. विकास मीनापेक्षा १२ वर्षांनी लहान आहे. ७ वर्षांनंतर मीनाचे वय ८५ वर्षे होईल. अजयचे वडील अजयपेक्षा २५ वर्षांनी मोठे असल्यास वडिलांचे आजचे वय किती?",
@@ -1280,7 +1616,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "मीना = ८५ - ७ = ७८. विकास = ७८ - १२ = ६६. ११ भाग = ६६ =\u003e अजय = १८. वडील = १८ + २५ = ४३ वर्षे."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2018] If the average of p and q is 20, the average of q and y is 25, and the average of p, q, and y is 23, find the average of p and y.",
                           "questionMr":  "[MPSC PYQ 2018] जर p व q ची सरासरी २०, q व y ची सरासरी २५ आणि p, q, y ची सरासरी २३ असेल, तर p व y ची सरासरी किती?",
@@ -1301,7 +1637,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "p + q = ४०, q + y = ५०, p + q + y = ६९ =\u003e p = १९, y = २९. सरासरी = (१९ + २९)/२ = २४."
                       },
                       {
-                          "section":  "5: Averages \u0026 Ages (10 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
                           "sectionMr":  "५: सरासरी व वयवारी",
                           "question":  "[MPSC PYQ 2016] A batsman has certain average of runs for 12 innings. In the 13th inning, he scored 64 runs thereby decreasing the average by 2. What is the average of runs after 13th innings ?",
                           "questionMr":  "[MPSC PYQ 2016] एका फलंदाजाने 12 डावांमध्ये सरासरी काही धावा काढल्या. 13 व्या डावात त्याने 64 धावा काढल्यामुळे त्याची सरासरी धावसंख्या 2 ने कमी झाली; तर 13 व्या डावानंतर त्याच्या धावांची सरासरी किती ?",
@@ -1322,7 +1658,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "12 डावांची सरासरी x मानू. (12x + 64) / 13 = x − 2, यावरून x = 90. 13 व्या डावानंतरची सरासरी = 90 − 2 = 88."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
+                          "sectionMr":  "५: सरासरी व वयवारी",
+                          "question":  "[Practice] The average weight of 20 students is 45 kg. When a new student joins, the average increases by 1 kg. Find the weight of the new student.",
+                          "questionMr":  "[सराव] २० विद्यार्थ्यांचे सरासरी वजन ४५ किलो आहे. एक नवीन विद्यार्थी आल्यामुळे सरासरी १ किलोने वाढली, तर नवीन विद्यार्थ्याचे वजन किती?",
+                          "options":  [
+                                          "66 kg",
+                                          "64 kg",
+                                          "67 kg",
+                                          "65 kg"
+                                      ],
+                          "optionsMr":  [
+                                            "६६ किलो",
+                                            "६४ किलो",
+                                            "६७ किलो",
+                                            "६५ किलो"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Weight = 45 + 21 × 1 = 66 kg.",
+                          "explanationMr":  "वजन = ४५ + २१ × १ = ६६ किलो."
+                      },
+                      {
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
+                          "sectionMr":  "५: सरासरी व वयवारी",
+                          "question":  "[Practice] The average of 11 numbers is 50. The average of the first 6 numbers is 49 and that of the last 6 numbers is 52. Find the 6th number.",
+                          "questionMr":  "[सराव] ११ संख्यांची सरासरी ५० आहे. पहिल्या ६ संख्यांची सरासरी ४९ व शेवटच्या ६ संख्यांची सरासरी ५२ असल्यास ६ वी संख्या कोणती?",
+                          "options":  [
+                                          "54",
+                                          "56",
+                                          "58",
+                                          "52"
+                                      ],
+                          "optionsMr":  [
+                                            "५४",
+                                            "५६",
+                                            "५८",
+                                            "५२"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "6th number = (6×49 + 6×52) - 11×50 = (294 + 312) - 550 = 606 - 550 = 56.",
+                          "explanationMr":  "६ वी संख्या = (२९४ + ३१२) - ५५० = ६०६ - ५५० = ५६."
+                      },
+                      {
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
+                          "sectionMr":  "५: सरासरी व वयवारी",
+                          "question":  "[Practice] The average age of a husband and wife at the time of their marriage 5 years ago was 25 years. Now the average age of the family (husband, wife, and a child) is 21 years. Find the present age of the child.",
+                          "questionMr":  "[सराव] ५ वर्षांपूर्वी लग्नाच्या वेळी पती व पत्नीचे सरासरी वय २५ वर्षे होते. आज पती, पत्नी व मूल यांचे सरासरी वय २१ वर्षे आहे, तर मुलाचे आजचे वय किती?",
+                          "options":  [
+                                          "5 years",
+                                          "2 years",
+                                          "3 years",
+                                          "4 years"
+                                      ],
+                          "optionsMr":  [
+                                            "५ वर्षे",
+                                            "२ वर्षे",
+                                            "३ वर्षे",
+                                            "४ वर्षे"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Husband + Wife today = 50 + 10 = 60. Family today = 21 × 3 = 63. Child = 63 - 60 = 3 years.",
+                          "explanationMr":  "आज पती + पत्नी = ५० + १० = ६०. तिघांची बेरीज = २१ × ३ = ६३. मूल = ६३ - ६० = ३ वर्षे."
+                      },
+                      {
+                          "section":  "5: Averages \u0026 Ages (14 Qs)",
+                          "sectionMr":  "५: सरासरी व वयवारी",
+                          "question":  "[Practice] The present age of a father is 3 times that of his son. After 12 years, the father\u0027s age will be twice his son\u0027s age. Find the son\u0027s present age.",
+                          "questionMr":  "[सराव] वडिलांचे आजचे वय मुलाच्या आजच्या वयाच्या तिप्पट आहे. १२ वर्षांनंतर वडिलांचे वय मुलाच्या दुप्पट होईल, तर मुलाचे आजचे वय किती?",
+                          "options":  [
+                                          "14 years",
+                                          "15 years",
+                                          "10 years",
+                                          "12 years"
+                                      ],
+                          "optionsMr":  [
+                                            "१४ वर्षे",
+                                            "१५ वर्षे",
+                                            "१० वर्षे",
+                                            "१२ वर्षे"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "3x + 12 = 2(x + 12) =\u003e 3x + 12 = 2x + 24 =\u003e x = 12 years.",
+                          "explanationMr":  "3x + 12 = 2(x + 12) =\u003e x = १२ वर्षे."
+                      },
+                      {
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2026] Two trains are moving in the same direction at 112 km/h and 76 km/h. The faster train crosses a man sitting in the slower train in 20 seconds. Find the length of the faster train.",
                           "questionMr":  "[MPSC PYQ 2026] दोन रेल्वे एकाच दिशेने अनुक्रमे ११२ किमी/तास व ७६ किमी/तास वेगाने धावत आहेत. वेगवान रेल्वे धीम्या रेल्वेत बसलेल्या एका प्रवाशाला २० सेकंदांत ओलांडते, तर वेगवान रेल्वेची लांबी किती?",
@@ -1343,7 +1763,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सापेक्ष वेग = ११२ - ७६ = ३६ किमी/तास = १० मी/से. लांबी = १० × २० = २०० मी."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2025 Grp C] The distance between Mumbai and Goa is 540 km. Two trains start running at the same time in the morning at 7.30 a.m. in opposite directions from these two stations with speed of 60 km/hr and 75 km/hr respectively. At what time will they cross each other ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] मुंबई आणि गोवा या स्थानकांतील अंतर 540 किमी आहे. दोन रेल्वे गाड्या सकाळी 7.30 वाजता एकाच वेळी या दोन्ही स्थानकांवरून परस्पर विरुद्ध दिशेने निघतात. त्यांचे वेग अनुक्रमे 60 किमी/तास आणि 75 किमी/तास आहेत. तर त्या दोन्ही गाड्या एकमेकांना किती वाजता भेटतील ?",
@@ -1364,7 +1784,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दोन्ही गाड्या परस्पर विरुद्ध दिशेने जात असल्याने सापेक्ष वेग = 60 + 75 = 135 किमी/तास. भेटण्यास लागणारा वेळ = 540 / 135 = 4 तास. सकाळी 7.30 + 4 तास = सकाळी 11.30 वाजता त्या एकमेकांना भेटतील."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2024] A 700 m long train running at 80 km/h crosses a platform in 72 seconds. Find the length of the platform.",
                           "questionMr":  "[MPSC PYQ 2024] ८० किमी/तास वेगाने धावणारी ७०० मी लांबीची रेल्वे एक प्लॅटफॉर्म ७२ सेकंदांत ओलांडते, तर प्लॅटफॉर्मची लांबी किती?",
@@ -1385,7 +1805,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "वेग = ८० × ५/१८ = २००/९ मी/से. एकूण अंतर = (२००/९) × ७२ = १६०० मी. प्लॅटफॉर्म = १६०० - ७०० = ९०० मी."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2024] A train running at 54 km/h crosses an electric pole in 9 seconds. Find the length of the train.",
                           "questionMr":  "[MPSC PYQ 2024] ५४ किमी/तास वेगाने धावणारी रेल्वे एका विजेच्या खांबाला ९ सेकंदांत ओलांडते, तर रेल्वेची लांबी किती?",
@@ -1406,7 +1826,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "वेग = ५४ × ५/१८ = १५ मी/से. लांबी = १५ × ९ = १३५ मी."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2022] Electric poles along a railway track are 50 m apart. How much time will a train moving at 40 km/h take to count 5,601 poles?",
                           "questionMr":  "[MPSC PYQ 2022] रेल्वे मार्गावरील विजेचे खांब प्रत्येकी ५० मीटर अंतरावर आहेत. ४० किमी/तास वेगाने धावणाऱ्या रेल्वेला ५,६०१ खांब मोजण्यास किती वेळ लागेल?",
@@ -1427,7 +1847,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "५,६०१ खांबांमधील अंतर = ५६०० × ५० मी = २८० किमी. वेळ = २८० / ४० = ७ तास."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2022] A 250 m long train running at 45 km/h will cross a 250 m long platform in how many seconds?",
                           "questionMr":  "[MPSC PYQ 2022] ४५ किमी/तास वेगाने धावणारी २५० मी लांबीची रेल्वे २५० मी लांबीचा प्लॅटफॉर्म किती सेकंदांत ओलांडेल?",
@@ -1448,7 +1868,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकूण अंतर = ५०० मी. वेग = १२.५ मी/से. वेळ = ५०० / १२.५ = ४० सेकंद."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2022] A person goes from A to B at 4 km/h and returns from B to A at 6 km/h. Find his average speed for the entire journey.",
                           "questionMr":  "[MPSC PYQ 2022] एक व्यक्ती A पासून B पर्यंत ४ किमी/तास वेगाने जातो आणि ६ किमी/तास वेगाने परत येतो, तर त्याचा संपूर्ण प्रवासातील सरासरी वेग किती?",
@@ -1469,7 +1889,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "सरासरी वेग = २xy/(x + y) = (२ × ४ × ६)/१० = ४.८ किमी/तास."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2021] A cyclist travels 20 km at 10 km/h, the next 20 km at 12 km/h, and the last 20 km at 15 km/h. Find his average speed.",
                           "questionMr":  "[MPSC PYQ 2021] एक सायकलस्वार पहिले २० किमी अंतर १० किमी/तास वेगाने, पुढील २० किमी १२ किमी/तास वेगाने व शेवटचे २० किमी १५ किमी/तास वेगाने जातो, तर त्याचा सरासरी वेग किती?",
@@ -1490,7 +1910,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकूण अंतर = ६० किमी. एकूण वेळ = २ + ५/३ + ४/३ = ५ तास. सरासरी वेग = ६० / ५ = १२ किमी/तास."
                       },
                       {
-                          "section":  "6: Time, Speed, Distance \u0026 Trains (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
                           "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
                           "question":  "[MPSC PYQ 2019] Walking at 5 km/h, a student reaches school 3 minutes late. Walking at 6 km/h, he reaches 7 minutes early. Find the distance to his school.",
                           "questionMr":  "[MPSC PYQ 2019] ५ किमी/तास वेगाने चालल्यास एक विद्यार्थी शाळेत ३ मिनिटे उशिरा पोहोचतो, तर ६ किमी/तास वेगाने चालल्यास ७ मिनिटे लवकर पोहोचतो. शाळेचे अंतर किती?",
@@ -1511,7 +1931,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "वेळेतील फरक = १० मिनिटे = १/६ तास. अंतर = (५ × ६)/(६ - ५) × (१/६) = ५ किमी."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
+                          "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
+                          "question":  "[Practice] A boat goes 12 km/h in still water and the stream flows at 3 km/h. How much time will it take to go 45 km downstream and return?",
+                          "questionMr":  "[सराव] एका बोटीचा संथ पाण्यातील वेग १२ किमी/तास आणि प्रवाहाचा वेग ३ किमी/तास आहे. प्रवाहाच्या दिशेने ४५ किमी जाऊन परत येण्यास तिला किती वेळ लागेल?",
+                          "options":  [
+                                          "8 hours",
+                                          "7.5 hours",
+                                          "9 hours",
+                                          "6 hours"
+                                      ],
+                          "optionsMr":  [
+                                            "८ तास",
+                                            "७.५ तास",
+                                            "९ तास",
+                                            "६ तास"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Downstream = 15 km/h (time = 45/15 = 3h), Upstream = 9 km/h (time = 45/9 = 5h). Total = 8 hours.",
+                          "explanationMr":  "प्रवाहासोबत वेग = १५ (वेळ ३ तास), प्रवाहाविरुद्ध वेग = ९ (वेळ ५ तास). एकूण वेळ = ८ तास."
+                      },
+                      {
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
+                          "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
+                          "question":  "[Practice] Two trains of lengths 140 m and 160 m are moving in opposite directions at 54 km/h and 36 km/h respectively. In how many seconds will they cross each other?",
+                          "questionMr":  "[सराव] १४० मी व १६० मी लांबीच्या दोन रेल्वे विरुद्ध दिशेने अनुक्रमे ५४ किमी/तास व ३६ किमी/तास वेगाने येत आहेत, तर त्या एकमेकींना किती सेकंदांत ओलांडतील?",
+                          "options":  [
+                                          "10 s",
+                                          "12 s",
+                                          "15 s",
+                                          "18 s"
+                                      ],
+                          "optionsMr":  [
+                                            "१० से.",
+                                            "१२ से.",
+                                            "१५ से.",
+                                            "१८ से."
+                                        ],
+                          "answer":  1,
+                          "explanation":  "Total length = 300 m. Relative speed = (54 + 36) × 5/18 = 25 m/s. Time = 300 / 25 = 12 seconds.",
+                          "explanationMr":  "एकूण अंतर = ३०० मी. सापेक्ष वेग = ९० × ५/१८ = २५ मी/से. वेळ = ३०० / २५ = १२ सेकंद."
+                      },
+                      {
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
+                          "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
+                          "question":  "[Practice] Walking at 3/4 of his usual speed, a man is 20 minutes late. Find his usual time to cover the distance.",
+                          "questionMr":  "[सराव] नेहमीच्या वेगाच्या 3/4 वेगाने चालल्यामुळे एका व्यक्तीला २० मिनिटे उशीर होतो, तर नेहमीचा लागणारा वेळ किती?",
+                          "options":  [
+                                          "80 min",
+                                          "40 min",
+                                          "60 min",
+                                          "50 min"
+                                      ],
+                          "optionsMr":  [
+                                            "८० मिनिटे",
+                                            "४० मिनिटे",
+                                            "६० मिनिटे",
+                                            "५० मिनिटे"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Usual time = 20 / (4/3 - 1) = 20 × 3 = 60 minutes.",
+                          "explanationMr":  "नेहमीचा वेळ = २० × ३ = ६० मिनिटे."
+                      },
+                      {
+                          "section":  "6: Time, Speed, Distance \u0026 Trains (13 Qs)",
+                          "sectionMr":  "६: वेळ, वेग, अंतर व रेल्वे",
+                          "question":  "[Practice] A train crosses a pole in 15 seconds and a 100 m long platform in 25 seconds. Find the length of the train.",
+                          "questionMr":  "[सराव] एक रेल्वे एका खांबाला १५ सेकंदांत आणि १०० मी लांबीच्या प्लॅटफॉर्मला २५ सेकंदांत ओलांडते, तर रेल्वेची लांबी किती?",
+                          "options":  [
+                                          "180 m",
+                                          "200 m",
+                                          "120 m",
+                                          "150 m"
+                                      ],
+                          "optionsMr":  [
+                                            "१८० मी",
+                                            "२०० मी",
+                                            "१२० मी",
+                                            "१५० मी"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "Extra 10 seconds is for 100 m platform =\u003e Speed = 10 m/s. Train length = 10 × 15 = 150 m.",
+                          "explanationMr":  "जास्तीचे १० सेकंद १०० मी प्लॅटफॉर्मसाठी =\u003e वेग = १० मी/से. लांबी = १० × १५ = १५० मी."
+                      },
+                      {
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2026] Two pipes together can fill a tank in 24 hours. If one pipe is 3 times faster than the other, how long will the faster pipe alone take to fill the tank?",
                           "questionMr":  "[MPSC PYQ 2026] दोन नळ एकत्रितपणे एक टाकी २४ तासांत भरतात. जर एक नळ दुसऱ्यापेक्षा ३ पट वेगवान असेल, तर वेगवान नळ एकटा ती टाकी किती तासांत भरेल?",
@@ -1532,7 +2036,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "कार्यक्षमता ३ व १ (एकूण ४). एकूण काम = ४ × २४ = ९६. वेगवान नळ = ९६ / ३ = ३२ तास."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2025] If 3/5 of a swimming pool is filled in 8 hours, how much more time will it take to fill the remaining pool?",
                           "questionMr":  "[MPSC PYQ 2025] एका जलतरण तलावाचा 3/5 भाग ८ तासांत भरतो, तर उरलेला भाग भरण्यास आणखी किती वेळ लागेल?",
@@ -1553,7 +2057,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "3/5 भागास ८ तास =\u003e उरलेल्या 2/5 भागास ८ × (२/३) = १६/३ तास = ५ तास २० मिनिटे."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2025] 3 men can do as much work as 5 boys, and 5 women can do as much work as 8 boys. If 12 men and 14 boys complete a work in 24 days, in how many days will 9 men, 15 women, and 12 boys complete it?",
                           "questionMr":  "[MPSC PYQ 2025] ३ पुरुष हे ५ मुलांइतके काम करतात आणि ५ स्त्रिया ८ मुलांइतके काम करतात. जर १२ पुरुष व १४ मुले एक काम २४ दिवसांत पूर्ण करतात, तर ९ पुरुष, १५ स्त्रिया व १२ मुले ते काम किती दिवसांत पूर्ण करतील?",
@@ -1574,7 +2078,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "12M + 14B = 34B (२४ दिवस). 9M + 15W + 12B = 15B + 24B + 12B = 51B. दिवस = (३४ × २४)/५१ = १६ दिवस."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2025 Grp C] 10 women can complete a work in 7 days. 10 children take 14 days to complete the same work. How many days 5 women and 10 children will take to complete the same work ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] 10 स्त्रिया एक काम 7 दिवसात पूर्ण करतात. 10 मुले तेच काम 14 दिवसात पूर्ण करतात. तर 5 स्त्रिया आणि 10 मुले तेच काम किती दिवसात पूर्ण करतील ?",
@@ -1595,7 +2099,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "10 स्त्रिया काम 7 दिवसांत करतात, म्हणजे 5 स्त्रिया ते काम 14 दिवसांत करतील (1/14 काम/दिवस). 10 मुलेही ते काम 14 दिवसांत करतात (1/14 काम/दिवस). दोघे मिळून दररोज 1/14 + 1/14 = 1/7 काम करतील, म्हणून काम 7 दिवसांत पूर्ण होईल."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2024] Bhushan can do a work in 80 days. He works for 10 days and then Niraj finishes the remaining work in 35 days. In how many days can Niraj alone finish the entire work?",
                           "questionMr":  "[MPSC PYQ 2024] भूषण एक काम ८० दिवसांत करतो. त्याने १० दिवस काम केल्यानंतर उरलेले काम नीरजने ३५ दिवसांत पूर्ण केले, तर नीरज एकटा ते संपूर्ण काम किती दिवसांत करेल?",
@@ -1616,7 +2120,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "भूषणचे १० दिवसांचे काम = १/८. उरलेले ७/८ काम नीरज ३५ दिवसांत करतो =\u003e संपूर्ण काम = ३५ × (८/७) = ४० दिवस."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2024] 6 labourers can make 9,600 bricks in 4 days. How many bricks can 18 labourers make in 2 days?",
                           "questionMr":  "[MPSC PYQ 2024] ६ मजूर ४ दिवसांत ९,६०० विटा बनवतात, तर १८ मजूर २ दिवसांत किती विटा बनवतील?",
@@ -1637,7 +2141,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "विटा = ९६०० × (१८/६) × (२/४) = ९६०० × ३ × ०.५ = १४,४००."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2022] A and B together can complete a work in 15 days, while B alone can complete it in 20 days. In how many days can A alone complete it?",
                           "questionMr":  "[MPSC PYQ 2022] A आणि B मिळून एक काम १५ दिवसांत करतात, तर B एकटा ते काम २० दिवसांत करतो. तर A एकटा ते काम किती दिवसांत करेल?",
@@ -1658,7 +2162,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "A एकटा = (१५ × २०) / (२० - १५) = ३०० / ५ = ६० दिवस."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2021] Neha takes 6 days and Rekha takes 18 days to complete a work. How many days will they take together?",
                           "questionMr":  "[MPSC PYQ 2021] नेहा एक काम ६ दिवसांत व रेखा १८ दिवसांत पूर्ण करते, तर दोघी मिळून ते काम किती दिवसांत पूर्ण करतील?",
@@ -1679,7 +2183,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दोघी मिळून = (६ × १८) / (६ + १८) = १०८ / २४ = ४.५ दिवस."
                       },
                       {
-                          "section":  "7: Time, Work \u0026 Pipes (9 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
                           "sectionMr":  "७: काळ, काम व नळ-टाकी",
                           "question":  "[MPSC PYQ 2020] If 5 workers take 12 days to weed a field, how many days will 15 workers take for the same work?",
                           "questionMr":  "[MPSC PYQ 2020] ५ मजुरांना एका शेतातील तण काढण्यासाठी १२ दिवस लागतात, तर तेच काम करण्यासाठी १५ मजुरांना किती दिवस लागतील?",
@@ -1700,7 +2204,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "M₁ × D₁ = M₂ × D₂ =\u003e ५ × १२ = १५ × D₂ =\u003e D₂ = ६० / १५ = ४ दिवस."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
+                          "sectionMr":  "७: काळ, काम व नळ-टाकी",
+                          "question":  "[Practice] A can do a work in 12 days and B in 15 days. They work together for 4 days, after which A leaves. In how many more days will B finish the remaining work?",
+                          "questionMr":  "[सराव] A एक काम १२ दिवसांत व B १५ दिवसांत करतो. दोघांनी ४ दिवस एकत्र काम केल्यावर A सोडून गेला, तर उरलेले काम B किती दिवसांत पूर्ण करेल?",
+                          "options":  [
+                                          "6 days",
+                                          "7 days",
+                                          "8 days",
+                                          "5 days"
+                                      ],
+                          "optionsMr":  [
+                                            "६ दिवस",
+                                            "७ दिवस",
+                                            "८ दिवस",
+                                            "५ दिवस"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "LCM = 60. A=5/day, B=4/day. In 4 days: 4×9 = 36 done. Remaining = 24. B takes 24/4 = 6 days.",
+                          "explanationMr":  "लसावि = ६०. ४ दिवसांत ४×९ = ३६ काम झाले. उरलेले २४ काम B २४/४ = ६ दिवसांत करेल."
+                      },
+                      {
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
+                          "sectionMr":  "७: काळ, काम व नळ-टाकी",
+                          "question":  "[Practice] Pipe A fills a tank in 10 hours, Pipe B fills it in 15 hours, and Pipe C empties it in 30 hours. If all three are opened together, in how many hours will the tank be full?",
+                          "questionMr":  "[सराव] नळ A एक टाकी १० तासांत भरतो, B १५ तासांत भरतो आणि C ३० तासांत रिकामी करतो. तिन्ही नळ एकत्र सुरू केल्यास टाकी किती तासांत भरेल?",
+                          "options":  [
+                                          "6 hours",
+                                          "7.5 hours",
+                                          "8 hours",
+                                          "10 hours"
+                                      ],
+                          "optionsMr":  [
+                                            "६ तास",
+                                            "७.५ तास",
+                                            "८ तास",
+                                            "१० तास"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "LCM = 30. Net rate = 3 + 2 - 1 = 4 units/hr. Time = 30 / 4 = 7.5 hours.",
+                          "explanationMr":  "लसावि = ३०. एकूण वेग = ३ + २ - १ = ४. वेळ = ३० / ४ = ७.५ तास."
+                      },
+                      {
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
+                          "sectionMr":  "७: काळ, काम व नळ-टाकी",
+                          "question":  "[Practice] A and B can do a piece of work in 10 days and 15 days respectively. They work on alternate days starting with A. In how many days will the work be completed?",
+                          "questionMr":  "[सराव] A आणि B एक काम अनुक्रमे १० व १५ दिवसांत करतात. त्यांनी A पासून आळीपाळीने एक-एक दिवस काम केल्यास काम किती दिवसांत पूर्ण होईल?",
+                          "options":  [
+                                          "13 days",
+                                          "11 days",
+                                          "12 days",
+                                          "12.5 days"
+                                      ],
+                          "optionsMr":  [
+                                            "१३ दिवस",
+                                            "११ दिवस",
+                                            "१२ दिवस",
+                                            "१२.५ दिवस"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "LCM = 30. A=3, B=2. In 2 days: 5 units done. For 30 units: 6 cycles × 2 = 12 days.",
+                          "explanationMr":  "लसावि = ३०. २ दिवसांत ३ + २ = ५ काम होते. ३० कामासाठी ६ चक्र × २ = १२ दिवस."
+                      },
+                      {
+                          "section":  "7: Time, Work \u0026 Pipes (13 Qs)",
+                          "sectionMr":  "७: काळ, काम व नळ-टाकी",
+                          "question":  "[Practice] A garrison of 1,200 men has provisions for 30 days. After 10 days, 400 more men join. For how many more days will the remaining provisions last?",
+                          "questionMr":  "[सराव] १,२०० सैनिकांच्या तुकडीला ३० दिवस पुरेल इतके अन्न आहे. १० दिवसांनंतर ४०० नवीन सैनिक आले, तर उरलेले अन्न आणखी किती दिवस पुरेल?",
+                          "options":  [
+                                          "18 days",
+                                          "16 days",
+                                          "12 days",
+                                          "15 days"
+                                      ],
+                          "optionsMr":  [
+                                            "१८ दिवस",
+                                            "१६ दिवस",
+                                            "१२ दिवस",
+                                            "१५ दिवस"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "Remaining food = 1200 × 20 man-days. New strength = 1600. Days = (1200 × 20) / 1600 = 15 days.",
+                          "explanationMr":  "उरलेले अन्न = १२०० × २०. नवीन सैनिक = १६००. दिवस = (१२०० × २०)/१६०० = १५ दिवस."
+                      },
+                      {
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2026] A shopkeeper gives a 10% discount on the marked price of ₹750 and still earns a 25% profit. Find the cost price of the article.",
                           "questionMr":  "[MPSC PYQ 2026] एक दुकानदार ₹७५० छापील किमतीवर १०% सूट देऊनही २५% नफा कमावतो, तर त्या वस्तूची खरेदी किंमत किती?",
@@ -1721,7 +2309,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "विक्री किंमत = ७५० × ०.९० = ₹६७५. खरेदी किंमत = ६७५ / १.२५ = ₹५४०."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2026] The cost price of an article is ₹1,200. To earn a 20% profit after giving a 10% discount, what should be its marked price?",
                           "questionMr":  "[MPSC PYQ 2026] एका वस्तूची खरेदी किंमत ₹१,२०० आहे. १०% सूट देऊन २०% नफा मिळवण्यासाठी तिची छापील किंमत किती ठेवावी?",
@@ -1742,7 +2330,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "विक्री किंमत = १२०० × १.२० = ₹१,४४०. छापील किंमत = १४४० / ०.९० = ₹१,६००."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2025] A company sells a product to a wholesaler at 10% profit, the wholesaler sells to a retailer at 20% profit, and the retailer sells to a customer at 30% profit. What is the overall percentage increase over the company\u0027s cost?",
                           "questionMr":  "[MPSC PYQ 2025] एक कंपनी घाऊक व्यापाऱ्याला १०% नफ्याने, घाऊक व्यापारी किरकोळ व्यापाऱ्याला २०% नफ्याने आणि किरकोळ व्यापारी ग्राहकाला ३०% नफ्याने वस्तू विकतो, तर मूळ किमतीपेक्षा एकूण किती टक्के वाढ झाली?",
@@ -1763,7 +2351,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "१०० × १.१० × १.२० × १.३० = १७१.६. म्हणून एकूण वाढ = ७१.६%."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2025 Grp C] A shopkeeper offers 25% discount on the printed price of a cupboard, yet he make 15% profit. If printed price of the cupboard is ₹ 23,000 then, what is the purchase price of it ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] एक दुकानदार एका कपाटाच्या छापील किंमतीवर 25% सुट देतो. तरीही त्यास 15% नफा होतो. कपाटाची छापील किंमत ₹ 23,000 असेल तर कपाटाची खरेदी किंमत किती ?",
@@ -1784,7 +2372,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "विक्री किंमत = 23,000 × (75/100) = ₹ 17,250. 15% नफा असल्याने खरेदी किंमत = 17,250 × (100/115) = ₹ 15,000."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2024] Sameer buys apples for ₹360. If he gets a discount of ₹3 per apple, he can buy 25% more apples for the same amount. How many apples did he originally buy?",
                           "questionMr":  "[MPSC PYQ 2024] समीर ₹३६० मध्ये काही सफरचंद खरेदी करतो. प्रत्येक सफरचंदावर ₹३ सूट मिळाल्यास त्याला तेवढ्याच रकमेत २५% जास्त सफरचंद मिळतात, तर त्याने सुरुवातीला किती सफरचंद खरेदी केले?",
@@ -1805,7 +2393,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "२५% जास्त सफरचंद म्हणजे किमतीत २०% घट. २०% = ₹३ =\u003e मूळ किंमत = ₹१५. म्हणून मूळ सफरचंद = ३६० / १५ = २४."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2024] A sells an article to B at a 10% profit, and B sells it back to A at a 10% loss. What is the overall result for A?",
                           "questionMr":  "[MPSC PYQ 2024] A ने B ला एक वस्तू १०% नफ्याने विकली आणि B ने ती वस्तू पुन्हा A ला १०% तोट्याने विकली, तर या व्यवहारात A चा एकूण नफा/तोटा किती?",
@@ -1826,7 +2414,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "A ची खरेदी किंमत १०० मानू. A ने B ला ११० ला विकली (नफा १०). B ने ती A ला ९९ ला परत विकली (बचत १). A चा एकूण फायदा = १० + १ = ११ म्हणजे ११% नफा."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2023] 15 shirts are sold for ₹2,340 at a total loss of ₹60. Find the cost price of one shirt.",
                           "questionMr":  "[MPSC PYQ 2023] १५ शर्ट ₹२,३४० ला विकल्यामुळे ₹६० तोटा झाला, तर एका शर्टची खरेदी किंमत किती?",
@@ -1847,7 +2435,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "एकूण खरेदी किंमत = २३४० + ६० = ₹२,४००. एका शर्टची खरेदी किंमत = २४०० / १५ = ₹१६०."
                       },
                       {
-                          "section":  "8: Profit, Loss \u0026 Discount (8 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
                           "sectionMr":  "८: नफा, तोटा व सूट",
                           "question":  "[MPSC PYQ 2022] Ravi sold a bicycle to Sudhir at 6% profit, and Sudhir sold it to Gopal at 5% loss for ₹2,014. Find Ravi\u0027s cost price.",
                           "questionMr":  "[MPSC PYQ 2022] रवीने सुधीरला ६% नफ्याने सायकल विकली. सुधीरने ती गोपाळला ५% तोट्याने ₹२,०१४ ला विकली, तर रवीची खरेदी किंमत किती?",
@@ -1868,7 +2456,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "खरेदी × १.०६ × ०.९५ = २०१४ =\u003e खरेदी × १.००७ = २०१४ =\u003e खरेदी = ₹२,०००."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
+                          "sectionMr":  "८: नफा, तोटा व सूट",
+                          "question":  "[Practice] A dishonest shopkeeper promises to sell goods at cost price but uses a weight of 800 g instead of 1 kg. Find his actual profit percentage.",
+                          "questionMr":  "[सराव] एक बेईमान दुकानदार खरेदी किमतीत माल विकण्याचे वचन देतो, पण १ किलोऐवजी ८०० ग्रॅम वजन वापरतो, तर त्याचा प्रत्यक्ष नफा किती टक्के आहे?",
+                          "options":  [
+                                          "25%",
+                                          "15%",
+                                          "30%",
+                                          "20%"
+                                      ],
+                          "optionsMr":  [
+                                            "२५%",
+                                            "१५%",
+                                            "३०%",
+                                            "२०%"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Profit % = (200 / 800) × 100 = 25%.",
+                          "explanationMr":  "नफा % = (२०० / ८००) × १०० = २५%."
+                      },
+                      {
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
+                          "sectionMr":  "८: नफा, तोटा व सूट",
+                          "question":  "[Practice] Two articles are sold for ₹9,900 each, one at a 10% profit and the other at a 10% loss. Find the overall profit or loss percentage.",
+                          "questionMr":  "[सराव] दोन वस्तू प्रत्येकी ₹९,९०० ला विकल्या; एकावर १०% नफा व दुसरीवर १०% तोटा झाला, तर एकूण व्यवहारात किती टक्के नफा किंवा तोटा झाला?",
+                          "options":  [
+                                          "1% profit",
+                                          "1% loss",
+                                          "2% loss",
+                                          "No profit, no loss"
+                                      ],
+                          "optionsMr":  [
+                                            "१% नफा",
+                                            "१% तोटा",
+                                            "२% तोटा",
+                                            "नफा नाही, तोटा नाही"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "When SP is same and % profit = % loss = x%, there is always a loss of (x²/100)% = 10²/100 = 1% loss.",
+                          "explanationMr":  "विक्री किंमत समान असताना नफा व तोटा समान x% असल्यास नेहमी (x²/100)% तोटा होतो = १०²/१०० = १% तोटा."
+                      },
+                      {
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
+                          "sectionMr":  "८: नफा, तोटा व सूट",
+                          "question":  "[Practice] Find the single equivalent discount for two successive discounts of 20% and 15%.",
+                          "questionMr":  "[सराव] २०% आणि १५% या दोन सलग सुटींऐवजी एकच समतुल्य सूट किती टक्के असेल?",
+                          "options":  [
+                                          "33%",
+                                          "35%",
+                                          "32%",
+                                          "30%"
+                                      ],
+                          "optionsMr":  [
+                                            "३३%",
+                                            "३५%",
+                                            "३२%",
+                                            "३०%"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Equivalent discount = 20 + 15 - (20 × 15)/100 = 35 - 3 = 32%.",
+                          "explanationMr":  "समतुल्य सूट = २० + १५ - (२०×१५)/१०० = ३५ - ३ = ३२%."
+                      },
+                      {
+                          "section":  "8: Profit, Loss \u0026 Discount (12 Qs)",
+                          "sectionMr":  "८: नफा, तोटा व सूट",
+                          "question":  "[Practice] A trader marks his goods 40% above cost price and allows a discount of 25%. Find his profit percentage.",
+                          "questionMr":  "[सराव] एक व्यापारी वस्तूची छापील किंमत खरेदीपेक्षा ४०% जास्त ठेवतो आणि २५% सूट देतो, तर त्याला किती टक्के नफा होईल?",
+                          "options":  [
+                                          "15%",
+                                          "8%",
+                                          "10%",
+                                          "5%"
+                                      ],
+                          "optionsMr":  [
+                                            "१५%",
+                                            "८%",
+                                            "१०%",
+                                            "५%"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "MP = 140, SP = 140 × 0.75 = 105. Profit = 5%.",
+                          "explanationMr":  "छापील किंमत = १४०, विक्री = १४० × ०.७५ = १०५. नफा = ५%."
+                      },
+                      {
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2026] Two numbers are in the ratio 5 : 7. If 12 is added to each number, their ratio becomes 7 : 9. Find the difference between the two numbers.",
                           "questionMr":  "[MPSC PYQ 2026] दोन संख्यांचे गुणोत्तर ५ : ७ आहे. दोन्ही संख्यांत १२ मिळवल्यास त्यांचे गुणोत्तर ७ : ९ होते, तर त्या दोन संख्यांमधील फरक किती?",
@@ -1889,7 +2561,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "गुणोत्तरात ५:७ वरून ७:९ म्हणजे २ भागांची वाढ झाली जी १२ बरोबर आहे. संख्यांमधील फरक = ७ - ५ = २ भाग = १२."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2025] If the ratio of States to Union Territories in a given chart is 52 : 13, by what percentage is the number of States more than the Union Territories (as per MPSC official answer key)?",
                           "questionMr":  "[MPSC PYQ 2025] एका तक्त्यात राज्ये व केंद्रशासित प्रदेश यांचे गुणोत्तर ५२ : १३ असल्यास, राज्यांची संख्या केंद्रशासित प्रदेशांपेक्षा किती टक्क्यांनी जास्त आहे (MPSC अंतिम उत्तरतालिकेनुसार)?",
@@ -1911,7 +2583,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "नोंद: गणितीयदृष्ट्या ५२:१३ = ४:१ (३००% जास्त) होते, परंतु MPSC २०२५ पूर्व परीक्षेच्या (प्र.८७) मूळ प्रश्नपत्रिकेतील छपाई त्रुटीमुळे अधिकृत उत्तरतालिकेत पर्याय (३) ६०% हे उत्तर बरोबर दिले आहे."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2025] The product of two numbers is 50 and their ratio is 1 : 2. Find the sum of the two numbers.",
                           "questionMr":  "[MPSC PYQ 2025] दोन संख्यांचा गुणाकार ५० असून त्यांचे गुणोत्तर १ : २ आहे, तर त्या दोन संख्यांची बेरीज किती?",
@@ -1932,7 +2604,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "संख्या x व 2x मानू. x × 2x = ५० =\u003e x² = २५ =\u003e x = ५. संख्या ५ व १०, बेरीज = १५."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2025 Grp C] In alloys A and B, copper and zinc are present in the ratio 4 : 3 and 9 : 5 respectively. If equal parts of both alloys are mixed to form a new alloy C, what will be the ratio of copper to zinc in alloy C ?",
                           "questionMr":  "[MPSC PYQ 2025 Grp C] मिश्रधातू A आणि B मध्ये तांबे आणि जस्त यांचे प्रमाण अनुक्रमे 4 : 3 आणि 9 : 5 आहे. हे दोन्ही मिश्रधातू समान प्रमाणात मिसळून C मिश्रधातू तयार केल्यास, त्या C मिश्रधातूमधील तांबे व जस्त यांचे प्रमाण किती होईल ?",
@@ -1953,7 +2625,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "दोन्ही मिश्रधातूंचे समान 14 भाग घेतल्यास: A मध्ये तांबे = 8, जस्त = 6; B मध्ये तांबे = 9, जस्त = 5. म्हणून C मध्ये तांबे = 8 + 9 = 17 व जस्त = 6 + 5 = 11. गुणोत्तर = 17 : 11."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2020] A bag contains Rs. 1, 50 paise, and 25 paise coins in the ratio 5 : 6 : 8, amounting to Rs. 420 in total. Find the number of 50 paise coins.",
                           "questionMr":  "[MPSC PYQ 2020] एका पिशवीत १ रुपया, ५० पैसे आणि २५ पैशांची नाणी ५ : ६ : ८ या प्रमाणात असून एकूण रक्कम ₹ ४२० आहे. तर ५० पैशांची नाणी किती?",
@@ -1974,7 +2646,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "किमतीचे गुणोत्तर = ५×१ : ६×०.५० : ८×०.२५ = ५ : ३ : २ (एकूण १० भाग = ₹ ४२० =\u003e १ भाग = ₹ ४२). ५० पैशांच्या नाण्यांची किंमत = ३ × ४२ = ₹ १२६ =\u003e नाण्यांची संख्या = १२६ × २ = २५२."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2016] A man does thrice the work done by his wife and wife does double the work done by her daughter. If they got a job and finished their work for which they received remuneration of ₹ 1,800 then find respective shares of the man, wife and daughter.",
                           "questionMr":  "[MPSC PYQ 2016] एक मनुष्य त्याच्या पत्नीपेक्षा तिपटीने काम करतो. त्याची पत्नी, तिच्या मुलीपेक्षा दुपटीने काम करते. जर त्यांना मिळालेले काम पूर्ण केल्याचा मोबदला ₹ 1,800 मिळाला तर अनुक्रमे त्याचा, पत्नीचा व मुलीच्या मोबदल्यातील हिस्से किती ते काढा.",
@@ -1995,7 +2667,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "मुलीचे काम = 1, पत्नीचे = 2 आणि पुरुषाचे = 6 मानू. गुणोत्तर = 6 : 2 : 1 (एकूण 9 भाग). एक भाग = 1800 / 9 = ₹ 200. अनुक्रमे हिस्से = 1,200, 400, 200."
                       },
                       {
-                          "section":  "9: Ratio, Proportion \u0026 Partnership (7 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
                           "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
                           "question":  "[MPSC PYQ 2016] Two nonparallel sides of a parallelogram are of measure 25 cm and 60 cm and one of the diagonals is of measure 65 cm. Find the area of parallelogram.",
                           "questionMr":  "[MPSC PYQ 2016] समांतरभुज चौकोनाच्या दोन असमांतर भुजा 25 से.मी. व 60 से.मी. असून एका कर्णाचे माप 65 से.मी. आहे, तर समांतरभुज चौकोनाचे क्षेत्रफळ काढा.",
@@ -2017,7 +2689,91 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "25² + 60² = 65² असल्याने कर्णामुळे तयार होणारा त्रिकोण काटकोन त्रिकोण आहे. एका त्रिकोणाचे क्षेत्रफळ = ½ × 25 × 60 = 750 चौ.से.मी., म्हणून समांतरभुज चौकोनाचे क्षेत्रफळ = 2 × 750 = 1500 चौ.से.मी."
                       },
                       {
-                          "section":  "10: Simple \u0026 Compound Interest (5 Qs)",
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
+                          "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
+                          "question":  "[Practice] A and B start a business with investments of ₹40,000 and ₹60,000 respectively. After 4 months, A withdraws ₹10,000 while B keeps his investment unchanged for the whole year. At the end of the year, total profit is ₹56,000. Find A\u0027s share.",
+                          "questionMr":  "[सराव] A आणि B ने अनुक्रमे ₹४०,००० व ₹६०,००० गुंतवून व्यवसाय सुरू केला. ४ महिन्यांनंतर A ने ₹१०,००० काढून घेतले आणि B ची गुंतवणूक वर्षभर कायम राहिली. वर्षाअखेरीस ₹५६,००० नफा झाल्यास A चा वाटा किती?",
+                          "options":  [
+                                          "₹20,000",
+                                          "₹24,000",
+                                          "₹18,000",
+                                          "₹22,000"
+                                      ],
+                          "optionsMr":  [
+                                            "₹२०,०००",
+                                            "₹२४,०००",
+                                            "₹१८,०००",
+                                            "₹२२,०००"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "A\u0027s capital-months = 40×4 + 30×8 = 160 + 240 = 400. B\u0027s = 60×12 = 720. Ratio = 400 : 720 = 5 : 9. A\u0027s share = (5/14) × 56000 = ₹20,000.",
+                          "explanationMr":  "A ची गुंतवणूक = ४०×४ + ३०×८ = ४००. B ची = ६०×१२ = ७२०. गुणोत्तर = ४०० : ७२० = ५ : ९. A चा वाटा = (५/१४) × ५६,००० = ₹२०,०००."
+                      },
+                      {
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
+                          "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
+                          "question":  "[Practice] A bag contains ₹1, 50 paise, and 25 paise coins in the ratio 2 : 3 : 4. If the total amount is ₹180, find the number of 50 paise coins.",
+                          "questionMr":  "[सराव] एका पिशवीत ₹१, ५० पैसे आणि २५ पैशांची नाणी २ : ३ : ४ या प्रमाणात आहेत. एकूण रक्कम ₹१८० असल्यास ५० पैशांची नाणी किती?",
+                          "options":  [
+                                          "90",
+                                          "120",
+                                          "150",
+                                          "80"
+                                      ],
+                          "optionsMr":  [
+                                            "९०",
+                                            "१२०",
+                                            "१५०",
+                                            "८०"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "Value ratio = 2×1 : 3×0.5 : 4×0.25 = 2 : 1.5 : 1 = 4 : 3 : 2. Sum = 9 parts = ₹180 =\u003e 1 part = ₹20. Value of 50p coins = 3×20 = ₹60 =\u003e Count = 120.",
+                          "explanationMr":  "किमतीचे गुणोत्तर = २ : १.५ : १ = ४ : ३ : २. एकूण ९ भाग = ₹१८० =\u003e १ भाग = ₹२०. ५० पैशांची किंमत = ₹६० =\u003e नाणी = १२०."
+                      },
+                      {
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
+                          "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
+                          "question":  "[Practice] In a 60-litre mixture of milk and water, the ratio of milk to water is 2 : 1. How much water must be added to make the ratio 1 : 2?",
+                          "questionMr":  "[सराव] ६० लिटर दूध व पाण्याच्या मिश्रणात दूध व पाण्याचे गुणोत्तर २ : १ आहे. हे गुणोत्तर १ : २ करण्यासाठी त्यात किती लिटर पाणी मिळवावे लागेल?",
+                          "options":  [
+                                          "40 L",
+                                          "50 L",
+                                          "60 L",
+                                          "30 L"
+                                      ],
+                          "optionsMr":  [
+                                            "४० लि.",
+                                            "५० लि.",
+                                            "६० लि.",
+                                            "३० लि."
+                                        ],
+                          "answer":  2,
+                          "explanation":  "Milk = 40 L, Water = 20 L. For ratio 1:2, Water must be 80 L. Water to add = 80 - 20 = 60 L.",
+                          "explanationMr":  "दूध = ४० लि., पाणी = २० लि. १:२ गुणोत्तरासाठी पाणी ८० लि. हवे. म्हणून ८० - २० = ६० लि. पाणी मिळवावे."
+                      },
+                      {
+                          "section":  "9: Ratio, Proportion \u0026 Partnership (11 Qs)",
+                          "sectionMr":  "९: गुणोत्तर, प्रमाण व भागीदारी",
+                          "question":  "[Practice] The incomes of A and B are in the ratio 3 : 2 and their expenditures are in the ratio 5 : 3. If each saves ₹2,000, find A\u0027s income.",
+                          "questionMr":  "[सराव] A आणि B यांच्या उत्पन्नाचे गुणोत्तर ३ : २ आणि खर्चाचे गुणोत्तर ५ : ३ आहे. प्रत्येकाची बचत ₹२,००० असल्यास A चे उत्पन्न किती?",
+                          "options":  [
+                                          "₹15,000",
+                                          "₹9,000",
+                                          "₹10,000",
+                                          "₹12,000"
+                                      ],
+                          "optionsMr":  [
+                                            "₹१५,०००",
+                                            "₹९,०००",
+                                            "₹१०,०००",
+                                            "₹१२,०००"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "(3x - 2000)/(2x - 2000) = 5/3 =\u003e 9x - 6000 = 10x - 10000 =\u003e x = 4000. A\u0027s income = 3 × 4000 = ₹12,000.",
+                          "explanationMr":  "(3x - 2000)/(2x - 2000) = 5/3 =\u003e x = ४०००. A चे उत्पन्न = ३ × ४००० = ₹१२,०००."
+                      },
+                      {
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
                           "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
                           "question":  "[MPSC PYQ 2026] A sum of ₹10,000 is invested partly in Scheme A at 5% p.a. and the rest in Scheme B at 8% p.a. simple interest. If the total interest after 1 year is ₹710, how much was invested in Scheme B?",
                           "questionMr":  "[MPSC PYQ 2026] ₹१०,००० पैकी काही रक्कम योजना A मध्ये ५% दराने व उरलेली योजना B मध्ये ८% दराने सरळव्याजाने गुंतवली. १ वर्षानंतर एकूण व्याज ₹७१० मिळाले, तर योजना B मध्ये किती रक्कम गुंतवली?",
@@ -2038,7 +2794,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "0.05(10000 - B) + 0.08B = 710 =\u003e 0.03B = 210 =\u003e B = ₹७,०००."
                       },
                       {
-                          "section":  "10: Simple \u0026 Compound Interest (5 Qs)",
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
                           "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
                           "question":  "[MPSC PYQ 2023] Find the principal that yields ₹5,400 as simple interest in 3 years at 12% per annum.",
                           "questionMr":  "[MPSC PYQ 2023] द.सा.द.शे. १२% दराने ३ वर्षांत ₹५,४०० सरळव्याज मिळण्यासाठी मुद्दल किती असावे?",
@@ -2059,7 +2815,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "मुद्दल = (व्याज × १००) / (दर × काळ) = (५४०० × १००) / (१२ × ३) = ₹१५,०००."
                       },
                       {
-                          "section":  "10: Simple \u0026 Compound Interest (5 Qs)",
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
                           "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
                           "question":  "[MPSC PYQ 2021] For a certain principal, the 2-year simple interest is ₹1,800 and the 2-year compound interest is ₹1,890. Find the rate of interest per annum.",
                           "questionMr":  "[MPSC PYQ 2021] एका मुद्दलावर २ वर्षांचे सरळव्याज ₹१,८०० आणि २ वर्षांचे चक्रवाढ व्याज ₹१,८९० आहे, तर व्याजाचा दर किती?",
@@ -2080,7 +2836,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "१ वर्षाचे सरळव्याज = ₹९००. दुसऱ्या वर्षीचे जास्तीचे चक्रवाढ व्याज = ₹९० हे ₹९०० वर मिळाले. म्हणून दर = (९०/९००) × १०० = १०%."
                       },
                       {
-                          "section":  "10: Simple \u0026 Compound Interest (5 Qs)",
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
                           "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
                           "question":  "[MPSC PYQ 2020] The true discount on a bill due 10 months hence at 6% per annum is Rs. 26.25. What is the total bill amount (face value)?",
                           "questionMr":  "[MPSC PYQ 2020] द.सा.द.शे. ६% दराने १० महिन्यांनंतर देय असलेल्या बिलावरील खरी सूट (True Discount) ₹ २६.२५ आहे, तर एकूण बिलाची रक्कम किती?",
@@ -2101,7 +2857,7 @@ window.MPSC_TESTS.push({
                           "explanationMr":  "व्याजदर × मुदत = ६ × (१०/१२) = ५%. खरी सूट = वर्तमान मूळ किंमत × ५% =\u003e वर्तमान मूळ किंमत = २६.२५ / ०.०५ = ₹ ५२५. एकूण बिल = ५२५ + २६.२५ = ₹ ५५१.२५."
                       },
                       {
-                          "section":  "10: Simple \u0026 Compound Interest (5 Qs)",
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
                           "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
                           "question":  "[MPSC PYQ 2016] The difference between simple and compound interest on certain amount for 4 years at 10% p.a. is ₹ 1,282, what is principal ?",
                           "questionMr":  "[MPSC PYQ 2016] एका ठराविक रकमेवर 4 वर्षासाठी द.सा.द.शे. ₹ 10 दराने सरळव्याज व चक्रवाढ व्याज यातील फरक ₹ 1,282 आहे, तर मुद्दल किती ?",
@@ -2120,6 +2876,90 @@ window.MPSC_TESTS.push({
                           "answer":  2,
                           "explanation":  "At 10% p.a. for 4 years, SI = 40% and CI = (1.1⁴ − 1) = 46.41%. Difference = 6.41% of Principal = ₹ 1,282, so Principal = 1,282 / 0.0641 = ₹ 20,000.",
                           "explanationMr":  "10% दराने 4 वर्षांत सरळव्याज 40% आणि चक्रवाढ व्याज 46.41% होते. फरक = 6.41% = ₹ 1,282, म्हणून मुद्दल = 1,282 / 0.0641 = ₹ 20,000."
+                      },
+                      {
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
+                          "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
+                          "question":  "[Practice] Find the difference between compound interest and simple interest on ₹10,000 at 10% p.a. for 2 years.",
+                          "questionMr":  "[सराव] ₹१०,००० मुद्दलावर द.सा.द.शे. १०% दराने २ वर्षांच्या चक्रवाढ व्याज आणि सरळव्याज यांतील फरक किती?",
+                          "options":  [
+                                          "₹100",
+                                          "₹150",
+                                          "₹200",
+                                          "₹50"
+                                      ],
+                          "optionsMr":  [
+                                            "₹१००",
+                                            "₹१५०",
+                                            "₹२००",
+                                            "₹५०"
+                                        ],
+                          "answer":  0,
+                          "explanation":  "Difference for 2 years = P(R/100)² = 10000 × (10/100)² = ₹100.",
+                          "explanationMr":  "२ वर्षांचा फरक = P(R/100)² = १०००० × (१/१००) = ₹१००."
+                      },
+                      {
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
+                          "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
+                          "question":  "[Practice] A sum of money doubles itself in 8 years at simple interest. In how many years will it become 4 times itself?",
+                          "questionMr":  "[सराव] एक रक्कम सरळव्याजाने ८ वर्षांत दुप्पट होते, तर ती किती वर्षांत ४ पट होईल?",
+                          "options":  [
+                                          "16 years",
+                                          "24 years",
+                                          "32 years",
+                                          "20 years"
+                                      ],
+                          "optionsMr":  [
+                                            "१६ वर्षे",
+                                            "२४ वर्षे",
+                                            "३२ वर्षे",
+                                            "२० वर्षे"
+                                        ],
+                          "answer":  1,
+                          "explanation":  "Doubling means 100% interest in 8 years. 4 times means 300% interest = 3 × 8 = 24 years.",
+                          "explanationMr":  "दुप्पट होण्यास ८ वर्षे (१००% व्याज). ४ पट म्हणजे ३००% व्याज =\u003e ३ × ८ = २४ वर्षे."
+                      },
+                      {
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
+                          "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
+                          "question":  "[Practice] A sum of money doubles itself in 5 years at compound interest. In how many years will it become 8 times itself?",
+                          "questionMr":  "[सराव] एक रक्कम चक्रवाढ व्याजाने ५ वर्षांत दुप्पट होते, तर ती किती वर्षांत ८ पट होईल?",
+                          "options":  [
+                                          "10 years",
+                                          "25 years",
+                                          "15 years",
+                                          "20 years"
+                                      ],
+                          "optionsMr":  [
+                                            "१० वर्षे",
+                                            "२५ वर्षे",
+                                            "१५ वर्षे",
+                                            "२० वर्षे"
+                                        ],
+                          "answer":  2,
+                          "explanation":  "8 = 2³. So time = 3 × 5 = 15 years.",
+                          "explanationMr":  "८ = २³. म्हणून लागणारा वेळ = ३ × ५ = १५ वर्षे."
+                      },
+                      {
+                          "section":  "10: Simple \u0026 Compound Interest (9 Qs)",
+                          "sectionMr":  "१०: सरळव्याज व चक्रवाढ व्याज",
+                          "question":  "[Practice] A sum amounts to ₹2,420 in 2 years and ₹2,662 in 3 years at compound interest. Find the rate of interest.",
+                          "questionMr":  "[सराव] एका रकमेची चक्रवाढ व्याजाने २ वर्षांत ₹२,४२० आणि ३ वर्षांत ₹२,६६२ रास होते, तर व्याजाचा दर किती?",
+                          "options":  [
+                                          "12%",
+                                          "15%",
+                                          "8%",
+                                          "10%"
+                                      ],
+                          "optionsMr":  [
+                                            "१२%",
+                                            "१५%",
+                                            "८%",
+                                            "१०%"
+                                        ],
+                          "answer":  3,
+                          "explanation":  "Rate = ((2662 - 2420) / 2420) × 100 = (242 / 2420) × 100 = 10%.",
+                          "explanationMr":  "दर = ((२६६२ - २४२०) / २४२०) × १०० = (२४२ / २४२०) × १०० = १०%."
                       }
                   ]
 });
